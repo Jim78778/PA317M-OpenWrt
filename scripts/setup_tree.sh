@@ -55,10 +55,6 @@ while i < n:
         i += 1
 open(p, 'w').write(''.join(out))
 STRIP_PATCH_PY
-# 999-wed-06 仅给 mt7988d-rfb.dts 增加 WED option-type-2 节点，而 v25.12.4 的
-# 6.12.87 树里没有该 DTS，patch 会 "No file to patch" 导致 kernel prepare 失败。
-# 该补丁与 MT7981/PA317M 无关，直接移除。
-rm -f target/linux/mediatek/patches-6.12/999-wed-06-dts-88d-option-type-2-support.patch
 # ---------- 3. mac80211 patches-base ----------
 echo "===== [3/7] apply mac80211 patches-base ====="
 MAC="$MTK"/autobuild/unified/filogic/mac80211/25.12
@@ -91,6 +87,12 @@ done < "$MAC/remove_list.txt"
 # ---------- 5. mac80211 files ----------
 echo "===== [5/7] copy mac80211 25.12/files ====="
 cp -avfL "$MAC"/files/. "$OWRT"/
+
+# 999-wed-06 也会被步骤 5 的 mac80211 files 重新拷回来；必须在步骤 5 之后删。
+# 它只给 mt7988d-rfb.dts 增加 WED option-type-2 节点，而 v25.12.4 的 6.12.87
+# 树里没有该 DTS，patch 会 "No file to patch" 导致 kernel prepare 失败。
+# 该补丁与 MT7981/PA317M 无关，直接移除。
+rm -f target/linux/mediatek/patches-6.12/999-wed-06-dts-88d-option-type-2-support.patch
 
 # ---------- 6. PA317M device integration ----------
 echo "===== [6/7] integrate PA317M ====="
