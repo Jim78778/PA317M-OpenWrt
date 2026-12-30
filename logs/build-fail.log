@@ -1,69 +1,3 @@
-  HDRINST usr/include/linux/gtp.h
-  HDRINST usr/include/linux/virtio_gpu.h
-  HDRINST usr/include/linux/hdlc/ioctl.h
-  HDRINST usr/include/linux/ife.h
-  HDRINST usr/include/linux/filter.h
-  HDRINST usr/include/linux/posix_acl_xattr.h
-  HDRINST usr/include/linux/sonet.h
-  HDRINST usr/include/linux/tty.h
-  HDRINST usr/include/linux/switchtec_ioctl.h
-  HDRINST usr/include/linux/byteorder/big_endian.h
-  HDRINST usr/include/linux/byteorder/little_endian.h
-  HDRINST usr/include/linux/l2tp.h
-  HDRINST usr/include/linux/pr.h
-  HDRINST usr/include/linux/rio_cm_cdev.h
-  HDRINST usr/include/linux/acct.h
-  HDRINST usr/include/linux/vbox_err.h
-  HDRINST usr/include/linux/capability.h
-  HDRINST usr/include/linux/shm.h
-  HDRINST usr/include/linux/target_core_user.h
-  HDRINST usr/include/linux/coda.h
-  HDRINST usr/include/linux/nsfs.h
-  HDRINST usr/include/linux/ipv6.h
-  HDRINST usr/include/linux/fs.h
-  HDRINST usr/include/linux/atm_idt77105.h
-  HDRINST usr/include/linux/netfilter_ipv4/ipt_LOG.h
-  HDRINST usr/include/linux/netfilter_ipv4/ip_tables.h
-  HDRINST usr/include/linux/netfilter_ipv4/ipt_ttl.h
-  HDRINST usr/include/linux/netfilter_ipv4/ipt_TTL.h
-  HDRINST usr/include/linux/netfilter_ipv4/ipt_REJECT.h
-  HDRINST usr/include/linux/netfilter_ipv4/ipt_ECN.h
-  HDRINST usr/include/linux/netfilter_ipv4/ipt_ah.h
-  HDRINST usr/include/linux/netfilter_ipv4/ipt_ecn.h
-  HDRINST usr/include/linux/netfilter_ipv4/ipt_CLUSTERIP.h
-  HDRINST usr/include/linux/netdev.h
-  HDRINST usr/include/linux/perf_event.h
-  HDRINST usr/include/linux/bsg.h
-  HDRINST usr/include/linux/kernel-page-flags.h
-  HDRINST usr/include/linux/if.h
-  HDRINST usr/include/linux/max2175.h
-  HDRINST usr/include/linux/pfrut.h
-  HDRINST usr/include/linux/ip6_tunnel.h
-  HDRINST usr/include/linux/toshiba.h
-  HDRINST usr/include/linux/dlmconstants.h
-  HDRINST usr/include/linux/icmpv6.h
-  HDRINST usr/include/linux/idxd.h
-  HDRINST usr/include/linux/suspend_ioctls.h
-  HDRINST usr/include/linux/ivtvfb.h
-  HDRINST usr/include/linux/psp-sev.h
-  HDRINST usr/include/linux/xdp_diag.h
-  HDRINST usr/include/linux/v4l2-mediabus.h
-  HDRINST usr/include/linux/can.h
-  HDRINST usr/include/linux/tc_ematch/tc_em_meta.h
-  HDRINST usr/include/linux/tc_ematch/tc_em_ipt.h
-  HDRINST usr/include/linux/tc_ematch/tc_em_cmp.h
-  HDRINST usr/include/linux/tc_ematch/tc_em_nbyte.h
-  HDRINST usr/include/linux/tc_ematch/tc_em_text.h
-  HDRINST usr/include/linux/ioam6_iptunnel.h
-  HDRINST usr/include/linux/virtio_i2c.h
-  HDRINST usr/include/linux/userfaultfd.h
-  HDRINST usr/include/linux/kernel.h
-  HDRINST usr/include/linux/hw_breakpoint.h
-  HDRINST usr/include/linux/xilinx-v4l2-controls.h
-  HDRINST usr/include/linux/netlink.h
-  HDRINST usr/include/linux/vdpa.h
-  HDRINST usr/include/linux/ndctl.h
-  HDRINST usr/include/linux/virtio_input.h
   HDRINST usr/include/linux/dma-buf.h
   HDRINST usr/include/linux/mmtimer.h
   HDRINST usr/include/linux/virtio_gpio.h
@@ -688,25 +622,58 @@ make[5]: Entering directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/ope
 * Restart config...
 *
 *
-* Distributed Switch Architecture
+* PHY Device support and infrastructure
 *
-Distributed Switch Architecture (NET_DSA) [Y/n/m/?] y
-  No-op tag driver (NET_DSA_TAG_NONE) [N/m/y/?] n
-  Tag driver for Atheros AR9331 SoC with built-in switch (NET_DSA_TAG_AR9331) [N/m/y/?] n
-  Tag driver for Broadcom switches using in-frame headers (NET_DSA_TAG_BRCM) [N/m/y/?] n
-  Tag driver for BCM63xx legacy switches using in-frame headers (NET_DSA_TAG_BRCM_LEGACY) [N/m/y/?] n
-  Tag driver for BCM53xx legacy switches using in-frame headers (NET_DSA_TAG_BRCM_LEGACY_FCS) [N/m/y/?] n
-  Tag driver for Broadcom switches using prepended headers (NET_DSA_TAG_BRCM_PREPEND) [N/m/y/?] n
-  Tag driver for Hirschmann Hellcreek TSN switches (NET_DSA_TAG_HELLCREEK) [N/m/y/?] n
-  Tag driver for Lantiq / Intel GSWIP switches (NET_DSA_TAG_GSWIP) [N/m/y/?] n
-  Tag driver for Marvell switches using DSA headers (NET_DSA_TAG_DSA) [N/m/y/?] n
-  Tag driver for Marvell switches using EtherType DSA headers (NET_DSA_TAG_EDSA) [N/m/y/?] n
-  Tag driver for Mediatek switches (NET_DSA_TAG_MTK) [Y/?] y
-  Tag driver for Microchip 8795/937x/9477/9893 families of switches (NET_DSA_TAG_KSZ) [N/m/y/?] n
-  Tag driver for Ocelot family of switches, using NPI port (NET_DSA_TAG_OCELOT) [N/m/y/?] n
-  Tag driver for Ocelot family of switches, using VLAN (NET_DSA_TAG_OCELOT_8021Q) [N/m/y/?] n
-  Tag driver for Qualcomm Atheros QCA8K switches (NET_DSA_TAG_QCA) [N/m/y/?] n
-  Tag driver for MxL862xx switches (NET_DSA_TAG_MXL862) [N/m/y/?] (NEW) make[8]: *** [scripts/kconfig/Makefile:85: syncconfig] Error 1
+PHY Device support and infrastructure (PHYLIB) [Y/?] y
+  Support LED triggers for tracking link state (LED_TRIGGER_PHY) [N/y/?] n
+  MDIO Bus/PHY emulation with fixed speed/link PHYs (FIXED_PHY) [Y/?] y
+  SFP cage support (SFP) [N/m/y/?] n
+  *
+  * Switch configuration API + drivers
+  *
+  Switch configuration API (SWCONFIG) [N/m/y/?] n
+  Driver for ADM6996 switches (ADM6996_PHY) [N/m/y/?] n
+  Driver for Atheros AR8216/8327 switches (AR8216_PHY) [N/m/y/?] n
+  Driver for IC+ IP17xx switches (IP17XX_PHY) [N/m/y/?] n
+  Lantiq XWAY Tantos (PSB6970) Ethernet switch (PSB6970_PHY) [N/m/y/?] n
+  Driver for Realtek RTL8306S switches (RTL8306_PHY) [N/m/y/?] n
+  Driver for the RTL8366 SMI interface (RTL8366_SMI) [N/m/y/?] n
+  Driver for the MediaTek MT753x switch (MT753X_GSW) [N/m/y/?] n
+  Driver for the Airoha AN8855 switch (AN8855_GSW) [N/m/y/?] n
+  *
+  * MII PHY device drivers
+  *
+  Aeonsemi AS21xxx PHYs (AS21XXX_PHY) [N/m/y/?] n
+  Drivers for Airoha AN8801 Gigabit PHYs (AIROHA_AN8801_PHY) [N/m/y/?] n
+  Airoha EN8801SC Gigabit PHY (AIROHA_EN8801SC_PHY) [Y/n/m/?] y
+  Drivers for Airoha AN8811HB 2.5G Gigabit PHY (AIR_AN8811HB_PHY) [N/m/y/?] n
+  Airoha AN8855 Internal Gigabit PHY (AIR_AN8855_PHY) [Y/n/m/?] y
+  Airoha EN8811H 2.5 Gigabit PHY (AIR_EN8811H_PHY) [M/n/y/?] m
+  AMD and Altima PHYs (AMD_PHY) [N/m/y/?] n
+  Analog Devices Industrial Ethernet PHYs (ADIN_PHY) [N/m/y/?] n
+  Analog Devices Industrial Ethernet T1L PHYs (ADIN1100_PHY) [N/m/y/?] n
+  Aquantia PHYs (AQUANTIA_PHY) [N/m/y/?] n
+  Asix PHYs (AX88796B_PHY) [N/m/y/?] n
+  Broadcom 54XX PHYs (BROADCOM_PHY) [N/m/y/?] n
+  Broadcom BCM54140 PHY (BCM54140_PHY) [N/m/y/?] n
+  Broadcom 7xxx SOCs internal PHYs (BCM7XXX_PHY) [N/m/y/?] n
+  Broadcom BCM84881 PHY (BCM84881_PHY) [N/m/y/?] n
+  Broadcom BCM8706 and BCM8727 PHYs (BCM87XX_PHY) [N/m/y/?] n
+  Cicada PHYs (CICADA_PHY) [N/m/y/?] n
+  Cortina EDC CDR 10G Ethernet PHY (CORTINA_PHY) [N/m/y/?] n
+  Davicom PHYs (DAVICOM_PHY) [N/m/y/?] n
+  ICPlus PHYs (ICPLUS_PHY) [Y/n/m/?] y
+  Intel LXT PHYs (LXT_PHY) [N/m/y/?] n
+  Intel XWAY PHYs (INTEL_XWAY_PHY) [N/m/y/?] n
+  LSI ET1011C PHY (LSI_ET1011C_PHY) [N/m/y/?] n
+  Marvell Alaska PHYs (MARVELL_PHY) [N/m/y/?] n
+  Marvell Alaska 10Gbit PHYs (MARVELL_10G_PHY) [N/m/y/?] n
+  Marvell 88Q2XXX PHY (MARVELL_88Q2XXX_PHY) [N/m/y/?] n
+  Marvell 88X2222 PHY (MARVELL_88X2222_PHY) [N/m/y/?] n
+  Maxlinear Ethernet PHYs (MAXLINEAR_GPHY) [Y/n/m/?] y
+  MediaTek Gigabit Ethernet PHYs (MEDIATEK_GE_PHY) [Y/?] y
+  MediaTek SoC Ethernet PHYs (MEDIATEK_GE_SOC_PHY) [Y/n/m/?] y
+  MediaTek 2.5Gb Ethernet PHYs (MEDIATEK_2P5GE_PHY) [N/m/y/?] (NEW) make[8]: *** [scripts/kconfig/Makefile:85: syncconfig] Error 1
 make[7]: *** [Makefile:688: syncconfig] Error 2
 make[6]: *** [/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.12.87/Makefile:789: include/config/auto.conf] Error 2
 make[5]: *** [Makefile:224: __sub-make] Error 2
@@ -715,7 +682,7 @@ make[4]: *** [Makefile:18: /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openw
 make[4]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek'
 make[3]: *** [Makefile:12: compile] Error 2
 make[3]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux'
-time: target/linux/compile#13.14#12.36#21.58
+time: target/linux/compile#16.81#17.56#24.54
     ERROR: target/linux failed to build.
 make[2]: *** [target/Makefile:32: target/linux/compile] Error 1
 make[2]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt'
@@ -763,25 +730,58 @@ make[5]: Entering directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/ope
 * Restart config...
 *
 *
-* Distributed Switch Architecture
+* PHY Device support and infrastructure
 *
-Distributed Switch Architecture (NET_DSA) [Y/n/m/?] y
-  No-op tag driver (NET_DSA_TAG_NONE) [N/m/y/?] n
-  Tag driver for Atheros AR9331 SoC with built-in switch (NET_DSA_TAG_AR9331) [N/m/y/?] n
-  Tag driver for Broadcom switches using in-frame headers (NET_DSA_TAG_BRCM) [N/m/y/?] n
-  Tag driver for BCM63xx legacy switches using in-frame headers (NET_DSA_TAG_BRCM_LEGACY) [N/m/y/?] n
-  Tag driver for BCM53xx legacy switches using in-frame headers (NET_DSA_TAG_BRCM_LEGACY_FCS) [N/m/y/?] n
-  Tag driver for Broadcom switches using prepended headers (NET_DSA_TAG_BRCM_PREPEND) [N/m/y/?] n
-  Tag driver for Hirschmann Hellcreek TSN switches (NET_DSA_TAG_HELLCREEK) [N/m/y/?] n
-  Tag driver for Lantiq / Intel GSWIP switches (NET_DSA_TAG_GSWIP) [N/m/y/?] n
-  Tag driver for Marvell switches using DSA headers (NET_DSA_TAG_DSA) [N/m/y/?] n
-  Tag driver for Marvell switches using EtherType DSA headers (NET_DSA_TAG_EDSA) [N/m/y/?] n
-  Tag driver for Mediatek switches (NET_DSA_TAG_MTK) [Y/?] y
-  Tag driver for Microchip 8795/937x/9477/9893 families of switches (NET_DSA_TAG_KSZ) [N/m/y/?] n
-  Tag driver for Ocelot family of switches, using NPI port (NET_DSA_TAG_OCELOT) [N/m/y/?] n
-  Tag driver for Ocelot family of switches, using VLAN (NET_DSA_TAG_OCELOT_8021Q) [N/m/y/?] n
-  Tag driver for Qualcomm Atheros QCA8K switches (NET_DSA_TAG_QCA) [N/m/y/?] n
-  Tag driver for MxL862xx switches (NET_DSA_TAG_MXL862) [N/m/y/?] (NEW) make[8]: *** [scripts/kconfig/Makefile:85: syncconfig] Error 1
+PHY Device support and infrastructure (PHYLIB) [Y/?] y
+  Support LED triggers for tracking link state (LED_TRIGGER_PHY) [N/y/?] n
+  MDIO Bus/PHY emulation with fixed speed/link PHYs (FIXED_PHY) [Y/?] y
+  SFP cage support (SFP) [N/m/y/?] n
+  *
+  * Switch configuration API + drivers
+  *
+  Switch configuration API (SWCONFIG) [N/m/y/?] n
+  Driver for ADM6996 switches (ADM6996_PHY) [N/m/y/?] n
+  Driver for Atheros AR8216/8327 switches (AR8216_PHY) [N/m/y/?] n
+  Driver for IC+ IP17xx switches (IP17XX_PHY) [N/m/y/?] n
+  Lantiq XWAY Tantos (PSB6970) Ethernet switch (PSB6970_PHY) [N/m/y/?] n
+  Driver for Realtek RTL8306S switches (RTL8306_PHY) [N/m/y/?] n
+  Driver for the RTL8366 SMI interface (RTL8366_SMI) [N/m/y/?] n
+  Driver for the MediaTek MT753x switch (MT753X_GSW) [N/m/y/?] n
+  Driver for the Airoha AN8855 switch (AN8855_GSW) [N/m/y/?] n
+  *
+  * MII PHY device drivers
+  *
+  Aeonsemi AS21xxx PHYs (AS21XXX_PHY) [N/m/y/?] n
+  Drivers for Airoha AN8801 Gigabit PHYs (AIROHA_AN8801_PHY) [N/m/y/?] n
+  Airoha EN8801SC Gigabit PHY (AIROHA_EN8801SC_PHY) [Y/n/m/?] y
+  Drivers for Airoha AN8811HB 2.5G Gigabit PHY (AIR_AN8811HB_PHY) [N/m/y/?] n
+  Airoha AN8855 Internal Gigabit PHY (AIR_AN8855_PHY) [Y/n/m/?] y
+  Airoha EN8811H 2.5 Gigabit PHY (AIR_EN8811H_PHY) [M/n/y/?] m
+  AMD and Altima PHYs (AMD_PHY) [N/m/y/?] n
+  Analog Devices Industrial Ethernet PHYs (ADIN_PHY) [N/m/y/?] n
+  Analog Devices Industrial Ethernet T1L PHYs (ADIN1100_PHY) [N/m/y/?] n
+  Aquantia PHYs (AQUANTIA_PHY) [N/m/y/?] n
+  Asix PHYs (AX88796B_PHY) [N/m/y/?] n
+  Broadcom 54XX PHYs (BROADCOM_PHY) [N/m/y/?] n
+  Broadcom BCM54140 PHY (BCM54140_PHY) [N/m/y/?] n
+  Broadcom 7xxx SOCs internal PHYs (BCM7XXX_PHY) [N/m/y/?] n
+  Broadcom BCM84881 PHY (BCM84881_PHY) [N/m/y/?] n
+  Broadcom BCM8706 and BCM8727 PHYs (BCM87XX_PHY) [N/m/y/?] n
+  Cicada PHYs (CICADA_PHY) [N/m/y/?] n
+  Cortina EDC CDR 10G Ethernet PHY (CORTINA_PHY) [N/m/y/?] n
+  Davicom PHYs (DAVICOM_PHY) [N/m/y/?] n
+  ICPlus PHYs (ICPLUS_PHY) [Y/n/m/?] y
+  Intel LXT PHYs (LXT_PHY) [N/m/y/?] n
+  Intel XWAY PHYs (INTEL_XWAY_PHY) [N/m/y/?] n
+  LSI ET1011C PHY (LSI_ET1011C_PHY) [N/m/y/?] n
+  Marvell Alaska PHYs (MARVELL_PHY) [N/m/y/?] n
+  Marvell Alaska 10Gbit PHYs (MARVELL_10G_PHY) [N/m/y/?] n
+  Marvell 88Q2XXX PHY (MARVELL_88Q2XXX_PHY) [N/m/y/?] n
+  Marvell 88X2222 PHY (MARVELL_88X2222_PHY) [N/m/y/?] n
+  Maxlinear Ethernet PHYs (MAXLINEAR_GPHY) [Y/n/m/?] y
+  MediaTek Gigabit Ethernet PHYs (MEDIATEK_GE_PHY) [Y/?] y
+  MediaTek SoC Ethernet PHYs (MEDIATEK_GE_SOC_PHY) [Y/n/m/?] y
+  MediaTek 2.5Gb Ethernet PHYs (MEDIATEK_2P5GE_PHY) [N/m/y/?] (NEW) make[8]: *** [scripts/kconfig/Makefile:85: syncconfig] Error 1
 make[7]: *** [Makefile:688: syncconfig] Error 2
 /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.12.87/Makefile:732: include/config/auto.conf: No such file or directory
 make[6]: *** [/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.12.87/Makefile:789: include/config/auto.conf] Error 2
@@ -791,7 +791,7 @@ make[4]: *** [Makefile:18: /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openw
 make[4]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek'
 make[3]: *** [Makefile:12: compile] Error 2
 make[3]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux'
-time: target/linux/compile#1.13#0.86#2.03
+time: target/linux/compile#1.52#1.17#2.73
     ERROR: target/linux failed to build.
 make[2]: *** [target/Makefile:32: target/linux/compile] Error 1
 make[2]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt'
