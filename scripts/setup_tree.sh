@@ -38,63 +38,64 @@ cp -avfL "$MTK"/autobuild/unified/filogic/25.12/files/. "$OWRT"/
 python3 - <<'STRIP_PATCH_PY'
 p = 'target/linux/mediatek/patches-6.12/999-ephy-en8811h-01-update-driver-to-v2.0.7.patch'
 lines = open(p).read().splitlines(keepends=True)
-out, block, adds = [], [], 0
-
-
-def flush():
-    global block, adds
-    if block and adds > 500:
-        print('strip oversized hunk: %d added lines' % adds)
+out, i, n = [], 0, len(lines)
+while i < n:
+    if lines[i].startswith('@@ '):
+        j = i + 1
+        while j < n and not lines[j].startswith('@@ ') and not lines[j].startswith('diff --git'):
+            j += 1
+        added = sum(1 for x in lines[i:j] if x.startswith('+') and not x.startswith('+++'))
+        if added > 500:
+            print('strip oversized hunk:', lines[i].strip(), 'added', added)
+        else:
+            out.extend(lines[i:j])
+        i = j
     else:
-        out.extend(block)
-    block, adds = [], 0
-
-
-for ln in lines:
-    if ln.startswith('@@'):
-        flush()
-        block, adds = [ln], 0
-    elif block:
-        block.append(ln)
-        if ln.startswith('+'):
-            adds += 1
-    else:
-        out.append(ln)
-flush()
+        out.append(lines[i])
+        i += 1
 open(p, 'w').write(''.join(out))
 STRIP_PATCH_PY
 
 # ---------- 3. mac80211 patches-base ----------
 echo "===== [3/7] apply mac80211 patches-base ====="
-for p in "$MTK"/autobuild/unified/filogic/mac80211/25.12/patches-base/*.patch; do
+MAC="$MTK"/autobuild/unified/filogic/mac80211/25.12
+for p in "$MAC"/patches-base/*.patch; do
 	echo "-- $(basename "$p")"
-	if patch -p1 -N --no-backup-if-mismatch --batch < "$p"; then
-		echo "   OK"
-	else
-		# 0008-* 与 v25.12.4 冲突，容忍；其余打印但继续（由后续 build 暴露）
-		echo "   WARN: $(basename "$p") not applied cleanly"
+	if ! patch -p1 -N --no-backup-if-mismatch < "$p"; then
+		if [[ "$(basename "$p")" == 0008-* ]]; then
+			echo "WARN: $(basename "$p") failed (expected on v25.12.4); wpad-openssl handled via sed"
+			find . -name "*.rej" -delete
+		else
+			echo "FATAL: failed to apply $p"
+			exit 1
+		fi
 	fi
 done
-sed -i 's/wpad-basic-mbedtls/wpad-openssl/g' target/linux/mediatek/filogic/target.mk || true
+# 0008 的等价修改：默认 wpad 改为 openssl 完整版
+sed -i 's/wpad-basic-mbedtls/wpad-openssl/g' target/linux/mediatek/filogic/target.mk
 
-# ---------- 4. remove_list ----------
-echo "===== [4/7] apply remove_list ====="
-if [ -f "$MTK"/remove_list.txt ]; then
-	while IFS= read -r f; do
-		[ -n "$f" ] || continue
-		rm -rf "./$f"
-	done < "$MTK"/remove_list.txt
-fi
+# ---------- 4. remove_list 删除旧补丁/源码 ----------
+echo "===== [4/7] remove_list ====="
+while IFS= read -r rel; do
+	[ -n "$rel" ] || continue
+	case "$rel" in \#*) continue ;; esac
+	if [ -e "$rel" ]; then
+		echo "rm -rf $rel"
+		rm -rf "$rel"
+	fi
+done < "$MAC/remove_list.txt"
 
-# ---------- 5. mac80211 files 覆盖层 ----------
-echo "===== [5/7] copy mac80211 files ====="
-cp -avfL "$MTK"/autobuild/unified/filogic/mac80211/25.12/files/. "$OWRT"/
+# ---------- 5. mac80211 files ----------
+echo "===== [5/7] copy mac80211 25.12/files ====="
+cp -avfL "$MAC"/files/. "$OWRT"/
 
-# 上一步会把 999-wed-06（改 mt7988d-rfb.dts，25.12.4 树里没这文件）重新拷回来，
-# 必须在拷贝之后删除，否则 kernel prepare 阶段 "No file to patch" 直接失败。
+# 999-wed-06 也会被步骤 5 的 mac80211 files 重新拷回来；必须在步骤 5 之后删。
+# 它只给 mt7988d-rfb.dts 增加 WED option-type-2 节点，而 v25.12.4 的 6.12.87
+# 树里没有该 DTS，patch 会 "No file to patch" 导致 kernel prepare 失败。
+# 该补丁与 MT7981/PA317M 无关，直接移除。
 rm -f target/linux/mediatek/patches-6.12/999-wed-06-dts-88d-option-type-2-support.patch
 
-# ---------- 6. PA317M 设备接入 ----------
+# ---------- 6. PA317M device integration ----------
 echo "===== [6/7] integrate PA317M ====="
 cp -f "$REPO"/device/dts/mt7981b-jcg-pa317m.dts target/linux/mediatek/dts/
 
@@ -102,7 +103,8 @@ if ! grep -q "Device/jcg_pa317m" target/linux/mediatek/image/filogic.mk; then
 	cat "$REPO"/device/filogic.mk.fragment >> target/linux/mediatek/image/filogic.mk
 fi
 
-python3 - <<'PY'
+python3 - "$REPO" <<'PY'
+import sys
 p = 'target/linux/mediatek/filogic/base-files/etc/board.d/02_network'
 s = open(p).read()
 if 'jcg,pa317m' not in s:
