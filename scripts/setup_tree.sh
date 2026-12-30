@@ -87,9 +87,9 @@ else:
 PY
 
 # EN8801SC (LAN 1G PHY)：led_cfg 表内 LED_ENABLE 全改 LED_DISABLE
-sed -i 's/^\t{LED_ENABLE, /\t{LED_DISABLE, /' target/linux/mediatek/files/drivers/net/phy/en8801sc.c
+sed -i -E 's/^[[:space:]]*\{LED_ENABLE, /\t{LED_DISABLE, /' target/linux/mediatek/files/drivers/net/phy/en8801sc.c
 echo "en8801sc led_cfg:"
-grep -n "^\t{LED_" target/linux/mediatek/files/drivers/net/phy/en8801sc.c
+grep -n "{LED_" target/linux/mediatek/files/drivers/net/phy/en8801sc.c || true
 
 # EN8811H (WAN 2.5G PHY)：v2.0.7 驱动的 LED 关闭 follow-up 补丁
 cp -f "$REPO"/device/patches/999-ephy-en8811h-02-pa317m-disable-leds.patch \
