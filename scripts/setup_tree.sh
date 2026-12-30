@@ -31,6 +31,30 @@ cp -avfL "$MTK"/25.12/files/. "$OWRT"/
 echo "===== copy autobuild/unified/filogic/25.12/files ====="
 cp -avfL "$MTK"/autobuild/unified/filogic/25.12/files/. "$OWRT"/
 
+# v2.0.7 驱动补丁的最后一个 hunk（1614 行 debugfs 代码）基于旧内核上下文，
+# 在 v25.12.4 的 6.12.87 上会 Hunk FAILED 导致 kernel prepare 失败；该 hunk 仅
+# 新增 CONFIG_AIR_EN8811H_PHY_DEBUGFS 调试节点与 suspend/resume，与网口功能无关。
+# 这里自动剥离该超大 hunk，其余 21 个功能 hunk 正常应用。
+python3 - <<'STRIP_PATCH_PY'
+p = 'target/linux/mediatek/patches-6.12/999-ephy-en8811h-01-update-driver-to-v2.0.7.patch'
+lines = open(p).read().splitlines(keepends=True)
+out, i, n = [], 0, len(lines)
+while i < n:
+    if lines[i].startswith('@@ '):
+        j = i + 1
+        while j < n and not lines[j].startswith('@@ ') and not lines[j].startswith('diff --git'):
+            j += 1
+        added = sum(1 for x in lines[i:j] if x.startswith('+') and not x.startswith('+++'))
+        if added > 500:
+            print('strip oversized hunk:', lines[i].strip(), 'added', added)
+        else:
+            out.extend(lines[i:j])
+        i = j
+    else:
+        out.append(lines[i])
+        i += 1
+open(p, 'w').write(''.join(out))
+STRIP_PATCH_PY
 # ---------- 3. mac80211 patches-base ----------
 echo "===== [3/7] apply mac80211 patches-base ====="
 MAC="$MTK"/autobuild/unified/filogic/mac80211/25.12
