@@ -58,9 +58,9 @@ jobs:
           set +e
           bash -x "$GITHUB_WORKSPACE/scripts/setup_tree.sh" "$GITHUB_WORKSPACE/mtkfeeds" "$GITHUB_WORKSPACE" > "$GITHUB_WORKSPACE/setup.log" 2>&1
           rc=$?
-          tail -n 60 "$GITHUB_WORKSPACE/setup.log"
+          tail -n 40 "$GITHUB_WORKSPACE/setup.log"
           if [ "$rc" -ne 0 ]; then
-            tail -n 15 "$GITHUB_WORKSPACE/setup.log" | while IFS= read -r line; do
+            tail -n 6 "$GITHUB_WORKSPACE/setup.log" | while IFS= read -r line; do
               echo "::error title=SETUP_FAIL::${line//$'\r'/}"
             done
           fi
