@@ -1,0 +1,121 @@
+name: Build PA317M OpenWrt 25.12 (mtk feed HNAT)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+
+    steps:
+      - name: Free disk space
+        uses: jlumbroso/free-disk-space@main
+        with:
+          tool-cache: true
+          android: true
+          dotnet: true
+          haskell: true
+          large-packages: true
+          docker-images: true
+          swap-storage: true
+
+      - name: Checkout build scripts
+        uses: actions/checkout@v4
+
+      - name: Install build dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y build-essential clang flex bison g++ gawk \
+            gcc-multilib g++-multilib gettext git libncurses-dev libssl-dev \
+            python3 python3-distutils python3-setuptools rsync swig unzip zlib1g-dev \
+            file wget patch time xsltproc libelf-dev ecj fastjar java-propose-classpath
+
+      - name: Clone OpenWrt v25.12.4
+        run: |
+          git clone --depth 1 --branch v25.12.4 https://github.com/openwrt/openwrt.git openwrt
+
+      - name: Clone mtk-openwrt-feeds (db891987)
+        run: |
+          mkdir mtkfeeds
+          cd mtkfeeds
+          git init -q
+          git remote add origin https://github.com/mediatek/mtk-openwrt-feeds.git
+          git fetch --depth 1 origin db891987bb75c9b396d9d00730aa007230c92561
+          git checkout -q FETCH_HEAD
+          cd ..
+
+      - name: Clean mtk feed (thread-8477139)
+        run: bash scripts/clean_mtk_feeds.sh "$PWD/mtkfeeds"
+
+      - name: Apply mtk feed + PA317M device
+        run: |
+          cd openwrt
+          bash "$GITHUB_WORKSPACE/scripts/setup_tree.sh" "$GITHUB_WORKSPACE/mtkfeeds" "$GITHUB_WORKSPACE"
+
+      - name: Configure
+        run: |
+          cd openwrt
+          cp "$GITHUB_WORKSPACE/configs/pa317m.seed" .config
+          make defconfig
+          grep -E "CONFIG_TARGET_mediatek_filogic_DEVICE_jcg_pa317m|CONFIG_PACKAGE_luci=|CONFIG_PACKAGE_kmod-nft-offload|CONFIG_PACKAGE_wpad-openssl|CONFIG_PACKAGE_kmod-phy-airoha-en8811h" .config || true
+
+      - name: Download sources
+        run: |
+          cd openwrt
+          make download -j8 V=s || make download -j1 V=s
+
+      - name: Build firmware
+        run: |
+          cd openwrt
+          set -o pipefail
+          make -j"$(nproc)" V=s 2>&1 | tee build.log || make -j1 V=s 2>&1 | tee -a build.log
+
+      - name: Post-process & collect artifacts
+        run: |
+          cd openwrt
+          mkdir -p "$GITHUB_WORKSPACE/out"
+          RAW=$(ls bin/targets/mediatek/filogic/*jcg_pa317m-squashfs-sysupgrade.bin | head -n1)
+          echo "RAW=$RAW"
+          OUT="$GITHUB_WORKSPACE/out/pa317m-openwrt-25.12.4-sysupgrade.bin"
+          if python3 "$GITHUB_WORKSPACE/scripts/postprocess.py" "$RAW" /tmp/pp \
+               "$PWD/staging_dir/host/bin/fwtool" "$OUT"; then
+            echo "postprocess OK (FIT /rootfs node + metadata)"
+          else
+            echo "WARN: postprocess failed, fallback to raw sysupgrade.bin"
+            cp "$RAW" "$OUT"
+          fi
+          cp "$RAW" "$GITHUB_WORKSPACE/out/pa317m-openwrt-25.12.4-sysupgrade-raw.bin"
+          for f in bin/targets/mediatek/filogic/*jcg_pa317m*.manifest bin/targets/mediatek/filogic/*jcg_pa317m*initramfs*.bin; do
+            [ -e "$f" ] && cp "$f" "$GITHUB_WORKSPACE/out/" || true
+          done
+          cp build.log "$GITHUB_WORKSPACE/out/build.log"
+          cd "$GITHUB_WORKSPACE/out" && sha256sum pa317m-openwrt-25.12.4-sysupgrade.bin > sha256sums.txt && cat sha256sums.txt
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: pa317m-openwrt-25.12.4-${{ github.run_number }}
+          path: out/*
+          retention-days: 30
+
+      - name: Create GitHub Release
+        if: success()
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: pa317m-v25.12.4-build${{ github.run_number }}
+          name: PA317M OpenWrt 25.12.4 build ${{ github.run_number }}
+          prerelease: true
+          body: |
+            自动构建：OpenWrt v25.12.4 + mtk-openwrt-feeds db891987（恩山 thread-8477139 方案）
+            设备：JCG PA317M (MT7981B / EN8801SC LAN / EN8811H WAN)
+            默认：DHCP、Wi-Fi 2.4G + 5G HE160 ch36、LED 全关、firewall flow_offloading(_hw)=1
+          files: |
+            out/pa317m-openwrt-25.12.4-sysupgrade.bin
+            out/sha256sums.txt
+            out/build.log
