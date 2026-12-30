@@ -1,0 +1,24 @@
+--- a/drivers/net/phy/air_en8811h.c
++++ b/drivers/net/phy/air_en8811h.c
+@@ -1002,9 +1002,9 @@
+ 	priv->mcu_needs_restart = false;
+ 	priv->restart_mcu =	false;
+ 
+-	priv->led[0].rules = AIR_DEFAULT_TRIGGER_LED0;
+-	priv->led[1].rules = AIR_DEFAULT_TRIGGER_LED1;
+-	priv->led[2].rules = AIR_DEFAULT_TRIGGER_LED2;
++	priv->led[0].rules = 0;
++	priv->led[1].rules = 0;
++	priv->led[2].rules = 0;
+ 
+ 	/* MDIO_DEVS1/2 empty, so set mmds_present bits here */
+ 	phydev->c45_ids.mmds_present |= MDIO_DEVS_PMAPMD | MDIO_DEVS_AN;
+@@ -1141,7 +1141,7 @@
+ 		return ret;
+ 
+ 	ret = air_leds_init(phydev, EN8811H_LED_COUNT, AIR_PHY_LED_DUR,
+-			    AIR_LED_MODE_USER_DEFINE);
++			    AIR_LED_MODE_DISABLE);
+ 	if (ret < 0) {
+ 		phydev_err(phydev, "Failed to initialize leds: %d\n", ret);
+ 		return ret;

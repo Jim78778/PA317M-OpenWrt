@@ -1,0 +1,19 @@
+
+define Device/jcg_pa317m
+  DEVICE_VENDOR := JCG
+  DEVICE_MODEL := PA317M
+  DEVICE_DTS := mt7981b-jcg-pa317m
+  DEVICE_DTS_DIR := ../dts
+  DEVICE_DTS_LOADADDR := 0x47000000
+  DEVICE_PACKAGES := kmod-mt7915e kmod-mt7981-firmware mt7981-wo-firmware \
+		     kmod-phy-airoha-en8811h airoha-en8811h-firmware \
+		     kmod-leds-gpio
+  BLOCKSIZE := 128k
+  PAGESIZE := 2048
+  UBINIZE_OPTS := -E 5
+  KERNEL_IN_UBI := 1
+  IMAGE_SIZE := 65536k
+  IMAGES := sysupgrade.bin
+  IMAGE/sysupgrade.bin := sysupgrade-tar | append-metadata
+endef
+TARGET_DEVICES += jcg_pa317m
