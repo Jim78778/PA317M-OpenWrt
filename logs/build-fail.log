@@ -1,3 +1,112 @@
+  HDRINST usr/include/linux/zorro_ids.h
+  HDRINST usr/include/linux/cramfs_fs.h
+  HDRINST usr/include/linux/netconf.h
+  HDRINST usr/include/linux/utsname.h
+  HDRINST usr/include/linux/cec.h
+  HDRINST usr/include/linux/soundcard.h
+  HDRINST usr/include/linux/handshake.h
+  HDRINST usr/include/linux/atmmpc.h
+  HDRINST usr/include/linux/sockios.h
+  HDRINST usr/include/linux/atmdev.h
+  HDRINST usr/include/linux/swab.h
+  HDRINST usr/include/linux/if_ether.h
+  HDRINST usr/include/linux/gen_stats.h
+  HDRINST usr/include/linux/arm_sdei.h
+  HDRINST usr/include/linux/openvswitch.h
+  HDRINST usr/include/linux/limits.h
+  HDRINST usr/include/linux/stm.h
+  HDRINST usr/include/linux/videodev2.h
+  HDRINST usr/include/linux/input-event-codes.h
+  HDRINST usr/include/linux/if_eql.h
+  HDRINST usr/include/linux/mctp.h
+  HDRINST usr/include/linux/virtio_scsi.h
+  HDRINST usr/include/linux/npcm-video.h
+  HDRINST usr/include/linux/atm_nicstar.h
+  HDRINST usr/include/linux/quota.h
+  HDRINST usr/include/linux/v4l2-subdev.h
+  HDRINST usr/include/linux/vbox_vmmdev_types.h
+  HDRINST usr/include/linux/dccp.h
+  HDRINST usr/include/linux/inet_diag.h
+  HDRINST usr/include/linux/input.h
+  HDRINST usr/include/linux/tty_flags.h
+  HDRINST usr/include/linux/packet_diag.h
+  HDRINST usr/include/linux/ext4.h
+  HDRINST usr/include/linux/nvme_ioctl.h
+  HDRINST usr/include/linux/if_hippi.h
+  HDRINST usr/include/linux/ppp_defs.h
+  HDRINST usr/include/linux/taskstats.h
+  HDRINST usr/include/linux/io_uring.h
+  HDRINST usr/include/linux/um_timetravel.h
+  HDRINST usr/include/linux/virtio_blk.h
+  HDRINST usr/include/linux/dma-heap.h
+  HDRINST usr/include/linux/times.h
+  HDRINST usr/include/linux/kcm.h
+  HDRINST usr/include/linux/gtp.h
+  HDRINST usr/include/linux/virtio_gpu.h
+  HDRINST usr/include/linux/hdlc/ioctl.h
+  HDRINST usr/include/linux/ife.h
+  HDRINST usr/include/linux/filter.h
+  HDRINST usr/include/linux/posix_acl_xattr.h
+  HDRINST usr/include/linux/sonet.h
+  HDRINST usr/include/linux/tty.h
+  HDRINST usr/include/linux/switchtec_ioctl.h
+  HDRINST usr/include/linux/byteorder/big_endian.h
+  HDRINST usr/include/linux/byteorder/little_endian.h
+  HDRINST usr/include/linux/l2tp.h
+  HDRINST usr/include/linux/pr.h
+  HDRINST usr/include/linux/rio_cm_cdev.h
+  HDRINST usr/include/linux/acct.h
+  HDRINST usr/include/linux/vbox_err.h
+  HDRINST usr/include/linux/capability.h
+  HDRINST usr/include/linux/shm.h
+  HDRINST usr/include/linux/target_core_user.h
+  HDRINST usr/include/linux/coda.h
+  HDRINST usr/include/linux/nsfs.h
+  HDRINST usr/include/linux/ipv6.h
+  HDRINST usr/include/linux/fs.h
+  HDRINST usr/include/linux/atm_idt77105.h
+  HDRINST usr/include/linux/netfilter_ipv4/ipt_LOG.h
+  HDRINST usr/include/linux/netfilter_ipv4/ip_tables.h
+  HDRINST usr/include/linux/netfilter_ipv4/ipt_ttl.h
+  HDRINST usr/include/linux/netfilter_ipv4/ipt_TTL.h
+  HDRINST usr/include/linux/netfilter_ipv4/ipt_REJECT.h
+  HDRINST usr/include/linux/netfilter_ipv4/ipt_ECN.h
+  HDRINST usr/include/linux/netfilter_ipv4/ipt_ah.h
+  HDRINST usr/include/linux/netfilter_ipv4/ipt_ecn.h
+  HDRINST usr/include/linux/netfilter_ipv4/ipt_CLUSTERIP.h
+  HDRINST usr/include/linux/netdev.h
+  HDRINST usr/include/linux/perf_event.h
+  HDRINST usr/include/linux/bsg.h
+  HDRINST usr/include/linux/kernel-page-flags.h
+  HDRINST usr/include/linux/if.h
+  HDRINST usr/include/linux/max2175.h
+  HDRINST usr/include/linux/pfrut.h
+  HDRINST usr/include/linux/ip6_tunnel.h
+  HDRINST usr/include/linux/toshiba.h
+  HDRINST usr/include/linux/dlmconstants.h
+  HDRINST usr/include/linux/icmpv6.h
+  HDRINST usr/include/linux/idxd.h
+  HDRINST usr/include/linux/suspend_ioctls.h
+  HDRINST usr/include/linux/ivtvfb.h
+  HDRINST usr/include/linux/psp-sev.h
+  HDRINST usr/include/linux/xdp_diag.h
+  HDRINST usr/include/linux/v4l2-mediabus.h
+  HDRINST usr/include/linux/can.h
+  HDRINST usr/include/linux/tc_ematch/tc_em_meta.h
+  HDRINST usr/include/linux/tc_ematch/tc_em_ipt.h
+  HDRINST usr/include/linux/tc_ematch/tc_em_cmp.h
+  HDRINST usr/include/linux/tc_ematch/tc_em_nbyte.h
+  HDRINST usr/include/linux/tc_ematch/tc_em_text.h
+  HDRINST usr/include/linux/ioam6_iptunnel.h
+  HDRINST usr/include/linux/virtio_i2c.h
+  HDRINST usr/include/linux/userfaultfd.h
+  HDRINST usr/include/linux/kernel.h
+  HDRINST usr/include/linux/hw_breakpoint.h
+  HDRINST usr/include/linux/xilinx-v4l2-controls.h
+  HDRINST usr/include/linux/netlink.h
+  HDRINST usr/include/linux/vdpa.h
+  HDRINST usr/include/linux/ndctl.h
+  HDRINST usr/include/linux/virtio_input.h
   HDRINST usr/include/linux/dma-buf.h
   HDRINST usr/include/linux/mmtimer.h
   HDRINST usr/include/linux/virtio_gpio.h
@@ -682,116 +791,7 @@ make[4]: *** [Makefile:18: /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openw
 make[4]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek'
 make[3]: *** [Makefile:12: compile] Error 2
 make[3]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux'
-time: target/linux/compile#16.81#17.56#24.54
-    ERROR: target/linux failed to build.
-make[2]: *** [target/Makefile:32: target/linux/compile] Error 1
-make[2]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt'
-make[1]: *** [target/Makefile:25: /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/stamp/.target_compile] Error 2
-make[1]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt'
-make: *** [/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/include/toplevel.mk:233: world] Error 2
-WARNING: Makefile 'package/feeds/luci/luci-app-mjpg-streamer/Makefile' has a dependency on 'mjpg-streamer', which does not exist
-WARNING: Makefile 'package/feeds/packages/onionshare-cli/Makefile' has a dependency on 'python3-pysocks', which does not exist
-WARNING: Makefile 'package/feeds/packages/onionshare-cli/Makefile' has a dependency on 'python3-unidecode', which does not exist
-make[2]: Entering directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/scripts/config'
-make[2]: 'conf' is up to date.
-make[2]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/scripts/config'
-make[1]: Entering directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt'
-make[2]: Entering directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt'
-+ mkdir -p /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl
-+ cd /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl
-+ mkdir -p bin lib stamp usr/include usr/lib
-mkdir -p /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/stamp
-touch /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/.prepared
-make[3]: Entering directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux'
-make[4]: Entering directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek'
-rm -f /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.12.87/localversion
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/scripts/kconfig.pl  + /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/generic/config-6.12 /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/filogic/config-6.12 > /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.12.87/.config.target
-awk '/^(#[[:space:]]+)?CONFIG_KERNEL/{sub("CONFIG_KERNEL_","CONFIG_");print}' /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/.config >> /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.12.87/.config.target
-echo "# CONFIG_KALLSYMS_EXTRA_PASS is not set" >> /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.12.87/.config.target
-echo "# CONFIG_KALLSYMS_ALL is not set" >> /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.12.87/.config.target
-echo "CONFIG_KALLSYMS_UNCOMPRESSED=y" >> /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.12.87/.config.target
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/scripts/package-metadata.pl kconfig /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/tmp/.packageinfo /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/.config 6.12 > /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.12.87/.config.override
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/scripts/kconfig.pl 'm+' '+' /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.12.87/.config.target /dev/null /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.12.87/.config.override > /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.12.87/.config.set
-mv /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.12.87/.config.set /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.12.87/.config.old
-grep -v INITRAMFS /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.12.87/.config.old > /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.12.87/.config.set
-echo 'CONFIG_INITRAMFS_SOURCE=""' >> /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.12.87/.config.set
-echo '# CONFIG_INITRAMFS_FORCE is not set' >> /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.12.87/.config.set
-echo "# CONFIG_INITRAMFS_PRESERVE_MTIME is not set" >> /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.12.87/.config.set
-rm -rf /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/modules
-cmp -s /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.12.87/.config.set /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.12.87/.config.prev || { cp /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.12.87/.config.set /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.12.87/.config; cp /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.12.87/.config.set /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.12.87/.config.prev; }
-export MAKEFLAGS= ; [ -d /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.12.87/user_headers ] || make -C /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.12.87 KCFLAGS="-fmacro-prefix-map=/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl=target-aarch64_cortex-a53_musl -fno-caller-saves " HOSTCFLAGS="-O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include -Wall -Wmissing-prototypes -Wstrict-prototypes" CROSS_COMPILE="aarch64-openwrt-linux-musl-" ARCH="arm64" KBUILD_HAVE_NLS=no KBUILD_BUILD_USER="" KBUILD_BUILD_HOST="" KBUILD_BUILD_TIMESTAMP="Wed May 13 22:42:09 2026" KBUILD_BUILD_VERSION="0" KBUILD_HOSTLDFLAGS="-L/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/lib" CONFIG_SHELL="bash" V=''  cmd_syscalls=  CC="aarch64-openwrt-linux-musl-gcc" KERNELRELEASE=6.12.87  INSTALL_HDR_PATH=/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.12.87/user_headers headers_install
-grep '=[ym]' /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.12.87/.config.set | LC_ALL=C sort | /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/mkhash md5 > /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.12.87/.vermagic
-touch /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.12.87/.configured
-rm -f /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.12.87/vmlinux /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.12.87/System.map
-make -C /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.12.87 KCFLAGS="-fmacro-prefix-map=/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl=target-aarch64_cortex-a53_musl -fno-caller-saves " HOSTCFLAGS="-O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include -Wall -Wmissing-prototypes -Wstrict-prototypes" CROSS_COMPILE="aarch64-openwrt-linux-musl-" ARCH="arm64" KBUILD_HAVE_NLS=no KBUILD_BUILD_USER="" KBUILD_BUILD_HOST="" KBUILD_BUILD_TIMESTAMP="Wed May 13 22:42:09 2026" KBUILD_BUILD_VERSION="0" KBUILD_HOSTLDFLAGS="-L/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/lib" CONFIG_SHELL="bash" V=''  cmd_syscalls=  CC="aarch64-openwrt-linux-musl-gcc" KERNELRELEASE=6.12.87 Image dtbs modules
-make[5]: Entering directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.12.87'
-  SYNC    include/config/auto.conf
-*
-* Restart config...
-*
-*
-* PHY Device support and infrastructure
-*
-PHY Device support and infrastructure (PHYLIB) [Y/?] y
-  Support LED triggers for tracking link state (LED_TRIGGER_PHY) [N/y/?] n
-  MDIO Bus/PHY emulation with fixed speed/link PHYs (FIXED_PHY) [Y/?] y
-  SFP cage support (SFP) [N/m/y/?] n
-  *
-  * Switch configuration API + drivers
-  *
-  Switch configuration API (SWCONFIG) [N/m/y/?] n
-  Driver for ADM6996 switches (ADM6996_PHY) [N/m/y/?] n
-  Driver for Atheros AR8216/8327 switches (AR8216_PHY) [N/m/y/?] n
-  Driver for IC+ IP17xx switches (IP17XX_PHY) [N/m/y/?] n
-  Lantiq XWAY Tantos (PSB6970) Ethernet switch (PSB6970_PHY) [N/m/y/?] n
-  Driver for Realtek RTL8306S switches (RTL8306_PHY) [N/m/y/?] n
-  Driver for the RTL8366 SMI interface (RTL8366_SMI) [N/m/y/?] n
-  Driver for the MediaTek MT753x switch (MT753X_GSW) [N/m/y/?] n
-  Driver for the Airoha AN8855 switch (AN8855_GSW) [N/m/y/?] n
-  *
-  * MII PHY device drivers
-  *
-  Aeonsemi AS21xxx PHYs (AS21XXX_PHY) [N/m/y/?] n
-  Drivers for Airoha AN8801 Gigabit PHYs (AIROHA_AN8801_PHY) [N/m/y/?] n
-  Airoha EN8801SC Gigabit PHY (AIROHA_EN8801SC_PHY) [Y/n/m/?] y
-  Drivers for Airoha AN8811HB 2.5G Gigabit PHY (AIR_AN8811HB_PHY) [N/m/y/?] n
-  Airoha AN8855 Internal Gigabit PHY (AIR_AN8855_PHY) [Y/n/m/?] y
-  Airoha EN8811H 2.5 Gigabit PHY (AIR_EN8811H_PHY) [M/n/y/?] m
-  AMD and Altima PHYs (AMD_PHY) [N/m/y/?] n
-  Analog Devices Industrial Ethernet PHYs (ADIN_PHY) [N/m/y/?] n
-  Analog Devices Industrial Ethernet T1L PHYs (ADIN1100_PHY) [N/m/y/?] n
-  Aquantia PHYs (AQUANTIA_PHY) [N/m/y/?] n
-  Asix PHYs (AX88796B_PHY) [N/m/y/?] n
-  Broadcom 54XX PHYs (BROADCOM_PHY) [N/m/y/?] n
-  Broadcom BCM54140 PHY (BCM54140_PHY) [N/m/y/?] n
-  Broadcom 7xxx SOCs internal PHYs (BCM7XXX_PHY) [N/m/y/?] n
-  Broadcom BCM84881 PHY (BCM84881_PHY) [N/m/y/?] n
-  Broadcom BCM8706 and BCM8727 PHYs (BCM87XX_PHY) [N/m/y/?] n
-  Cicada PHYs (CICADA_PHY) [N/m/y/?] n
-  Cortina EDC CDR 10G Ethernet PHY (CORTINA_PHY) [N/m/y/?] n
-  Davicom PHYs (DAVICOM_PHY) [N/m/y/?] n
-  ICPlus PHYs (ICPLUS_PHY) [Y/n/m/?] y
-  Intel LXT PHYs (LXT_PHY) [N/m/y/?] n
-  Intel XWAY PHYs (INTEL_XWAY_PHY) [N/m/y/?] n
-  LSI ET1011C PHY (LSI_ET1011C_PHY) [N/m/y/?] n
-  Marvell Alaska PHYs (MARVELL_PHY) [N/m/y/?] n
-  Marvell Alaska 10Gbit PHYs (MARVELL_10G_PHY) [N/m/y/?] n
-  Marvell 88Q2XXX PHY (MARVELL_88Q2XXX_PHY) [N/m/y/?] n
-  Marvell 88X2222 PHY (MARVELL_88X2222_PHY) [N/m/y/?] n
-  Maxlinear Ethernet PHYs (MAXLINEAR_GPHY) [Y/n/m/?] y
-  MediaTek Gigabit Ethernet PHYs (MEDIATEK_GE_PHY) [Y/?] y
-  MediaTek SoC Ethernet PHYs (MEDIATEK_GE_SOC_PHY) [Y/n/m/?] y
-  MediaTek 2.5Gb Ethernet PHYs (MEDIATEK_2P5GE_PHY) [N/m/y/?] (NEW) make[8]: *** [scripts/kconfig/Makefile:85: syncconfig] Error 1
-make[7]: *** [Makefile:688: syncconfig] Error 2
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.12.87/Makefile:732: include/config/auto.conf: No such file or directory
-make[6]: *** [/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.12.87/Makefile:789: include/config/auto.conf] Error 2
-make[5]: *** [Makefile:224: __sub-make] Error 2
-make[5]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.12.87'
-make[4]: *** [Makefile:18: /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.12.87/.modules] Error 2
-make[4]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek'
-make[3]: *** [Makefile:12: compile] Error 2
-make[3]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux'
-time: target/linux/compile#1.52#1.17#2.73
+time: target/linux/compile#18.63#10.71#21.35
     ERROR: target/linux failed to build.
 make[2]: *** [target/Makefile:32: target/linux/compile] Error 1
 make[2]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt'
