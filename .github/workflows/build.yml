@@ -82,8 +82,18 @@ jobs:
       - name: Configure
         run: |
           cd openwrt
+          set +e
           cp "$GITHUB_WORKSPACE/configs/pa317m.seed" .config
-          make defconfig
+          make defconfig > "$GITHUB_WORKSPACE/defconfig.log" 2>&1
+          drc=$?
+          echo "defconfig rc=$drc"
+          tail -n 40 "$GITHUB_WORKSPACE/defconfig.log"
+          if [ "$drc" -ne 0 ]; then
+            tail -n 10 "$GITHUB_WORKSPACE/defconfig.log" | cut -c1-400 | while IFS= read -r line; do
+              echo "::error title=DEFCONFIG_FAIL::${line//$'\r'/}"
+            done
+            exit 1
+          fi
           grep -E "CONFIG_TARGET_mediatek_filogic_DEVICE_jcg_pa317m|CONFIG_PACKAGE_luci=|CONFIG_LUCI_LANG_zh_Hans|CONFIG_PACKAGE_luci-i18n-base-zh-cn|CONFIG_PACKAGE_kmod-nft-offload|CONFIG_PACKAGE_wpad-openssl|CONFIG_PACKAGE_kmod-phy-airoha-en8811h" .config || true
           if ! grep -qx "CONFIG_TARGET_mediatek_filogic_DEVICE_jcg_pa317m=y" .config; then
             echo "::error title=CONFIG_MISSING::pa317m profile missing"
@@ -140,6 +150,9 @@ jobs:
         run: |
           mkdir -p logs
           tail -n 800 openwrt/build.log > logs/build-fail.log 2>/dev/null || tail -n 800 openwrt/conf.log > logs/build-fail.log 2>/dev/null || true
+          # setup 阶段失败时 build.log 根本不存在，之前漏归档导致无法定位，这里必须补上
+          if [ -s setup.log ]; then tail -n 300 setup.log > logs/setup-fail.log; fi
+          if [ -s defconfig.log ]; then tail -n 200 defconfig.log > logs/defconfig-fail.log; fi
           if [ -s normalize.log ]; then tail -n 200 normalize.log > logs/normalize-fail.log; fi
           if [ -s openwrt/prep.log ]; then tail -n 120 openwrt/prep.log > logs/prep-fail.log; fi
           if [ -s openwrt/conf.log ]; then tail -n 120 openwrt/conf.log > logs/conf-fail.log; fi
@@ -181,6 +194,8 @@ jobs:
             openwrt/conf.log
             openwrt/prep.log
             normalize.log
+            setup.log
+            defconfig.log
           retention-days: 14
 
       - name: Upload artifact
