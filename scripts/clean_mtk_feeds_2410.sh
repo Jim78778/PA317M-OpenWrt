@@ -1,7 +1,7 @@
 #!/bin/bash
-# PA317M 的 24.10（kernel 6.6）专用 feed 清理：只保留 24.10 分支，删掉其他版本目录。
-# 注意：不能复用 clean_mtk_feeds.sh，那个脚本里有 `rm -rf 21.02/ 24.10/ master/`，
-#       会把 24.10 整个删掉，导致 setup_tree_2410.sh 拿到空目录。
+# PA317M 的 24.10（kernel 6.6）专用 feed 清理（trigger: keep 24.10 alive）：只保留 24.10 分支，删掉其他版本目录。
+# 注意：不能复用老版 clean_mtk_feeds.sh 的 `rm -rf 21.02/ 24.10/ master/` 那行，
+#       它会把 24.10 整个删掉，导致 setup_tree_2410.sh 拿到空目录。
 set -euo pipefail
 
 MTK="$1"
