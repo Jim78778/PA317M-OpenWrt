@@ -160,18 +160,7 @@ if ! grep -q "Device/jcg_pa317m" target/linux/mediatek/image/filogic.mk; then
 	fi
 fi
 
-python3 - "$REPO" <<'PY'
-	p = 'target/linux/mediatek/filogic/base-files/etc/board.d/02_network'
-	s = open(p).read()
-	if 'jcg,pa317m' not in s:
-		old = '\tedgecore,eap111|\\\n'
-		assert old in s, 'anchor edgecore,eap111 not found in 02_network'
-		s = s.replace(old, old + '\tjcg,pa317m|\\\n', 1)
-		open(p, 'w').write(s)
-		print('02_network: jcg,pa317m added to lan/wan group')
-	else:
-		print('02_network: jcg,pa317m already present')
-PY
+python3 "$REPO"/scripts/insert_pa317m_network.py
 
 # EN8801SC (LAN 1G PHY)：led_cfg 表内 LED_ENABLE -> LED_DISABLE
 if [ -f target/linux/mediatek/files/drivers/net/phy/en8801sc.c ]; then
