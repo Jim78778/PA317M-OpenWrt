@@ -76,8 +76,19 @@ jobs:
       - name: Configure
         run: |
           cd openwrt
+          set +e
           cp "$GITHUB_WORKSPACE/configs/pa317m-2410.seed" .config
-          make defconfig
+          # defconfig 也是黑盒：把全量输出落到工作区，失败时随日志提交回仓库
+          make defconfig > "$GITHUB_WORKSPACE/defconfig2410.log" 2>&1
+          drc=$?
+          echo "defconfig rc=$drc"
+          tail -n 60 "$GITHUB_WORKSPACE/defconfig2410.log"
+          if [ "$drc" -ne 0 ]; then
+            tail -n 10 "$GITHUB_WORKSPACE/defconfig2410.log" | cut -c1-400 | while IFS= read -r line; do
+              echo "::error title=DEFCONFIG_FAIL::${line//$'\r'/}"
+            done
+            exit 1
+          fi
           grep -E "CONFIG_TARGET_mediatek_filogic_DEVICE_jcg_pa317m|CONFIG_PACKAGE_kmod-mediatek_hnat|CONFIG_PACKAGE_luci=|CONFIG_PACKAGE_kmod-phy-airoha-en8811h|CONFIG_PACKAGE_wpad-openssl" .config || true
           # 把关键配置落到仓库（step log 需 JS 抓不到，只能靠提交进仓库的文件回读）
           grep -E "CONFIG_PACKAGE_kmod|CONFIG_TARGET_mediatek|CONFIG_MEDIATEK|CONFIG_AIROHA|CONFIG_NET_MEDIATEK|CONFIG_LINUX_" .config > "$GITHUB_WORKSPACE/config2410-filtered.txt" || true
@@ -149,7 +160,10 @@ jobs:
             tail -n 800 openwrt/build2410.log > logs/build-fail-2410.log
           fi
           if [ -s setup2410.log ]; then
-            tail -n 200 setup2410.log > logs/setup2410-fail.log
+            tail -n 300 setup2410.log > logs/setup2410-fail.log
+          fi
+          if [ -s defconfig2410.log ]; then
+            tail -n 200 defconfig2410.log > logs/defconfig2410-fail.log
           fi
           if [ -s config2410-filtered.txt ]; then
             cp config2410-filtered.txt logs/configure2410-filtered.log
@@ -203,6 +217,7 @@ jobs:
             openwrt/prep.log
             normalize2410.log
             setup2410.log
+            defconfig2410.log
           retention-days: 14
 
       - name: Upload artifact
