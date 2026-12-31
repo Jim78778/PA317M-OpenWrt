@@ -154,6 +154,12 @@ rm -f target/linux/mediatek/patches-6.6/999-2773-net-ethernet-mtk_eth_soc-add-dy
 # 剔除。其驱动源码目录随 files-6.6 拷入但 Makefile 不引 obj，不会被编译。
 rm -f target/linux/mediatek/patches-6.6/999-2779-net-phy-add-aeonsemi-as21xxx-support.patch
 
+# 3007 PPE roaming handler：按 MAC 卸载/重建流表项的漫游增强（roaming_start/stop、
+# foe_mac_match、teardown_by_roaming），属以太网流表附加特性，非 HNAT/WED/PHY 必需。
+# 补丁按 vendor 内核 mtk_ppe.h 349 行上下文编写，6.6.104 主线顺序对不上，Hunk #1 FAILED。
+# 已核对：roaming_* 符号仅被本补丁自身引用，HNAT 核心 2745 不依赖；剔除安全。
+rm -f target/linux/mediatek/patches-6.6/999-3007-net-ethernet-mtk_ppe-add-roaming-handler.patch
+
 # ---------- 6. PA317M device integration ----------
 echo "===== [6/7] integrate PA317M ====="
 cp -f "$REPO"/device/dts/mt7981b-jcg-pa317m.dts target/linux/mediatek/dts/
