@@ -7,6 +7,7 @@ on:
     paths:
       - '.github/workflows/build-2410.yml'
       - 'scripts/setup_tree_2410.sh'
+      - 'scripts/clean_mtk_feeds_2410.sh'
       - 'scripts/normalize_kernel_config.sh'
       - 'configs/pa317m-2410.seed'
       - 'device/**'
@@ -55,8 +56,8 @@ jobs:
           git checkout -q FETCH_HEAD
           cd ..
 
-      - name: Clean mtk feed (thread-8477139)
-        run: bash scripts/clean_mtk_feeds.sh "$PWD/mtkfeeds"
+      - name: Clean mtk feed (keep 24.10 only)
+        run: bash scripts/clean_mtk_feeds_2410.sh "$PWD/mtkfeeds"
 
       - name: Apply mtk feed + PA317M device (24.10)
         run: |
@@ -66,7 +67,7 @@ jobs:
           rc=$?
           tail -n 40 "$GITHUB_WORKSPACE/setup2410.log"
           if [ "$rc" -ne 0 ]; then
-            tail -n 8 "$GITHUB_WORKSPACE/setup2410.log" | while IFS= read -r line; do
+            tail -n 6 "$GITHUB_WORKSPACE/setup2410.log" | while IFS= read -r line; do
               echo "::error title=SETUP2410_FAIL::${line//$'\r'/}"
             done
           fi
@@ -78,6 +79,19 @@ jobs:
           cp "$GITHUB_WORKSPACE/configs/pa317m-2410.seed" .config
           make defconfig
           grep -E "CONFIG_TARGET_mediatek_filogic_DEVICE_jcg_pa317m|CONFIG_PACKAGE_kmod-mediatek_hnat|CONFIG_PACKAGE_luci=|CONFIG_PACKAGE_kmod-phy-airoha-en8811h|CONFIG_PACKAGE_wpad-openssl" .config || true
+          # 硬校验：设备 profile / HNAT kmod / EN8811H 驱动缺一个就停，别白等一小时编译
+          # 注意：kmod 包在 .config 里是 =m（tristate），只有 bool 型才是 =y
+          if ! grep -qx "CONFIG_TARGET_mediatek_filogic_DEVICE_jcg_pa317m=y" .config; then
+            echo "::error title=CONFIG_MISSING::pa317m profile missing"
+            exit 1
+          fi
+          for k in CONFIG_PACKAGE_kmod-mediatek_hnat CONFIG_PACKAGE_kmod-phy-airoha-en8811h; do
+            if ! grep -qE "^${k}=(y|m)$" .config; then
+              echo "::error title=CONFIG_MISSING::${k} not enabled (mtkhnat patch / en8811h module missing?)"
+              exit 1
+            fi
+          done
+          echo "config check passed"
 
       - name: Download sources
         run: |
