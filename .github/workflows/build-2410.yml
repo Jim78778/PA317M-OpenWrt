@@ -42,9 +42,9 @@ jobs:
             python3 python3-setuptools rsync swig unzip zlib1g-dev \
             file wget patch time xsltproc libelf-dev ecj fastjar java-propose-classpath
 
-      - name: Clone OpenWrt v24.10.8
+      - name: Clone OpenWrt v24.10.3
         run: |
-          git clone --depth 1 --branch v24.10.8 https://github.com/openwrt/openwrt.git openwrt
+          git clone --depth 1 --branch v24.10.3 https://github.com/openwrt/openwrt.git openwrt
 
       - name: Clone mtk-openwrt-feeds (db891987)
         run: |
@@ -177,7 +177,7 @@ jobs:
           mkdir -p "$GITHUB_WORKSPACE/out2410"
           RAW=$(ls bin/targets/mediatek/filogic/*jcg_pa317m-squashfs-sysupgrade.bin | head -n1)
           echo "RAW=$RAW"
-          OUT="$GITHUB_WORKSPACE/out2410/pa317m-openwrt-24.10.8-sysupgrade.bin"
+          OUT="$GITHUB_WORKSPACE/out2410/pa317m-openwrt-24.10.3-sysupgrade.bin"
           if python3 "$GITHUB_WORKSPACE/scripts/postprocess.py" "$RAW" /tmp/pp \
                "$PWD/staging_dir/host/bin/fwtool" "$OUT"; then
             echo "postprocess OK"
@@ -185,12 +185,12 @@ jobs:
             echo "WARN: postprocess failed, fallback to raw sysupgrade.bin"
             cp "$RAW" "$OUT"
           fi
-          cp "$RAW" "$GITHUB_WORKSPACE/out2410/pa317m-openwrt-24.10.8-sysupgrade-raw.bin"
+          cp "$RAW" "$GITHUB_WORKSPACE/out2410/pa317m-openwrt-24.10.3-sysupgrade-raw.bin"
           for f in bin/targets/mediatek/filogic/*jcg_pa317m*.manifest bin/targets/mediatek/filogic/*jcg_pa317m*initramfs*.bin; do
             [ -e "$f" ] && cp "$f" "$GITHUB_WORKSPACE/out2410/" || true
           done
           cp build2410.log "$GITHUB_WORKSPACE/out2410/build2410.log"
-          cd "$GITHUB_WORKSPACE/out2410" && sha256sum pa317m-openwrt-24.10.8-sysupgrade.bin > sha256sums.txt && cat sha256sums.txt
+          cd "$GITHUB_WORKSPACE/out2410" && sha256sum pa317m-openwrt-24.10.3-sysupgrade.bin > sha256sums.txt && cat sha256sums.txt
 
       - name: Upload build log on failure
         if: failure()
@@ -208,7 +208,7 @@ jobs:
       - name: Upload artifact
         uses: actions/upload-artifact@v4
         with:
-          name: pa317m-openwrt-24.10.8-${{ github.run_number }}
+          name: pa317m-openwrt-24.10.3-${{ github.run_number }}
           path: out2410/*
           retention-days: 30
 
@@ -216,15 +216,15 @@ jobs:
         if: success()
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: pa317m-v24.10.8-build${{ github.run_number }}
-          name: PA317M OpenWrt 24.10.8 (kernel 6.6 + HNAT) build ${{ github.run_number }}
+          tag_name: pa317m-v24.10.3-build${{ github.run_number }}
+          name: PA317M OpenWrt 24.10.3 (kernel 6.6 + HNAT) build ${{ github.run_number }}
           prerelease: true
           body: |
-            自动构建：OpenWrt v24.10.8 (kernel 6.6) + mtk-openwrt-feeds db891987
+            自动构建：OpenWrt v24.10.3 (kernel 6.6) + mtk-openwrt-feeds db891987
             设备：JCG PA317M (MT7981B / EN8801SC LAN / EN8811H WAN)
             HNAT：通过 KernelPackage kmod-mediatek_hnat 启用（+ MEDIATEK_NETSYS_V2）
             默认：DHCP、Wi-Fi 2.4G + 5G HE160 ch36、LED 全关、firewall flow_offloading(_hw)=1
           files: |
-            out2410/pa317m-openwrt-24.10.8-sysupgrade.bin
+            out2410/pa317m-openwrt-24.10.3-sysupgrade.bin
             out2410/sha256sums.txt
             out2410/build2410.log
