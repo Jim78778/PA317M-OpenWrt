@@ -77,19 +77,24 @@ jobs:
         run: |
           cd openwrt
           set +e
-          # 24.10.3 的 prereq 检查在 runner 上会误报 Checking 'install'... failed
-          # （本质是 install --version | grep GNU 在这个 PATH 下取不到，实际 GNU install 正常）。
-          # 这里显式把系统路径放前面，并打印证据；再用 FORCE=1 跳过该误判，最后自己补 stamp，
-          # 否则后面的 make download / build 会重新跑 prereq 再挂一次。
-          export PATH="/usr/bin:/bin:/usr/sbin:/sbin:$PATH"
-          echo "=== install check debug ==="
-          command -v install || true
-          install --version 2>&1 | head -2 || true
-          echo "PATH=$PATH"
-          echo "=========================="
+          # 24.10.3 的 prereq 在 runner 上误报 Checking 'install'... failed（系统 GNU install 实际正常），
+          # 而 FORCE=1 绕不过去（prereq 由 prepare-tmpinfo 触发，make[1] 仍会重跑）。
+          # 做法：先自建 staging_dir/host/bin/install 软链 + 预置 .prereq-build stamp，让 prereq 直接跳过。
+          mkdir -p staging_dir/host/bin
+          [ -x /usr/bin/install ] && ln -sf /usr/bin/install staging_dir/host/bin/install
+          touch staging_dir/host/.prereq-build
           cp "$GITHUB_WORKSPACE/configs/pa317m-2410.seed" .config
-          # defconfig 也是黑盒：把全量输出落到工作区，失败时随日志提交回仓库
-          make defconfig FORCE=1 > "$GITHUB_WORKSPACE/defconfig2410.log" 2>&1
+          # 先把 install 相关证据写进日志（step log 抓不到，只能靠提交回仓库的日志看）
+          {
+            echo "=== install check debug ==="
+            command -v install
+            ls -l /usr/bin/install 2>&1
+            install --version 2>&1 | head -2
+            sh -c 'install --version | grep GNU'; echo "grep_rc=$?"
+            echo "PATH=$PATH"
+            echo "=========================="
+          } > "$GITHUB_WORKSPACE/defconfig2410.log" 2>&1
+          make defconfig >> "$GITHUB_WORKSPACE/defconfig2410.log" 2>&1
           drc=$?
           echo "defconfig rc=$drc"
           tail -n 60 "$GITHUB_WORKSPACE/defconfig2410.log"
@@ -99,7 +104,8 @@ jobs:
             done
             exit 1
           fi
-          mkdir -p staging_dir/host && touch staging_dir/host/.prereq-build
+          # 构建前再刷一次 stamp，避免 make download / build 又重跑 prereq
+          touch staging_dir/host/.prereq-build
           grep -E "CONFIG_TARGET_mediatek_filogic_DEVICE_jcg_pa317m|CONFIG_PACKAGE_kmod-mediatek_hnat|CONFIG_PACKAGE_luci=|CONFIG_PACKAGE_kmod-phy-airoha-en8811h|CONFIG_PACKAGE_wpad-openssl" .config || true
           # 把关键配置落到仓库（step log 需 JS 抓不到，只能靠提交进仓库的文件回读）
           grep -E "CONFIG_PACKAGE_kmod|CONFIG_TARGET_mediatek|CONFIG_MEDIATEK|CONFIG_AIROHA|CONFIG_NET_MEDIATEK|CONFIG_LINUX_" .config > "$GITHUB_WORKSPACE/config2410-filtered.txt" || true
