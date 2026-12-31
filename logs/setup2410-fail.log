@@ -1,0 +1,25 @@
++ set -euo pipefail
+++ cd /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds
+++ pwd
++ MTK=/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds
+++ cd /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt
+++ pwd
++ REPO=/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt
++ OWRT=/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt
++ BR=24.10
++ echo '== OpenWrt: /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt'
+== OpenWrt: /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt
++ echo '== mtk feed: /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds (branch 24.10)'
+== mtk feed: /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds (branch 24.10)
++ echo '== repo: /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt'
+== repo: /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt
++ echo '===== [1/7] apply 24.10/patches-base ====='
+===== [1/7] apply 24.10/patches-base =====
++ shopt -s nullglob
++ n=0
++ echo 'applied 0 patches-base patches'
+applied 0 patches-base patches
++ echo '===== [2/7] copy 24.10/files ====='
+===== [2/7] copy 24.10/files =====
++ cp -avfL /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/24.10/files/. /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/
+cp: cannot stat '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/24.10/files/.': No such file or directory
