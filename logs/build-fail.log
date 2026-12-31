@@ -791,7 +791,7 @@ make[4]: *** [Makefile:18: /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openw
 make[4]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek'
 make[3]: *** [Makefile:12: compile] Error 2
 make[3]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux'
-time: target/linux/compile#18.63#10.71#21.35
+time: target/linux/compile#5.87#4.64#9.09
     ERROR: target/linux failed to build.
 make[2]: *** [target/Makefile:32: target/linux/compile] Error 1
 make[2]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt'
