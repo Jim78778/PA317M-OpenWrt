@@ -66,7 +66,7 @@ jobs:
           rc=$?
           tail -n 40 "$GITHUB_WORKSPACE/setup2410.log"
           if [ "$rc" -ne 0 ]; then
-            tail -n 6 "$GITHUB_WORKSPACE/setup2410.log" | while IFS= read -r line; do
+            tail -n 8 "$GITHUB_WORKSPACE/setup2410.log" | while IFS= read -r line; do
               echo "::error title=SETUP2410_FAIL::${line//$'\r'/}"
             done
           fi
@@ -117,10 +117,15 @@ jobs:
         if: failure()
         run: |
           mkdir -p logs
-          tail -n 800 openwrt/build2410.log > logs/build-fail-2410.log 2>/dev/null || true
+          if [ -s openwrt/build2410.log ]; then
+            tail -n 800 openwrt/build2410.log > logs/build-fail-2410.log
+          elif [ -s setup2410.log ]; then
+            tail -n 300 setup2410.log > logs/setup2410-fail.log
+          fi
+          ls -l logs || true
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add logs/build-fail-2410.log
+          git add logs/build-fail-2410.log logs/setup2410-fail.log 2>/dev/null || git add logs
           git commit -m "ci: 2410 failure log for run ${{ github.run_number }}" || echo "no change"
           git push || true
 
@@ -155,6 +160,7 @@ jobs:
             openwrt/conf.log
             openwrt/prep.log
             normalize2410.log
+            setup2410.log
           retention-days: 14
 
       - name: Upload artifact
