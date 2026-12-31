@@ -8,11 +8,10 @@ rm -rf autobuild/unified/filogic/25.12/files/package \
        autobuild/unified/filogic/25.12/files/scripts \
        autobuild/unified/filogic/25.12/files/tools \
        autobuild/unified/filogic/25.12/files/target/linux/mediatek/image/
-rm -rf 21.02/ 24.10/ master/ \
-       autobuild/unified/filogic/24.10/ \
+# 注意：保留 24.10（PA317M 的 kernel 6.6 + KernelPackage HNAT 路线在使用它）
+rm -rf 21.02/ master/ \
        autobuild/unified/filogic/master \
        autobuild/autobuild_5.4_mac80211_release/
-rm -rf autobuild/unified/filogic/mac80211/24.10/
 rm -rf autobuild/unified/filogic/mac80211/mt*
 rm -rf autobuild/unified/filogic/mac80211/mozart/
 rm -rf autobuild/unified/filogic/mac80211/master/
@@ -40,4 +39,5 @@ rm -rf 25.12/files/target/linux/mediatek/image
 find . -type f \( -iname "*dual-boot*" -o -iname "*dual_boot*" \) -delete
 cp -av autobuild/unified/filogic/files/* autobuild/unified/filogic/25.12/files/
 rm -f 25.12/files/target/linux/mediatek/patches-6.12/999-dts-13-arm64-dts-mediatek-add-mt7986-pinctrl.patch
-echo "cleanup done; patches-base count: $(ls 25.12/patches-base/*.patch | wc -l)"
+echo "cleanup done; 25.12 patches-base count: $(ls 25.12/patches-base/*.patch 2>/dev/null | wc -l)"
+echo "24.10 kept: $(ls 24.10/patches-base/*.patch 2>/dev/null | wc -l) patches, files=$([ -d 24.10/files ] && echo yes || echo no)"
