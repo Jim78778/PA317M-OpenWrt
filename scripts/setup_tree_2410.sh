@@ -125,6 +125,23 @@ cp -avfL "$MAC"/files/. "$OWRT"/
 # 若存在改动 mt7988d-rfb.dts 的补丁（6.6 树没有该 DTS 时会 No file to patch），移除
 rm -f target/linux/mediatek/patches-6.6/999-wed-06-dts-88d-option-type-2-support.patch
 
+# MT7988/MT7987 RFB 参考板专用的 DTS/dtsi 补丁，与 PA317M(MT7981) 无关。
+# 其中 999-2003 在 6.6.104 上对 mt7988a-rfb-eth*-aqr.dtso Hunk FAILED，
+# 其余几个同组补丁改动的 dts/dtsi 6.6.104 上下文也对不上，直接整体剔除，
+# 避免 target/linux/prepare 阶段被无关参考板 DTS 卡住。
+for dts_p in \
+	999-2001-arm64-dts-mt7988-aqr-10gphy-disable-eee.patch \
+	999-2002-arm64-dts-mt7988-increase-mdc-for-aqr-10gphy.patch \
+	999-2003-arm64-dts-mt7988-use-software-reset-for-aqr-10gphy.patch \
+	999-2004-arm64-dts-mt7988-fix-typo-for-the-LAN-and-WAN-MAC-address.patch \
+	999-2005-arm64-dts-mt7988-add-cpufreq-cooling-device.patch \
+	999-2006-arm64-dts-mt7988-add-pcie-wifi-reset-support.patch \
+	999-2138-dts-add-zts8232.patch \
+	999-3056-dts-88d-option-type-2-support.patch \
+; do
+	rm -f "target/linux/mediatek/patches-6.6/$dts_p"
+done
+
 # ---------- 6. PA317M device integration ----------
 echo "===== [6/7] integrate PA317M ====="
 cp -f "$REPO"/device/dts/mt7981b-jcg-pa317m.dts target/linux/mediatek/dts/
