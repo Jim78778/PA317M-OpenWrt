@@ -142,6 +142,12 @@ for dts_p in \
 	rm -f "target/linux/mediatek/patches-6.6/$dts_p"
 done
 
+# 2773 动态 RX buffer 调整 / 按 MTU 同步 PPE MTU：补丁按 MTK vendor 内核上下文编写，
+# 6.6.104 主线 mtk_change_mtu 结构不同，Hunk #7/#8 FAILED；且其引用的
+# mtk_max_gmac_mtu / mtk_ppe_update_mtu 在主线 6.6.104 与其余 feed 补丁里均无定义，
+# 即使硬贴上下文也会在链接期缺符号。属以太网增强特性（非 HNAT/PHY/WED 必需），剔除。
+rm -f target/linux/mediatek/patches-6.6/999-2773-net-ethernet-mtk_eth_soc-add-dynamic-rx-buffer-adjustment-support.patch
+
 # ---------- 6. PA317M device integration ----------
 echo "===== [6/7] integrate PA317M ====="
 cp -f "$REPO"/device/dts/mt7981b-jcg-pa317m.dts target/linux/mediatek/dts/
@@ -155,16 +161,16 @@ if ! grep -q "Device/jcg_pa317m" target/linux/mediatek/image/filogic.mk; then
 fi
 
 python3 - "$REPO" <<'PY'
-p = 'target/linux/mediatek/filogic/base-files/etc/board.d/02_network'
-s = open(p).read()
-if 'jcg,pa317m' not in s:
-    old = '\tedgecore,eap111|\\\n'
-    assert old in s, 'anchor edgecore,eap111 not found in 02_network'
-    s = s.replace(old, old + '\tjcg,pa317m|\\\n', 1)
-    open(p, 'w').write(s)
-    print('02_network: jcg,pa317m added to lan/wan group')
-else:
-    print('02_network: jcg,pa317m already present')
+	p = 'target/linux/mediatek/filogic/base-files/etc/board.d/02_network'
+	s = open(p).read()
+	if 'jcg,pa317m' not in s:
+		old = '\tedgecore,eap111|\\\n'
+		assert old in s, 'anchor edgecore,eap111 not found in 02_network'
+		s = s.replace(old, old + '\tjcg,pa317m|\\\n', 1)
+		open(p, 'w').write(s)
+		print('02_network: jcg,pa317m added to lan/wan group')
+	else:
+		print('02_network: jcg,pa317m already present')
 PY
 
 # EN8801SC (LAN 1G PHY)：led_cfg 表内 LED_ENABLE -> LED_DISABLE
