@@ -85,6 +85,10 @@ jobs:
           cp "$GITHUB_WORKSPACE/configs/pa317m.seed" .config
           make defconfig
           grep -E "CONFIG_TARGET_mediatek_filogic_DEVICE_jcg_pa317m|CONFIG_PACKAGE_luci=|CONFIG_LUCI_LANG_zh_Hans|CONFIG_PACKAGE_luci-i18n-base-zh-cn|CONFIG_PACKAGE_kmod-nft-offload|CONFIG_PACKAGE_wpad-openssl|CONFIG_PACKAGE_kmod-phy-airoha-en8811h" .config || true
+          if ! grep -qx "CONFIG_TARGET_mediatek_filogic_DEVICE_jcg_pa317m=y" .config; then
+            echo "::error title=CONFIG_MISSING::pa317m profile missing"
+            exit 1
+          fi
 
       - name: Download sources
         run: |
@@ -94,8 +98,16 @@ jobs:
       - name: Resolve kernel config (normalize NEW symbols)
         run: |
           cd openwrt
-          set -o pipefail
+          set +o pipefail
           bash "$GITHUB_WORKSPACE/scripts/normalize_kernel_config.sh" "$PWD" 2>&1 | tee "$GITHUB_WORKSPACE/normalize.log"
+          rc=${PIPESTATUS[0]}
+          echo "normalize rc=$rc"
+          if [ "$rc" -ne 0 ]; then
+            tail -n 12 "$GITHUB_WORKSPACE/normalize.log" | cut -c1-600 | while IFS= read -r line; do
+              echo "::error title=NORMALIZE_FAIL::${line//$'\r'/}"
+            done
+            exit 1
+          fi
 
       - name: Build firmware
         run: |
@@ -128,9 +140,13 @@ jobs:
         run: |
           mkdir -p logs
           tail -n 800 openwrt/build.log > logs/build-fail.log 2>/dev/null || tail -n 800 openwrt/conf.log > logs/build-fail.log 2>/dev/null || true
+          if [ -s normalize.log ]; then tail -n 200 normalize.log > logs/normalize-fail.log; fi
+          if [ -s openwrt/prep.log ]; then tail -n 120 openwrt/prep.log > logs/prep-fail.log; fi
+          if [ -s openwrt/conf.log ]; then tail -n 120 openwrt/conf.log > logs/conf-fail.log; fi
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add logs/build-fail.log
+          git pull --rebase --autostash || true
+          git add logs
           git commit -m "ci: failure log for run ${{ github.run_number }}" || echo "no change"
           git push || true
 
