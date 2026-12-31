@@ -1,0 +1,120 @@
+Hunk #2 succeeded at 1670 (offset 13 lines).
+Hunk #3 succeeded at 1682 (offset 13 lines).
+Hunk #4 succeeded at 1690 (offset 13 lines).
+Hunk #5 succeeded at 1735 (offset 13 lines).
+patching file drivers/net/phy/phy_device.c
+Hunk #1 succeeded at 2937 (offset 28 lines).
+patching file include/linux/phy.h
+Hunk #5 succeeded at 2008 (offset -3 lines).
+patching file include/net/eee.h
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-1710-v6.9-net-phy-2p5g-eee-backport-net-phy-add-and-use-helper-phy_advertis.patch using plaintext: 
+patching file drivers/net/phy/phy_device.c
+Hunk #1 succeeded at 2923 (offset 28 lines).
+patching file include/linux/phy.h
+Hunk #1 succeeded at 2006 (offset -3 lines).
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-1711-v6.9-net-phy-2p5g-eee-backport-net-phy-respect-cached-advertising-when.patch using plaintext: 
+patching file drivers/net/phy/phy-c45.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-1712-v6.13-net-phy-2p5g-eee-backport-net-phy-remove-genphy_config_eee_adver.patch using plaintext: 
+patching file drivers/net/phy/phy-c45.c
+patching file drivers/net/phy/phy_device.c
+Hunk #1 succeeded at 2208 (offset 28 lines).
+patching file include/linux/phy.h
+Hunk #1 succeeded at 1889 (offset -3 lines).
+Hunk #2 succeeded at 1956 (offset -3 lines).
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-1713-v6.13-net-phy-2p5g-eee-backport-net-simplify-eeecfg_mac_can_tx_lpi.patch using plaintext: 
+patching file include/net/eee.h
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-1714-v6.13-net-phy-2p5g-eee-backport-net-phy-c45-don-t-use-temporary-linkmo.patch using plaintext: 
+patching file drivers/net/phy/phy-c45.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-1715-v6.13-net-phy-2p5g-eee-backport-net-phy-switch-eee_broken_modes-to-lin.patch using plaintext: 
+patching file drivers/net/phy/phy-c45.c
+patching file drivers/net/phy/phy-core.c
+patching file include/linux/phy.h
+Hunk #2 succeeded at 1285 (offset -3 lines).
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-1716-v6.13-net-phy-2p5g-eee-backport-net-phy-fix-phylib-s-dual-eee_enabled.patch using plaintext: 
+patching file drivers/net/phy/phy-c45.c
+patching file drivers/net/phy/phy_device.c
+Hunk #1 succeeded at 3529 (offset 28 lines).
+patching file include/linux/phy.h
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-1717-v6.9-net-phy-2p5g-phy-backport-net-phy-simplify-a-check-in-phy_check_l.patch using plaintext: 
+patching file drivers/net/phy/phy.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-1718-v6.12-net-phy-2p5g-phy-backport-net-phy-Add-phy-library-support-to-che.patch using plaintext: 
+patching file drivers/net/phy/phy.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-1719-v6.12-net-phy-2p5g-phy-backport-net-phy-Check-for-read-errors-in-SIOCG.patch using plaintext: 
+patching file drivers/net/phy/phy.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-1720-v6.13-net-phy-2p5g-phy-backport-net-phy-ensure-that-genphy_c45_an_conf.patch using plaintext: 
+patching file drivers/net/phy/phy.c
+Hunk #1 succeeded at 1702 (offset 13 lines).
+Hunk #2 succeeded at 1713 (offset 13 lines).
+Hunk #3 succeeded at 1736 (offset 13 lines).
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-1721-v6.13-net-phy-2p5g-eee-backport-net-phy-fix-phy_ethtool_set_eee-incorr.patch using plaintext: 
+patching file drivers/net/phy/phy-c45.c
+patching file drivers/net/phy/phy.c
+Hunk #2 succeeded at 1715 (offset 13 lines).
+patching file include/linux/phy.h
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-1722-v6.14-net-phy-2p5g-eee-backport-net-phylib-eee-cleanups.patch using plaintext: 
+patching file drivers/net/phy/phy-c45.c
+patching file drivers/net/phy/phy.c
+Hunk #2 succeeded at 1634 (offset 13 lines).
+Hunk #3 succeeded at 1678 (offset 13 lines).
+patching file include/linux/phy.h
+Hunk #1 succeeded at 1960 (offset -3 lines).
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-1723-v6.10-net-phy-sfp-allow-use-2500base-X-for-2500base-T-modules.patch using plaintext: 
+patching file drivers/net/phy/sfp-bus.c
+Hunk #1 succeeded at 373 (offset -3 lines).
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2000-arm64-dts-mt7988-move-phys-to-sgmiipcs-and-usxgmiisy.patch using plaintext: 
+patching file arch/arm64/boot/dts/mediatek/mt7988a.dtsi
+Hunk #1 succeeded at 631 (offset 15 lines).
+Hunk #2 succeeded at 650 (offset 15 lines).
+Hunk #3 succeeded at 662 (offset 15 lines).
+Hunk #4 succeeded at 670 (offset 15 lines).
+Hunk #5 succeeded at 1562 (offset 18 lines).
+Hunk #6 succeeded at 1569 (offset 18 lines).
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2001-arm64-dts-mt7988-aqr-10gphy-disable-eee.patch using plaintext: 
+patching file arch/arm64/boot/dts/mediatek/mt7988a-rfb-eth1-aqr.dtso
+patching file arch/arm64/boot/dts/mediatek/mt7988a-rfb-eth1-cux3410.dtso
+patching file arch/arm64/boot/dts/mediatek/mt7988a-rfb-eth2-aqr.dtso
+patching file arch/arm64/boot/dts/mediatek/mt7988a-rfb-eth2-cux3410.dtso
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2002-arm64-dts-mt7988-increase-mdc-for-aqr-10gphy.patch using plaintext: 
+patching file arch/arm64/boot/dts/mediatek/mt7988a-rfb-eth1-aqr.dtso
+patching file arch/arm64/boot/dts/mediatek/mt7988a-rfb-eth1-cux3410.dtso
+patching file arch/arm64/boot/dts/mediatek/mt7988a-rfb-eth2-aqr.dtso
+patching file arch/arm64/boot/dts/mediatek/mt7988a-rfb-eth2-cux3410.dtso
+patching file arch/arm64/boot/dts/mediatek/mt7988a-rfb.dts
+Hunk #1 succeeded at 26 (offset -24 lines).
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2003-arm64-dts-mt7988-use-software-reset-for-aqr-10gphy.patch using plaintext: 
+patching file arch/arm64/boot/dts/mediatek/mt7988a-rfb-eth1-aqr.dtso
+Hunk #1 FAILED at 24.
+1 out of 1 hunk FAILED -- saving rejects to file arch/arm64/boot/dts/mediatek/mt7988a-rfb-eth1-aqr.dtso.rej
+patching file arch/arm64/boot/dts/mediatek/mt7988a-rfb-eth1-cux3410.dtso
+patching file arch/arm64/boot/dts/mediatek/mt7988a-rfb-eth2-aqr.dtso
+Hunk #1 FAILED at 24.
+1 out of 1 hunk FAILED -- saving rejects to file arch/arm64/boot/dts/mediatek/mt7988a-rfb-eth2-aqr.dtso.rej
+patching file arch/arm64/boot/dts/mediatek/mt7988a-rfb-eth2-cux3410.dtso
+Patch failed!  Please fix /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2003-arm64-dts-mt7988-use-software-reset-for-aqr-10gphy.patch!
+make[3]: *** [Makefile:27: /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.6.144/.prepared_2d56410da0884fe3ece0d52e603bfc56] Error 1
+make[3]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek'
+make[2]: *** [Makefile:12: prepare] Error 2
+make[2]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux'
+time: target/linux/prepare#9.28#4.82#6.63
+    ERROR: target/linux failed to build.
+make[1]: *** [target/Makefile:32: target/linux/prepare] Error 1
+make[1]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt'
+make: *** [/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/include/toplevel.mk:233: target/linux/prepare] Error 2
