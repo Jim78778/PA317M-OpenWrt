@@ -1,55 +1,12 @@
-Checking 'true'... ok.
-Checking 'false'... ok.
-Checking 'working-make'... ok.
-Checking 'case-sensitive-fs'... ok.
-Checking 'proper-umask'... ok.
-Checking 'gcc'... ok.
-Checking 'working-gcc'... ok.
-Checking 'g++'... ok.
-Checking 'working-g++'... ok.
-Checking 'ncurses.h'... ok.
-Checking 'git'... ok.
-Checking 'rsync'... ok.
-Checking 'perl-data-dumper'... ok.
-Checking 'perl-findbin'... ok.
-Checking 'perl-file-copy'... ok.
-Checking 'perl-file-compare'... ok.
-Checking 'perl-thread-queue'... ok.
-Checking 'perl-ipc-cmd'... ok.
-Checking 'tar'... ok.
-Checking 'find'... ok.
-Checking 'bash'... ok.
-Checking 'xargs'... ok.
-Checking 'patch'... ok.
-Checking 'diff'... ok.
-Checking 'cp'... ok.
-Checking 'seq'... ok.
-Checking 'awk'... ok.
-Checking 'grep'... ok.
-Checking 'egrep'... ok.
-Checking 'getopt'... ok.
-Checking 'realpath'... ok.
-Checking 'stat'... ok.
-Checking 'gzip'... ok.
-Checking 'unzip'... ok.
-Checking 'bzip2'... ok.
-Checking 'wget'... ok.
-Checking 'install'... failed.
-Checking 'perl'... ok.
-Checking 'python'... ok.
-Checking 'python3'... ok.
-Checking 'python3-distutils'... ok.
-Checking 'python3-stdlib'... ok.
-Checking 'file'... ok.
-Checking 'which'... ok.
-Checking 'argp.h'... ok.
-Checking 'fts.h'... ok.
-Checking 'obstack.h'... ok.
-Checking 'libintl.h'... ok.
-Checking 'ldconfig-stub'... ok.
+=== install check debug ===
+/usr/bin/install
+lrwxrwxrwx 1 root root 34 Mar 30  2026 /usr/bin/install -> ../lib/cargo/bin/coreutils/install
+install (uutils coreutils) 0.10.0
+grep_rc=1
+PATH=/snap/bin:/home/runner/.local/bin:/opt/pipx_bin:/home/runner/.cargo/bin:/home/runner/.config/composer/vendor/bin:/usr/local/.ghcup/bin:/home/runner/.dotnet/tools:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+==========================
 
-Build dependency: Please install GNU 'install'
 
-Prerequisite check failed. Use FORCE=1 to override.
-make[1]: *** [/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/include/toplevel.mk:183: /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/.prereq-build] Error 1
-make: *** [/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/include/toplevel.mk:79: prepare-tmpinfo] Error 2
+#
+# configuration written to .config
+#
