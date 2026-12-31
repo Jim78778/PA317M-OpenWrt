@@ -13,19 +13,36 @@ echo "== OpenWrt: $OWRT"
 echo "== mtk feed: $MTK (branch $BR)"
 echo "== repo: $REPO"
 
-# ---------- 1. 24.10 patches-base ----------
-echo "===== [1/7] apply $BR/patches-base ====="
+# ---------- 1. patches-base ----------
 shopt -s nullglob
-n=0
-for p in "$MTK"/$BR/patches-base/*.patch; do
-	if patch -p1 -N --batch --no-backup-if-mismatch < "$p" >/dev/null 2>&1; then
-		echo "ok   $(basename "$p")"
-		n=$((n + 1))
-	else
-		echo "WARN $(basename "$p") failed"; find . -name '*.rej' -delete
+
+apply_set() {
+	local dir="$1" tag="$2" n=0
+	echo "===== apply $tag ====="
+	if [ ! -d "$dir" ]; then
+		echo "ERROR: $dir not found"
+		return 1
 	fi
-done
-echo "applied $n patches-base patches"
+	for p in "$dir"/*.patch; do
+		if patch -p1 -N --batch --no-backup-if-mismatch < "$p" >/dev/null 2>&1; then
+			echo "ok   $(basename "$p")"
+			n=$((n + 1))
+		else
+			echo "WARN $(basename "$p") failed"
+			find . -name '*.rej' -delete
+		fi
+	done
+	echo "applied $n patches ($tag)"
+}
+
+# 1a. 关键：unified filogic 24.10 集
+#     0010 去掉 builtin 2p5ge、0012/0015 Airoha PHY 包、0014 KernelPackage/kmod-mediatek_hnat
+#     这一集是 HNAT 能进 .config（CONFIG_PACKAGE_kmod-mediatek_hnat=m）的唯一来源；
+#     顶层的 24.10/patches-base 只有 MTK RFB 的 DTS/镜像定义，没有 hnat。
+apply_set "$MTK/autobuild/unified/filogic/$BR/patches-base" "autobuild/unified/filogic/$BR/patches-base"
+
+# 1b. MTK RFB 专用（mt7988/mt7987 的 DTS、镜像定义；与 PA317M 无关，失败不影响）
+apply_set "$MTK/$BR/patches-base" "$BR/patches-base" || true
 
 # ---------- 2. 24.10 files + filogic 24.10 files ----------
 echo "===== [2/7] copy $BR/files ====="
