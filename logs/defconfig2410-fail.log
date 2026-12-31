@@ -51,4 +51,5 @@ Checking 'ldconfig-stub'... ok.
 Build dependency: Please install GNU 'install'
 
 Prerequisite check failed. Use FORCE=1 to override.
-make: *** [/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/include/toplevel.mk:183: /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/.prereq-build] Error 1
+make[1]: *** [/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/include/toplevel.mk:183: /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/.prereq-build] Error 1
+make: *** [/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/include/toplevel.mk:79: prepare-tmpinfo] Error 2
