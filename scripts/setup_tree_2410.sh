@@ -50,6 +50,21 @@ cp -avfL "$MTK"/$BR/files/. "$OWRT"/
 echo "===== copy autobuild/unified/filogic/$BR/files ====="
 cp -avfL "$MTK"/autobuild/unified/filogic/$BR/files/. "$OWRT"/
 
+# feed 根目录 tools/ 提供 patches-base 里 0980/0981 声明的 host 工具源码
+# （fdt-patch-dm-verify、ar-tool）。只拷 $BR/files 不带这里的 tools/，
+# tools/Makefile 里的 tools-y += 就指向不存在的目录，编译时报
+# `tools/fdt-patch-dm-verify: No such file or directory`。
+echo "===== copy mtk feed root tools (host tools) ====="
+for d in "$MTK"/tools/*/; do
+	[ -d "$d" ] || continue
+	name=$(basename "$d")
+	if [ -d "$OWRT/tools/$name" ]; then
+		echo "skip tools/$name (already present)"
+	else
+		cp -avfL "$d" "$OWRT/tools/$name"
+	fi
+done
+
 # EN8811H 驱动更新补丁若含超大 hunk（>500 行新增），在 6.6 树上会 Hunk FAILED；
 # 剥离这类与网口功能无关的 debugfs 大块，仅保留功能 hunk。
 python3 - <<'STRIP_PATCH_PY'
