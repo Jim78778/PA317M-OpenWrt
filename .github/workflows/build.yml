@@ -78,31 +78,11 @@ jobs:
           cd openwrt
           make download -j8 V=s || make download -j1 V=s
 
-      - name: Resolve kernel config (olddefconfig)
+      - name: Resolve kernel config (normalize NEW symbols)
         run: |
           cd openwrt
-          set +e
-          # 1) 解包 + 打补丁，让内核源码和 Kconfig 落到 build_dir
-          make target/linux/prepare V=s > prep.log 2>&1
-          echo "prepare rc=$?"
-          # 2) 触发 OpenWrt 生成 .config.set（这一步的 syncconfig 会因 (NEW) 符号失败，忽略）
-          make target/linux/configure V=s > conf.log 2>&1
-          echo "configure rc=$?"
-          LINUX_DIR=$(ls -d build_dir/target-*/linux-mediatek_filogic/linux-6.12.87 2>/dev/null | head -1)
-          echo "LINUX_DIR=$LINUX_DIR"
-          if [ -z "$LINUX_DIR" ]; then tail -n 40 prep.log; exit 1; fi
-          if [ ! -f "$LINUX_DIR/.config.set" ]; then
-            echo "WARN: .config.set missing, skip olddefconfig"
-            tail -n 30 conf.log
-            exit 0
-          fi
-          cp "$LINUX_DIR/.config.set" "$LINUX_DIR/.config"
-          # 3) olddefconfig：所有 (NEW) 符号取默认值，写回归一化后的 .config
-          ( cd "$LINUX_DIR" && make ARCH=arm64 olddefconfig ) || true
-          grep -cE "^CONFIG_" "$LINUX_DIR/.config" || true
-          grep -E "CONFIG_AIR_EN8811H_PHY|CONFIG_AIROHA_EN8801SC_PHY|CONFIG_MEDIATEK_2P5GE_PHY|CONFIG_NET_MEDIATEK_HNAT|CONFIG_MEDIATEK_NETSYS" "$LINUX_DIR/.config" || true
-          # 4) 让 OpenWrt 重新走 .configured（.config 已被我们归一化）
-          rm -f "$LINUX_DIR/.configured"
+          set -o pipefail
+          bash "$GITHUB_WORKSPACE/scripts/normalize_kernel_config.sh" "$PWD" 2>&1 | tee "$GITHUB_WORKSPACE/normalize.log"
 
       - name: Build firmware
         run: |
@@ -171,6 +151,7 @@ jobs:
             openwrt/build.log
             openwrt/conf.log
             openwrt/prep.log
+            normalize.log
           retention-days: 14
 
       - name: Upload artifact
