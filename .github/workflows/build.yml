@@ -81,10 +81,20 @@ jobs:
       - name: Build firmware
         run: |
           cd openwrt
-          set -o pipefail
-          if make -j"$(nproc)" V=s 2>&1 | tee build.log; then exit 0; fi
-          if make -j1 V=s 2>&1 | tee -a build.log; then exit 0; fi
-          # 标注失败的目标（*** [xxx: yyy.o] Error 1 会点出具体 .o）
+          # 不启用 pipefail：`yes ''` 在 make 退出时会收到 SIGPIPE(141)。
+          # `yes ''` 的作用是给内核 kconfig 喂无限空行 —— mtk feed 的补丁会引入
+          # 若干 (NEW) Kconfig 符号，非交互下 syncconfig 会直接 Error 1；
+          # 有 stdin 时 conf 会按默认值接受，避免每轮卡住一个新符号。
+          set +o pipefail
+          yes '' | make -j"$(nproc)" V=s > build.log 2>&1
+          rc=$?
+          if [ "$rc" -ne 0 ]; then
+            yes '' | make -j1 V=s >> build.log 2>&1
+            rc=$?
+          fi
+          echo "build rc=$rc"
+          if [ "$rc" -eq 0 ]; then exit 0; fi
+          # 标注失败目标（*** [xxx: yyy.o] Error 1 会点出具体 .o）
           grep -nE '\*\*\* \[[^]]*\] Error' build.log | tail -n 8 | cut -c1-300 | while IFS= read -r line; do
             echo "::error title=FAIL_TARGET::${line}"
           done
