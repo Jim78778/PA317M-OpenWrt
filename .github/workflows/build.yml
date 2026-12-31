@@ -4,6 +4,19 @@ on:
   workflow_dispatch:
   push:
     branches: [ main ]
+    paths:
+      - '.github/workflows/build.yml'
+      - 'scripts/setup_tree.sh'
+      - 'scripts/clean_mtk_feeds.sh'
+      - 'scripts/normalize_kernel_config.sh'
+      - 'scripts/postprocess.py'
+      - 'scripts/fit_add_rootfs.py'
+      - 'configs/pa317m.seed'
+      - 'device/**'
+
+concurrency:
+  group: build-2512-${{ github.ref }}
+  cancel-in-progress: true
 
 permissions:
   contents: write
