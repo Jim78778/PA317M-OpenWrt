@@ -109,11 +109,11 @@ Hunk #1 FAILED at 24.
 1 out of 1 hunk FAILED -- saving rejects to file arch/arm64/boot/dts/mediatek/mt7988a-rfb-eth2-aqr.dtso.rej
 patching file arch/arm64/boot/dts/mediatek/mt7988a-rfb-eth2-cux3410.dtso
 Patch failed!  Please fix /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2003-arm64-dts-mt7988-use-software-reset-for-aqr-10gphy.patch!
-make[3]: *** [Makefile:27: /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.6.104/.prepared_97de8d80758ebe4197e8d7169dea89be] Error 1
+make[3]: *** [Makefile:27: /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.6.104/.prepared_8fabf0600a5ade29bfb485fe83af3390] Error 1
 make[3]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek'
 make[2]: *** [Makefile:12: prepare] Error 2
 make[2]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux'
-time: target/linux/prepare#8.08#8.43#8.92
+time: target/linux/prepare#5.67#5.78#6.58
     ERROR: target/linux failed to build.
 make[1]: *** [target/Makefile:32: target/linux/prepare] Error 1
 make[1]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt'

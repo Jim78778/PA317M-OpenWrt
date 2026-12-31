@@ -1,800 +1,800 @@
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-argp-pv.o `test -f 'argp-pv.c' || echo './'`argp-pv.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-argp-pvh.o `test -f 'argp-pvh.c' || echo './'`argp-pvh.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-argp-xinl.o `test -f 'argp-xinl.c' || echo './'`argp-xinl.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-argp-version-etc.o `test -f 'argp-version-etc.c' || echo './'`argp-version-etc.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -DHAVE_CONFIG_H -DSYSCONFDIR=\"/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/etc\" -DCPU_x86_64 -DVENDOR_pc -DOS_linux_gnu -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -I.  -I.  -c misc.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-openat-proc.o `test -f 'openat-proc.c' || echo './'`openat-proc.c
-make[3]: Entering directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt'
-make[3]: *** tools/fdt-patch-dm-verify: No such file or directory.  Stop.
-make[3]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt'
-time: tools/fdt-patch-dm-verify/compile#0.00#0.00#0.00
-    ERROR: tools/fdt-patch-dm-verify failed to build.
-make[2]: *** [tools/Makefile:234: tools/fdt-patch-dm-verify/compile] Error 1
-cc -c -O2 -I. -DUNIX  zipup.c
-make[2]: *** Waiting for unfinished jobs....
-zipup.c: In function 'is_seekable':
-zipup.c:223:5: warning: old-style function definition [-Wold-style-definition]
-  223 | int is_seekable(y)
-      |     ^~~~~~~~~~~
-zipup.c: In function 'percent':
-zipup.c:243:5: warning: old-style function definition [-Wold-style-definition]
-  243 | int percent(n, m)
-      |     ^~~~~~~
-zipup.c: In function 'suffixes':
-zipup.c:303:11: warning: old-style function definition [-Wold-style-definition]
-  303 | local int suffixes(a, s)
-      |           ^~~~~~~~
-zipup.c: In function 'zipup':
-zipup.c:388:5: warning: old-style function definition [-Wold-style-definition]
-  388 | int zipup(z)
-      |     ^~~~~
-zipup.c: In function 'file_read':
-zipup.c:1157:16: warning: old-style function definition [-Wold-style-definition]
- 1157 | local unsigned file_read(buf, size)
-      |                ^~~~~~~~~
-zipup.c: In function 'flush_outbuf':
-zipup.c:1394:6: warning: old-style function definition [-Wold-style-definition]
- 1394 | void flush_outbuf(o_buf, o_idx)
-      |      ^~~~~~~~~~~~
-zipup.c: In function 'filecompress':
-zipup.c:1425:14: warning: old-style function definition [-Wold-style-definition]
- 1425 | local zoff_t filecompress(z_entry, cmpr_method)
-      |              ^~~~~~~~~~~~
-In file included from zipup.c:109:
-zipup.c: In function 'file_read':
-unix/zipup.h:21:22: warning: ignoring return value of 'read' declared with attribute 'warn_unused_result' [-Wunused-result]
-   21 | #define zread(f,b,n) read(f,b,n)
-      |                      ^~~~~~~~~~~
-zipup.c:1272:10: note: in expansion of macro 'zread'
- 1272 |          zread(ifile, buf, 1); len = 1; /* keep single \r if EOF */
-      |          ^~~~~
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-basename-lgpl.o `test -f 'basename-lgpl.c' || echo './'`basename-lgpl.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -DHAVE_CONFIG_H -DSYSCONFDIR=\"/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/etc\" -DCPU_x86_64 -DVENDOR_pc -DOS_linux_gnu -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -I.  -I.  -c missFuncs.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-bitrotate.o `test -f 'bitrotate.c' || echo './'`bitrotate.c
-missFuncs.c: In function '_basename':
-missFuncs.c:501:13: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
-  501 |         ptr = strrchr(filename, PATH_SEP);
-      |             ^
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-btoc32.o `test -f 'btoc32.c' || echo './'`btoc32.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -DHAVE_CONFIG_H -DSYSCONFDIR=\"/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/etc\" -DCPU_x86_64 -DVENDOR_pc -DOS_linux_gnu -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -I.  -I.  -c mk_direntry.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-btowc.o `test -f 'btowc.c' || echo './'`btowc.c
-cc -c -O2 -I. -DUNIX  fileio.c
-fileio.c: In function 'getnam':
-fileio.c:105:7: warning: old-style function definition [-Wold-style-definition]
-  105 | char *getnam(fp)
-      |       ^~~~~~
-fileio.c: In function 'fexpel':
-fileio.c:147:19: warning: old-style function definition [-Wold-style-definition]
-  147 | struct flist far *fexpel(f)
-      |                   ^~~~~~
-fileio.c: In function 'fqcmp':
-fileio.c:181:11: warning: old-style function definition [-Wold-style-definition]
-  181 | local int fqcmp(a, b)
-      |           ^~~~~
-fileio.c: In function 'fqcmpz':
-fileio.c:189:11: warning: old-style function definition [-Wold-style-definition]
-  189 | local int fqcmpz(a, b)
-      |           ^~~~~~
-fileio.c: In function 'last':
-fileio.c:197:7: warning: old-style function definition [-Wold-style-definition]
-  197 | char *last(p, c)
-      |       ^~~~
-fileio.c: In function 'msname':
-fileio.c:254:7: warning: old-style function definition [-Wold-style-definition]
-  254 | char *msname(n)
-      |       ^~~~~~
-fileio.c: In function 'proc_archive_name':
-fileio.c:369:5: warning: old-style function definition [-Wold-style-definition]
-  369 | int proc_archive_name(n, caseflag)
-      |     ^~~~~~~~~~~~~~~~~
-fileio.c: In function 'filter':
-fileio.c:495:5: warning: old-style function definition [-Wold-style-definition]
-  495 | int filter(name, casesensitive)
-      |     ^~~~~~
-fileio.c: In function 'newname':
-fileio.c:851:5: warning: old-style function definition [-Wold-style-definition]
-  851 | int newname(name, isdir, casesensitive)
-      |     ^~~~~~~
-fileio.c: In function 'dostime':
-fileio.c:1074:5: warning: old-style function definition [-Wold-style-definition]
- 1074 | ulg dostime(y, n, d, h, m, s)
-      |     ^~~~~~~
-fileio.c: In function 'unix2dostime':
-fileio.c:1091:5: warning: old-style function definition [-Wold-style-definition]
- 1091 | ulg unix2dostime(t)
-      |     ^~~~~~~~~~~~
-fileio.c: In function 'issymlnk':
-fileio.c:1112:5: warning: old-style function definition [-Wold-style-definition]
- 1112 | int issymlnk(a)
-      |     ^~~~~~~~
-fileio.c: In function 'dos2unixtime':
-fileio.c:1152:8: warning: old-style function definition [-Wold-style-definition]
- 1152 | time_t dos2unixtime(dostime)
-      |        ^~~~~~~~~~~~
-fileio.c: In function 'destroy':
-fileio.c:1180:5: warning: old-style function definition [-Wold-style-definition]
- 1180 | int destroy(f)
-      |     ^~~~~~~
-fileio.c: In function 'replace':
-fileio.c:1188:5: warning: old-style function definition [-Wold-style-definition]
- 1188 | int replace(d, s)
-      |     ^~~~~~~
-fileio.c: In function 'getfileattr':
-fileio.c:1290:5: warning: old-style function definition [-Wold-style-definition]
- 1290 | int getfileattr(f)
-      |     ^~~~~~~~~~~
-fileio.c: In function 'setfileattr':
-fileio.c:1306:5: warning: old-style function definition [-Wold-style-definition]
- 1306 | int setfileattr(f, a)
-      |     ^~~~~~~~~~~
-fileio.c: In function 'tempname':
-fileio.c:1327:7: warning: old-style function definition [-Wold-style-definition]
- 1327 | char *tempname(zip)
-      |       ^~~~~~~~
-fileio.c: In function 'fcopy':
-fileio.c:1503:5: warning: old-style function definition [-Wold-style-definition]
- 1503 | int fcopy(f, g, n)
-      |     ^~~~~
-fileio.c: In function 'bfcopy':
-fileio.c:1560:5: warning: old-style function definition [-Wold-style-definition]
- 1560 | int bfcopy(n)
-      |     ^~~~~~
-fileio.c: In function 'ask_for_split_read_path':
-fileio.c:2033:5: warning: old-style function definition [-Wold-style-definition]
- 2033 | int ask_for_split_read_path(current_disk)
-      |     ^~~~~~~~~~~~~~~~~~~~~~~
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-c-ctype.o `test -f 'c-ctype.c' || echo './'`c-ctype.c
-fileio.c: In function 'ask_for_split_write_path':
-fileio.c:2279:5: warning: old-style function definition [-Wold-style-definition]
- 2279 | int ask_for_split_write_path(current_disk)
-      |     ^~~~~~~~~~~~~~~~~~~~~~~~
-fileio.c: In function 'get_in_split_path':
-fileio.c:2413:7: warning: old-style function definition [-Wold-style-definition]
- 2413 | char *get_in_split_path(base_path, disk_number)
-      |       ^~~~~~~~~~~~~~~~~
-fileio.c: In function 'get_out_split_path':
-fileio.c:2484:7: warning: old-style function definition [-Wold-style-definition]
- 2484 | char *get_out_split_path(base_path, disk_number)
-      |       ^~~~~~~~~~~~~~~~~~
-fileio.c: In function 'close_split':
-fileio.c:2545:5: warning: old-style function definition [-Wold-style-definition]
- 2545 | int close_split(disk_number, tempfile, temp_name)
-      |     ^~~~~~~~~~~
-fileio.c: In function 'bfwrite':
-fileio.c:2568:8: warning: old-style function definition [-Wold-style-definition]
- 2568 | size_t bfwrite(buffer, size, count, mode)
-      |        ^~~~~~~
-fileio.c: In function 'optionerr':
-fileio.c:3739:11: warning: old-style function definition [-Wold-style-definition]
- 3739 | local int optionerr(buf, err, optind, islong)
-      |           ^~~~~~~~~
-fileio.c: In function 'copy_args':
-fileio.c:3775:8: warning: old-style function definition [-Wold-style-definition]
- 3775 | char **copy_args(args, max_args)
-      |        ^~~~~~~~~
-fileio.c: In function 'free_args':
-fileio.c:3812:5: warning: old-style function definition [-Wold-style-definition]
- 3812 | int free_args(args)
-      |     ^~~~~~~~~
-fileio.c: In function 'insert_arg':
-fileio.c:3839:5: warning: old-style function definition [-Wold-style-definition]
- 3839 | int insert_arg(pargs, arg, at_arg, free_args)
-      |     ^~~~~~~~~~
-fileio.c: In function 'get_shortopt':
-fileio.c:3933:21: warning: old-style function definition [-Wold-style-definition]
- 3933 | local unsigned long get_shortopt(args, argnum, optchar, negated, value,
-      |                     ^~~~~~~~~~~~
-fileio.c: In function 'get_longopt':
-fileio.c:4170:21: warning: old-style function definition [-Wold-style-definition]
- 4170 | local unsigned long get_longopt(args, argnum, optchar, negated, value,
-      |                     ^~~~~~~~~~~
-fileio.c: In function 'get_option':
-fileio.c:4548:15: warning: old-style function definition [-Wold-style-definition]
- 4548 | unsigned long get_option(pargs, argc, argnum, optchar, value,
-      |               ^~~~~~~~~~
-fileio.c: In function 'ask_for_split_read_path':
-fileio.c:2120:5: warning: ignoring return value of 'fgets' declared with attribute 'warn_unused_result' [-Wunused-result]
- 2120 |     fgets(buf, SPLIT_MAXPATH, stdin);
-      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-fileio.c:2143:7: warning: ignoring return value of 'fgets' declared with attribute 'warn_unused_result' [-Wunused-result]
- 2143 |       fgets(buf, SPLIT_MAXPATH, stdin);
-      |       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-fileio.c: In function 'ask_for_split_write_path':
-fileio.c:2324:5: warning: ignoring return value of 'fgets' declared with attribute 'warn_unused_result' [-Wunused-result]
- 2324 |     fgets(buf, FNMAX, stdin);
-      |     ^~~~~~~~~~~~~~~~~~~~~~~~
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-c-strcasecmp.o `test -f 'c-strcasecmp.c' || echo './'`c-strcasecmp.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-c-strncasecmp.o `test -f 'c-strncasecmp.c' || echo './'`c-strncasecmp.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -DHAVE_CONFIG_H -DSYSCONFDIR=\"/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/etc\" -DCPU_x86_64 -DVENDOR_pc -DOS_linux_gnu -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -I.  -I.  -c mlabel.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-c32_apply_type_test.o `test -f 'c32_apply_type_test.c' || echo './'`c32_apply_type_test.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-c32_get_type_test.o `test -f 'c32_get_type_test.c' || echo './'`c32_get_type_test.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-c32isalnum.o `test -f 'c32isalnum.c' || echo './'`c32isalnum.c
-cc -c -O2 -I. -DUNIX  util.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-c32isalpha.o `test -f 'c32isalpha.c' || echo './'`c32isalpha.c
-util.c: In function 'fseekable':
-util.c:78:5: warning: old-style function definition [-Wold-style-definition]
-   78 | int fseekable( fp)
-      |     ^~~~~~~~~
-util.c: In function 'isshexp':
-util.c:92:7: warning: old-style function definition [-Wold-style-definition]
-   92 | char *isshexp(p)
-      |       ^~~~~~~
-util.c: In function 'recmatch':
-util.c:274:11: warning: old-style function definition [-Wold-style-definition]
-  274 | local int recmatch(p, s, cs)
-      |           ^~~~~~~~
-util.c: In function 'shmatch':
-util.c:489:5: warning: old-style function definition [-Wold-style-definition]
-  489 | int shmatch(p, s, cs)
-      |     ^~~~~~~
-util.c: In function 'search':
-util.c:564:13: warning: old-style function definition [-Wold-style-definition]
-  564 | zvoid far **search(b, a, n, cmp)
-      |             ^~~~~~
-util.c: In function 'namecmp':
-util.c:664:5: warning: old-style function definition [-Wold-style-definition]
-  664 | int namecmp(string1, string2)
-      |     ^~~~~~~
-util.c: In function 'envargs':
-util.c:805:6: warning: old-style function definition [-Wold-style-definition]
-  805 | void envargs(Pargc, Pargv, envstr, envstr2)
-      |      ^~~~~~~
-util.c: In function 'count_args':
-util.c:907:11: warning: old-style function definition [-Wold-style-definition]
-  907 | local int count_args(s)
-      |           ^~~~~~~~~~
-util.c: In function 'expand_args':
-util.c:966:6: warning: old-style function definition [-Wold-style-definition]
-  966 | void expand_args(argcp, argvp)
-      |      ^~~~~~~~~~~
-util.c: In function 'is_text_buf':
-util.c:1020:5: warning: old-style function definition [-Wold-style-definition]
- 1020 | int is_text_buf(buf_ptr, buf_size)
-      |     ^~~~~~~~~~~
-util.c: In function 'zip_fzofft':
-util.c:1103:7: warning: old-style function definition [-Wold-style-definition]
- 1103 | char *zip_fzofft( val, pre, post)
-      |       ^~~~~~~~~~
-util.c: In function 'zip_fuzofft':
-util.c:1152:7: warning: old-style function definition [-Wold-style-definition]
- 1152 | char *zip_fuzofft( val, pre, post)
-      |       ^~~~~~~~~~~
-util.c: In function 'DisplayNumString':
-util.c:1201:5: warning: old-style function definition [-Wold-style-definition]
- 1201 | int DisplayNumString(file, i)
-      |     ^~~~~~~~~~~~~~~~
-util.c: In function 'ReadNumString':
-util.c:1223:9: warning: old-style function definition [-Wold-style-definition]
- 1223 | uzoff_t ReadNumString( numstring )
-      |         ^~~~~~~~~~~~~
-util.c: In function 'WriteNumString':
-util.c:1287:5: warning: old-style function definition [-Wold-style-definition]
- 1287 | int WriteNumString( num, outstring )
-      |     ^~~~~~~~~~~~~~
-util.c: In function 'abbrevmatch':
-util.c:1413:5: warning: old-style function definition [-Wold-style-definition]
- 1413 | int abbrevmatch (matchstring, abbrev, case_sensitive, minmatch)
-      |     ^~~~~~~~~~~
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -DHAVE_CONFIG_H -DSYSCONFDIR=\"/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/etc\" -DCPU_x86_64 -DVENDOR_pc -DOS_linux_gnu -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -I.  -I.  -c mmd.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-c32isblank.o `test -f 'c32isblank.c' || echo './'`c32isblank.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-c32iscntrl.o `test -f 'c32iscntrl.c' || echo './'`c32iscntrl.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -DHAVE_CONFIG_H -DSYSCONFDIR=\"/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/etc\" -DCPU_x86_64 -DVENDOR_pc -DOS_linux_gnu -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -I.  -I.  -c mmount.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-c32isdigit.o `test -f 'c32isdigit.c' || echo './'`c32isdigit.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-c32isgraph.o `test -f 'c32isgraph.c' || echo './'`c32isgraph.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -DHAVE_CONFIG_H -DSYSCONFDIR=\"/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/etc\" -DCPU_x86_64 -DVENDOR_pc -DOS_linux_gnu -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -I.  -I.  -c mmove.c
-cc -c -O2 -I. -DUNIX  globals.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-c32islower.o `test -f 'c32islower.c' || echo './'`c32islower.c
-cc -c -O2 -I. -DUNIX  crypt.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-c32isprint.o `test -f 'c32isprint.c' || echo './'`c32isprint.c
-In file included from crypt.c:33:
-crypt.c: In function 'zp_update_keys':
-crypt.h:110:28: warning: old-style function definition [-Wold-style-definition]
-  110 | #  define  update_keys     zp_update_keys
-      |                            ^~~~~~~~~~~~~~
-crypt.c:138:5: note: in expansion of macro 'update_keys'
-  138 | int update_keys(__G__ c)
-      |     ^~~~~~~~~~~
-crypt.c: In function 'zp_init_keys':
-crypt.h:111:28: warning: old-style function definition [-Wold-style-definition]
-  111 | #  define  init_keys       zp_init_keys
-      |                            ^~~~~~~~~~~~
-crypt.c:158:6: note: in expansion of macro 'init_keys'
-  158 | void init_keys(__G__ passwd)
-      |      ^~~~~~~~~
-crypt.c: In function 'crypthead':
-crypt.c:206:6: warning: old-style function definition [-Wold-style-definition]
-  206 | void crypthead(passwd, crc)
-      |      ^~~~~~~~~
-crypt.c: In function 'zfwrite':
-crypt.c:459:10: warning: old-style function definition [-Wold-style-definition]
-  459 | unsigned zfwrite(buf, item_size, nb)
-      |          ^~~~~~~
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-c32ispunct.o `test -f 'c32ispunct.c' || echo './'`c32ispunct.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -DHAVE_CONFIG_H -DSYSCONFDIR=\"/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/etc\" -DCPU_x86_64 -DVENDOR_pc -DOS_linux_gnu -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -I.  -I.  -c mpartition.c
-cc -c -O2 -I. -DUNIX  ttyio.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-c32isspace.o `test -f 'c32isspace.c' || echo './'`c32isspace.c
-ttyio.c: In function 'Echoff':
-ttyio.c:303:6: warning: old-style function definition [-Wold-style-definition]
-  303 | void Echoff(__G__ f)
-      |      ^~~~~~
-ttyio.c: In function 'getp':
-ttyio.c:599:7: warning: old-style function definition [-Wold-style-definition]
-  599 | char *getp(__G__ m, p, n)
-      |       ^~~~
-ttyio.c:628:13: warning: ignoring return value of 'read' declared with attribute 'warn_unused_result' [-Wunused-result]
-  628 |             read(f, &c, 1);
-      |             ^~~~~~~~~~~~~~
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-c32isupper.o `test -f 'c32isupper.c' || echo './'`c32isupper.c
-cc -c -O2 -I. -DUNIX  unix/unix.c
-cc -c -O2 -I. -DUNIX  crc32.c
-unix/unix.c: In function 'readd':
-unix/unix.c:96:13: warning: old-style function definition [-Wold-style-definition]
-   96 | local char *readd(d)
-      |             ^~~~~
-unix/unix.c: In function 'procname':
-unix/unix.c:107:5: warning: old-style function definition [-Wold-style-definition]
-  107 | int procname(n, caseflag)
-      |     ^~~~~~~~
-unix/unix.c: In function 'ex2in':
-unix/unix.c:228:7: warning: old-style function definition [-Wold-style-definition]
-  228 | char *ex2in(x, isdir, pdosflag)
-      |       ^~~~~
-unix/unix.c: In function 'in2ex':
-unix/unix.c:285:7: warning: old-style function definition [-Wold-style-definition]
-  285 | char *in2ex(n)
-      |       ^~~~~
-unix/unix.c: In function 'stamp':
-unix/unix.c:305:6: warning: old-style function definition [-Wold-style-definition]
-  305 | void stamp(f, d)
-      |      ^~~~~
-unix/unix.c: In function 'filetime':
-unix/unix.c:327:5: warning: old-style function definition [-Wold-style-definition]
-  327 | ulg filetime(f, a, n, t)
-      |     ^~~~~~~~
-unix/unix.c: In function 'set_new_unix_extra_field':
-unix/unix.c:438:5: warning: old-style function definition [-Wold-style-definition]
-  438 | int set_new_unix_extra_field(z, s)
-      |     ^~~~~~~~~~~~~~~~~~~~~~~~
-unix/unix.c: In function 'set_extra_field':
-unix/unix.c:565:5: warning: old-style function definition [-Wold-style-definition]
-  565 | int set_extra_field(z, z_utim)
-      |     ^~~~~~~~~~~~~~~
-unix/unix.c: In function 'deletedir':
-unix/unix.c:689:5: warning: old-style function definition [-Wold-style-definition]
-  689 | int deletedir(d)
-      |     ^~~~~~~~~
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-c32isxdigit.o `test -f 'c32isxdigit.c' || echo './'`c32isxdigit.c
-crc32.c: In function 'crc32':
-crc32.c:680:5: warning: old-style function definition [-Wold-style-definition]
-  680 | ulg crc32(crc, buf, len)
-      |     ^~~~~
-cc -c -O2 -I. -DUNIX  zbz2err.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-c32tolower.o `test -f 'c32tolower.c' || echo './'`c32tolower.c
-cc -c -O2 -I. -DUNIX  deflate.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -DHAVE_CONFIG_H -DSYSCONFDIR=\"/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/etc\" -DCPU_x86_64 -DVENDOR_pc -DOS_linux_gnu -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -I.  -I.  -c mshortname.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-chdir-long.o `test -f 'chdir-long.c' || echo './'`chdir-long.c
-cc -c -O2 -I. -DUNIX  trees.c
-deflate.c: In function 'lm_init':
-deflate.c:303:6: warning: old-style function definition [-Wold-style-definition]
-  303 | void lm_init (pack_level, flags)
-      |      ^~~~~~~
-deflate.c: In function 'longest_match':
-deflate.c:416:5: warning: old-style function definition [-Wold-style-definition]
-  416 | int longest_match(cur_match)
-      |     ^~~~~~~~~~~~~
-trees.c: In function 'ct_init':
-trees.c:472:6: warning: old-style function definition [-Wold-style-definition]
-  472 | void ct_init(attr, method)
-      |      ^~~~~~~
-trees.c: In function 'pqdownheap':
-trees.c:603:12: warning: old-style function definition [-Wold-style-definition]
-  603 | local void pqdownheap(tree, k)
-      |            ^~~~~~~~~~
-trees.c: In function 'gen_bitlen':
-trees.c:639:12: warning: old-style function definition [-Wold-style-definition]
-  639 | local void gen_bitlen(desc)
-      |            ^~~~~~~~~~
-trees.c: In function 'gen_codes':
-trees.c:724:12: warning: old-style function definition [-Wold-style-definition]
-  724 | local void gen_codes (tree, max_code)
-      |            ^~~~~~~~~
-trees.c: In function 'build_tree':
-trees.c:765:12: warning: old-style function definition [-Wold-style-definition]
-  765 | local void build_tree(desc)
-      |            ^~~~~~~~~~
-trees.c: In function 'scan_tree':
-trees.c:852:12: warning: old-style function definition [-Wold-style-definition]
-  852 | local void scan_tree (tree, max_code)
-      |            ^~~~~~~~~
-trees.c: In function 'send_tree':
-trees.c:896:12: warning: old-style function definition [-Wold-style-definition]
-  896 | local void send_tree (tree, max_code)
-      |            ^~~~~~~~~
-trees.c: In function 'send_all_trees':
-trees.c:979:12: warning: old-style function definition [-Wold-style-definition]
-  979 | local void send_all_trees(lcodes, dcodes, blcodes)
-      |            ^~~~~~~~~~~~~~
-trees.c: In function 'flush_block':
-trees.c:1014:9: warning: old-style function definition [-Wold-style-definition]
- 1014 | uzoff_t flush_block(buf, stored_len, eof)
-      |         ^~~~~~~~~~~
-trees.c: In function 'ct_tally':
-trees.c:1144:5: warning: old-style function definition [-Wold-style-definition]
- 1144 | int ct_tally (dist, lc)
-      |     ^~~~~~~~
-trees.c: In function 'compress_block':
-trees.c:1197:12: warning: old-style function definition [-Wold-style-definition]
- 1197 | local void compress_block(ltree, dtree)
-      |            ^~~~~~~~~~~~~~
-trees.c: In function 'bi_init':
-trees.c:1301:6: warning: old-style function definition [-Wold-style-definition]
- 1301 | void bi_init (tgt_buf, tgt_size, flsh_allowed)
-      |      ^~~~~~~
-trees.c: In function 'send_bits':
-trees.c:1323:12: warning: old-style function definition [-Wold-style-definition]
- 1323 | local void send_bits(value, length)
-      |            ^~~~~~~~~
-trees.c: In function 'bi_reverse':
-trees.c:1351:16: warning: old-style function definition [-Wold-style-definition]
- 1351 | local unsigned bi_reverse(code, len)
-      |                ^~~~~~~~~~
-trees.c: In function 'copy_block':
-trees.c:1425:12: warning: old-style function definition [-Wold-style-definition]
- 1425 | local void copy_block(block, len, header)
-      |            ^~~~~~~~~~
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -DHAVE_CONFIG_H -DSYSCONFDIR=\"/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/etc\" -DCPU_x86_64 -DVENDOR_pc -DOS_linux_gnu -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -I.  -I.  -c mshowfat.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-cloexec.o `test -f 'cloexec.c' || echo './'`cloexec.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-close-stream.o `test -f 'close-stream.c' || echo './'`close-stream.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-closeout.o `test -f 'closeout.c' || echo './'`closeout.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -DHAVE_CONFIG_H -DSYSCONFDIR=\"/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/etc\" -DCPU_x86_64 -DVENDOR_pc -DOS_linux_gnu -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -I.  -I.  -c mzip.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-opendir-safer.o `test -f 'opendir-safer.c' || echo './'`opendir-safer.c
-mzip.c: In function 'mzip':
-mzip.c:441:32: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
-  441 |                         if ((s = strchr(passwd, '\n'))) *s = '\0';  /* chomp */
-      |                                ^
-mzip.c:451:32: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
-  451 |                         if ((s = strchr(passwd, '\n'))) *s = '\0';  /* chomp */
-      |                                ^
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-dirname.o `test -f 'dirname.c' || echo './'`dirname.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-basename.o `test -f 'basename.c' || echo './'`basename.c
-cc -o zip  zip.o zipfile.o zipup.o fileio.o util.o globals.o crypt.o ttyio.o unix.o crc32.o zbz2err.o deflate.o trees.o  -s
-make[4]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/zip-3.0/zip30'
-touch /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/zip-3.0/zip30/.built
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-dirname-lgpl.o `test -f 'dirname-lgpl.c' || echo './'`dirname-lgpl.c
-install -d -m0755 /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -DHAVE_CONFIG_H -DSYSCONFDIR=\"/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/etc\" -DCPU_x86_64 -DVENDOR_pc -DOS_linux_gnu -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -I.  -I.  -c mtools.c
-install -m0755 /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/zip-3.0/zip30/zip /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/
-mkdir -p /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/stamp
-touch /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/zip-3.0/zip30/.built
-touch /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/stamp/.zip_installed 
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-stripslash.o `test -f 'stripslash.c' || echo './'`stripslash.c
-make[3]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/tools/zip'
-time: tools/zip/compile#4.29#0.55#3.23
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-exitfail.o `test -f 'exitfail.c' || echo './'`exitfail.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -DHAVE_CONFIG_H -DSYSCONFDIR=\"/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/etc\" -DCPU_x86_64 -DVENDOR_pc -DOS_linux_gnu -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -I.  -I.  -c offset.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-fcntl.o `test -f 'fcntl.c' || echo './'`fcntl.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-fd-hook.o `test -f 'fd-hook.c' || echo './'`fd-hook.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -DHAVE_CONFIG_H -DSYSCONFDIR=\"/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/etc\" -DCPU_x86_64 -DVENDOR_pc -DOS_linux_gnu -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -I.  -I.  -c old_dos.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-fd-safer-flag.o `test -f 'fd-safer-flag.c' || echo './'`fd-safer-flag.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-dup-safer-flag.o `test -f 'dup-safer-flag.c' || echo './'`dup-safer-flag.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -DHAVE_CONFIG_H -DSYSCONFDIR=\"/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/etc\" -DCPU_x86_64 -DVENDOR_pc -DOS_linux_gnu -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -I.  -I.  -c open_image.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-fdutimensat.o `test -f 'fdutimensat.c' || echo './'`fdutimensat.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-filenamecat-lgpl.o `test -f 'filenamecat-lgpl.c' || echo './'`filenamecat-lgpl.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -DHAVE_CONFIG_H -DSYSCONFDIR=\"/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/etc\" -DCPU_x86_64 -DVENDOR_pc -DOS_linux_gnu -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -I.  -I.  -c patchlevel.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-full-write.o `test -f 'full-write.c' || echo './'`full-write.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-getcwd.o `test -f 'getcwd.c' || echo './'`getcwd.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -DHAVE_CONFIG_H -DSYSCONFDIR=\"/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/etc\" -DCPU_x86_64 -DVENDOR_pc -DOS_linux_gnu -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -I.  -I.  -c partition.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-getcwd-lgpl.o `test -f 'getcwd-lgpl.c' || echo './'`getcwd-lgpl.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -DHAVE_CONFIG_H -DSYSCONFDIR=\"/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/etc\" -DCPU_x86_64 -DVENDOR_pc -DOS_linux_gnu -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -I.  -I.  -c plain_io.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-getopt.o `test -f 'getopt.c' || echo './'`getopt.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -DHAVE_CONFIG_H -DSYSCONFDIR=\"/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/etc\" -DCPU_x86_64 -DVENDOR_pc -DOS_linux_gnu -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -I.  -I.  -c precmd.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-getopt1.o `test -f 'getopt1.c' || echo './'`getopt1.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-getprogname.o `test -f 'getprogname.c' || echo './'`getprogname.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -DHAVE_CONFIG_H -DSYSCONFDIR=\"/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/etc\" -DCPU_x86_64 -DVENDOR_pc -DOS_linux_gnu -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -I.  -I.  -c privileges.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-gettime.o `test -f 'gettime.c' || echo './'`gettime.c
-privileges.c: In function 'reclaim_privs':
-privileges.c:114:9: warning: ignoring return value of 'setgid' declared with attribute 'warn_unused_result' [-Wunused-result]
-  114 |         setgid(egid);
-      |         ^~~~~~~~~~~~
-privileges.c: In function 'Setuid':
-privileges.c:98:17: warning: ignoring return value of 'seteuid' declared with attribute 'warn_unused_result' [-Wunused-result]
-   98 |                 seteuid(uid);
-      |                 ^~~~~~~~~~~~
-privileges.c:104:17: warning: ignoring return value of 'setuid' declared with attribute 'warn_unused_result' [-Wunused-result]
-  104 |                 setuid(uid);
-      |                 ^~~~~~~~~~~
-privileges.c: In function 'drop_privs':
-privileges.c:122:9: warning: ignoring return value of 'setgid' declared with attribute 'warn_unused_result' [-Wunused-result]
-  122 |         setgid(rgid);
-      |         ^~~~~~~~~~~~
-privileges.c: In function 'destroy_privs':
-privileges.c:132:17: warning: ignoring return value of 'setuid' declared with attribute 'warn_unused_result' [-Wunused-result]
-  132 |                 setuid(0); /* get the necessary privs to drop real root id */
-      |                 ^~~~~~~~~
-privileges.c:133:17: warning: ignoring return value of 'setuid' declared with attribute 'warn_unused_result' [-Wunused-result]
-  133 |                 setuid(ruid); /* this should be enough to get rid of the three
-      |                 ^~~~~~~~~~~~
-privileges.c:135:17: warning: ignoring return value of 'seteuid' declared with attribute 'warn_unused_result' [-Wunused-result]
-  135 |                 seteuid(ruid); /* for good measure... just in case we came
-      |                 ^~~~~~~~~~~~~
-privileges.c: In function 'init_privs':
-privileges.c:183:17: warning: ignoring return value of 'setuid' declared with attribute 'warn_unused_result' [-Wunused-result]
-  183 |                 setuid(0); /* set real uid to 0 */
-      |                 ^~~~~~~~~
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-hard-locale.o `test -f 'hard-locale.c' || echo './'`hard-locale.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -DHAVE_CONFIG_H -DSYSCONFDIR=\"/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/etc\" -DCPU_x86_64 -DVENDOR_pc -DOS_linux_gnu -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -I.  -I.  -c remap.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-hash.o `test -f 'hash.c' || echo './'`hash.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -DHAVE_CONFIG_H -DSYSCONFDIR=\"/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/etc\" -DCPU_x86_64 -DVENDOR_pc -DOS_linux_gnu -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -I.  -I.  -c scsi_io.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-ialloc.o `test -f 'ialloc.c' || echo './'`ialloc.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -DHAVE_CONFIG_H -DSYSCONFDIR=\"/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/etc\" -DCPU_x86_64 -DVENDOR_pc -DOS_linux_gnu -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -I.  -I.  -c scsi.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-imaxtostr.o `test -f 'imaxtostr.c' || echo './'`imaxtostr.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-inttostr.o `test -f 'inttostr.c' || echo './'`inttostr.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -DHAVE_CONFIG_H -DSYSCONFDIR=\"/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/etc\" -DCPU_x86_64 -DVENDOR_pc -DOS_linux_gnu -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -I.  -I.  -c signal.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-offtostr.o `test -f 'offtostr.c' || echo './'`offtostr.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-uinttostr.o `test -f 'uinttostr.c' || echo './'`uinttostr.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -DHAVE_CONFIG_H -DSYSCONFDIR=\"/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/etc\" -DCPU_x86_64 -DVENDOR_pc -DOS_linux_gnu -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -I.  -I.  -c stream.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-umaxtostr.o `test -f 'umaxtostr.c' || echo './'`umaxtostr.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-localcharset.o `test -f 'localcharset.c' || echo './'`localcharset.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -DHAVE_CONFIG_H -DSYSCONFDIR=\"/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/etc\" -DCPU_x86_64 -DVENDOR_pc -DOS_linux_gnu -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -I.  -I.  -c streamcache.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-malloca.o `test -f 'malloca.c' || echo './'`malloca.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-mbrtoc32.o `test -f 'mbrtoc32.c' || echo './'`mbrtoc32.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -DHAVE_CONFIG_H -DSYSCONFDIR=\"/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/etc\" -DCPU_x86_64 -DVENDOR_pc -DOS_linux_gnu -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -I.  -I.  -c swap.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-mbrtowc.o `test -f 'mbrtowc.c' || echo './'`mbrtowc.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-mbsrtoc32s.o `test -f 'mbsrtoc32s.c' || echo './'`mbsrtoc32s.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -DHAVE_CONFIG_H -DSYSCONFDIR=\"/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/etc\" -DCPU_x86_64 -DVENDOR_pc -DOS_linux_gnu -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -I.  -I.  -c unix2dos.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-mbsrtowcs.o `test -f 'mbsrtowcs.c' || echo './'`mbsrtowcs.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -DHAVE_CONFIG_H -DSYSCONFDIR=\"/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/etc\" -DCPU_x86_64 -DVENDOR_pc -DOS_linux_gnu -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -I.  -I.  -c unixdir.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-mbszero.o `test -f 'mbszero.c' || echo './'`mbszero.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-nstrftime.o `test -f 'nstrftime.c' || echo './'`nstrftime.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -DHAVE_CONFIG_H -DSYSCONFDIR=\"/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/etc\" -DCPU_x86_64 -DVENDOR_pc -DOS_linux_gnu -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -I.  -I.  -c tty.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -DHAVE_CONFIG_H -DSYSCONFDIR=\"/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/etc\" -DCPU_x86_64 -DVENDOR_pc -DOS_linux_gnu -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -I.  -I.  -c vfat.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -DHAVE_CONFIG_H -DSYSCONFDIR=\"/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/etc\" -DCPU_x86_64 -DVENDOR_pc -DOS_linux_gnu -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -I.  -I.  -c strtonum.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-obstack.o `test -f 'obstack.c' || echo './'`obstack.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -DHAVE_CONFIG_H -DSYSCONFDIR=\"/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/etc\" -DCPU_x86_64 -DVENDOR_pc -DOS_linux_gnu -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -I.  -I.  -c xdf_io.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-openat-die.o `test -f 'openat-die.c' || echo './'`openat-die.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-parse-datetime.o `test -f 'parse-datetime.c' || echo './'`parse-datetime.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -L/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/lib    buffer.o charsetConv.o codepages.o config.o copyfile.o device.o devices.o dirCache.o directory.o direntry.o dos2unix.o expand.o fat.o fat_free.o file.o file_name.o force_io.o hash.o init.o lba.o llong.o lockdev.o match.o mainloop.o mattrib.o mbadblocks.o mcat.o mcd.o mcopy.o mdel.o mdir.o mdoctorfat.o mdu.o mformat.o minfo.o misc.o missFuncs.o mk_direntry.o mlabel.o mmd.o mmount.o mmove.o mpartition.o mshortname.o mshowfat.o mzip.o mtools.o offset.o old_dos.o open_image.o patchlevel.o partition.o plain_io.o precmd.o privileges.o remap.o scsi_io.o scsi.o signal.o stream.o streamcache.o swap.o unix2dos.o unixdir.o tty.o vfat.o strtonum.o  xdf_io.o -o mtools     
-rm -f mcopy && ln -s mtools mcopy
-rm -f mmd && ln -s mtools mmd
-make[4]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/mtools-4.0.43'
-touch /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/mtools-4.0.43/.built
-install -m0755 /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/mtools-4.0.43/mcopy /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/
-install -m0755 /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/mtools-4.0.43/mmd /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/
-mkdir -p /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/stamp
-touch /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/mtools-4.0.43/.built
-touch /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/stamp/.mtools_installed 
-make[3]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/tools/mtools'
-time: tools/mtools/compile#12.57#6.62#19.29
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-progname.o `test -f 'progname.c' || echo './'`progname.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-quotearg.o `test -f 'quotearg.c' || echo './'`quotearg.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-safe-read.o `test -f 'safe-read.c' || echo './'`safe-read.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-safe-write.o `test -f 'safe-write.c' || echo './'`safe-write.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-save-cwd.o `test -f 'save-cwd.c' || echo './'`save-cwd.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-savedir.o `test -f 'savedir.c' || echo './'`savedir.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-setlocale_null.o `test -f 'setlocale_null.c' || echo './'`setlocale_null.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-stat-time.o `test -f 'stat-time.c' || echo './'`stat-time.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-strnlen1.o `test -f 'strnlen1.c' || echo './'`strnlen1.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-time_rz.o `test -f 'time_rz.c' || echo './'`time_rz.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-timespec.o `test -f 'timespec.c' || echo './'`timespec.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o unicase/libgnu_a-tolower.o `test -f 'unicase/tolower.c' || echo './'`unicase/tolower.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o unictype/libgnu_a-ctype_alnum.o `test -f 'unictype/ctype_alnum.c' || echo './'`unictype/ctype_alnum.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o unictype/libgnu_a-ctype_alpha.o `test -f 'unictype/ctype_alpha.c' || echo './'`unictype/ctype_alpha.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o unictype/libgnu_a-ctype_blank.o `test -f 'unictype/ctype_blank.c' || echo './'`unictype/ctype_blank.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o unictype/libgnu_a-ctype_cntrl.o `test -f 'unictype/ctype_cntrl.c' || echo './'`unictype/ctype_cntrl.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o unictype/libgnu_a-ctype_digit.o `test -f 'unictype/ctype_digit.c' || echo './'`unictype/ctype_digit.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o unictype/libgnu_a-ctype_graph.o `test -f 'unictype/ctype_graph.c' || echo './'`unictype/ctype_graph.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o unictype/libgnu_a-ctype_lower.o `test -f 'unictype/ctype_lower.c' || echo './'`unictype/ctype_lower.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o unictype/libgnu_a-ctype_print.o `test -f 'unictype/ctype_print.c' || echo './'`unictype/ctype_print.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o unictype/libgnu_a-ctype_punct.o `test -f 'unictype/ctype_punct.c' || echo './'`unictype/ctype_punct.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o unictype/libgnu_a-ctype_space.o `test -f 'unictype/ctype_space.c' || echo './'`unictype/ctype_space.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o unictype/libgnu_a-ctype_upper.o `test -f 'unictype/ctype_upper.c' || echo './'`unictype/ctype_upper.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o unictype/libgnu_a-ctype_xdigit.o `test -f 'unictype/ctype_xdigit.c' || echo './'`unictype/ctype_xdigit.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-unistd.o `test -f 'unistd.c' || echo './'`unistd.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-dup-safer.o `test -f 'dup-safer.c' || echo './'`dup-safer.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-fd-safer.o `test -f 'fd-safer.c' || echo './'`fd-safer.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-pipe-safer.o `test -f 'pipe-safer.c' || echo './'`pipe-safer.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o unistr/libgnu_a-u32-chr.o `test -f 'unistr/u32-chr.c' || echo './'`unistr/u32-chr.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o unistr/libgnu_a-u32-cpy.o `test -f 'unistr/u32-cpy.c' || echo './'`unistr/u32-cpy.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o unistr/libgnu_a-u32-pcpy.o `test -f 'unistr/u32-pcpy.c' || echo './'`unistr/u32-pcpy.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o unistr/libgnu_a-u32-strcat.o `test -f 'unistr/u32-strcat.c' || echo './'`unistr/u32-strcat.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o unistr/libgnu_a-u32-strlen.o `test -f 'unistr/u32-strlen.c' || echo './'`unistr/u32-strlen.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-utimens.o `test -f 'utimens.c' || echo './'`utimens.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-version-etc.o `test -f 'version-etc.c' || echo './'`version-etc.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-version-etc-fsf.o `test -f 'version-etc-fsf.c' || echo './'`version-etc-fsf.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-wctype-h.o `test -f 'wctype-h.c' || echo './'`wctype-h.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-xmalloc.o `test -f 'xmalloc.c' || echo './'`xmalloc.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-xalloc-die.o `test -f 'xalloc-die.c' || echo './'`xalloc-die.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-xgetcwd.o `test -f 'xgetcwd.c' || echo './'`xgetcwd.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o libgnu_a-xsize.o `test -f 'xsize.c' || echo './'`xsize.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o asnprintf.o asnprintf.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o mbsrtoc32s-state.o mbsrtoc32s-state.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o mbsrtowcs-state.o mbsrtowcs-state.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o mktime.o mktime.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o printf-args.o printf-args.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o printf-parse.o printf-parse.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o vasnprintf.o vasnprintf.c
-rm -f libgnu.a
-ar cr libgnu.a libgnu_a-argmatch.o libgnu_a-argp-ba.o libgnu_a-argp-eexst.o libgnu_a-argp-fmtstream.o libgnu_a-argp-fs-xinl.o libgnu_a-argp-help.o libgnu_a-argp-parse.o libgnu_a-argp-pin.o libgnu_a-argp-pv.o libgnu_a-argp-pvh.o libgnu_a-argp-xinl.o libgnu_a-argp-version-etc.o libgnu_a-openat-proc.o libgnu_a-basename-lgpl.o libgnu_a-bitrotate.o libgnu_a-btoc32.o libgnu_a-btowc.o libgnu_a-c-ctype.o libgnu_a-c-strcasecmp.o libgnu_a-c-strncasecmp.o libgnu_a-c32_apply_type_test.o libgnu_a-c32_get_type_test.o libgnu_a-c32isalnum.o libgnu_a-c32isalpha.o libgnu_a-c32isblank.o libgnu_a-c32iscntrl.o libgnu_a-c32isdigit.o libgnu_a-c32isgraph.o libgnu_a-c32islower.o libgnu_a-c32isprint.o libgnu_a-c32ispunct.o libgnu_a-c32isspace.o libgnu_a-c32isupper.o libgnu_a-c32isxdigit.o libgnu_a-c32tolower.o libgnu_a-chdir-long.o   libgnu_a-cloexec.o  libgnu_a-close-stream.o  libgnu_a-closeout.o libgnu_a-opendir-safer.o  libgnu_a-dirname.o libgnu_a-basename.o libgnu_a-dirname-lgpl.o libgnu_a-stripslash.o    libgnu_a-exitfail.o  libgnu_a-fcntl.o libgnu_a-fd-hook.o libgnu_a-fd-safer-flag.o libgnu_a-dup-safer-flag.o  libgnu_a-fdutimensat.o  libgnu_a-filenamecat-lgpl.o         libgnu_a-full-write.o  libgnu_a-getcwd.o libgnu_a-getcwd-lgpl.o    libgnu_a-getopt.o libgnu_a-getopt1.o libgnu_a-getprogname.o libgnu_a-gettime.o  libgnu_a-hard-locale.o libgnu_a-hash.o libgnu_a-ialloc.o libgnu_a-imaxtostr.o libgnu_a-inttostr.o libgnu_a-offtostr.o libgnu_a-uinttostr.o libgnu_a-umaxtostr.o        libgnu_a-localcharset.o   libgnu_a-malloca.o libgnu_a-mbrtoc32.o libgnu_a-mbrtowc.o  libgnu_a-mbsrtoc32s.o libgnu_a-mbsrtowcs.o libgnu_a-mbszero.o       libgnu_a-nstrftime.o libgnu_a-obstack.o   libgnu_a-openat-die.o  libgnu_a-parse-datetime.o  libgnu_a-progname.o   libgnu_a-quotearg.o        libgnu_a-safe-read.o libgnu_a-safe-write.o libgnu_a-save-cwd.o libgnu_a-savedir.o  libgnu_a-setlocale_null.o    libgnu_a-stat-time.o            libgnu_a-strnlen1.o       libgnu_a-time_rz.o  libgnu_a-timespec.o  unicase/libgnu_a-tolower.o unictype/libgnu_a-ctype_alnum.o unictype/libgnu_a-ctype_alpha.o unictype/libgnu_a-ctype_blank.o unictype/libgnu_a-ctype_cntrl.o unictype/libgnu_a-ctype_digit.o unictype/libgnu_a-ctype_graph.o unictype/libgnu_a-ctype_lower.o unictype/libgnu_a-ctype_print.o unictype/libgnu_a-ctype_punct.o unictype/libgnu_a-ctype_space.o unictype/libgnu_a-ctype_upper.o unictype/libgnu_a-ctype_xdigit.o libgnu_a-unistd.o libgnu_a-dup-safer.o libgnu_a-fd-safer.o libgnu_a-pipe-safer.o unistr/libgnu_a-u32-chr.o unistr/libgnu_a-u32-cpy.o unistr/libgnu_a-u32-pcpy.o unistr/libgnu_a-u32-strcat.o unistr/libgnu_a-u32-strlen.o   libgnu_a-utimens.o  libgnu_a-version-etc.o libgnu_a-version-etc-fsf.o  libgnu_a-wctype-h.o    libgnu_a-xmalloc.o libgnu_a-xalloc-die.o libgnu_a-xgetcwd.o libgnu_a-xsize.o asnprintf.o mbsrtoc32s-state.o mbsrtowcs-state.o mktime.o printf-args.o printf-parse.o vasnprintf.o 
-ranlib libgnu.a
-make[8]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15/gnu'
-make[7]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15/gnu'
-make[6]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15/gnu'
-Making all in lib
-make[6]: Entering directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15/lib'
-rm -f rmt-command.h-t rmt-command.h
-echo "#ifndef DEFAULT_RMT_COMMAND" >> rmt-command.h-t
-echo "# define DEFAULT_RMT_COMMAND \"/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/libexec/`echo rmt | sed 's&$&&;s&^&&'`\"" >> rmt-command.h-t
-echo "#endif" >> rmt-command.h-t
-mv rmt-command.h-t rmt-command.h
-make  all-am
-make[7]: Entering directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15/lib'
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..  -I../gnu -I../ -I../gnu  -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o paxexit.o paxexit.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..  -I../gnu -I../ -I../gnu  -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o paxexit-status.o paxexit-status.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..  -I../gnu -I../ -I../gnu  -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o rtapelib.o rtapelib.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..  -I../gnu -I../ -I../gnu  -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o sysdep.o sysdep.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..  -I../gnu -I../ -I../gnu  -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o paxerror.o paxerror.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..  -I../gnu -I../ -I../gnu  -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o paxnames.o paxnames.c
-rm -f libpax.a
-ar cr libpax.a paxexit.o paxexit-status.o rtapelib.o sysdep.o paxerror.o paxnames.o 
-ranlib libpax.a
-make[7]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15/lib'
-make[6]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15/lib'
-Making all in rmt
-make[6]: Entering directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15/rmt'
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..  -I../gnu -I../ -I../gnu -I../lib -I../paxlib -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o rmt.o rmt.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc  -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -L/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/lib  -o rmt rmt.o ../gnu/libgnu.a   
-make[6]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15/rmt'
-Making all in src
-make[6]: Entering directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15/src'
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..  -I. -I.. -I../gnu -I../gnu  -I../lib -I../lib -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o copyin.o copyin.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..  -I. -I.. -I../gnu -I../gnu  -I../lib -I../lib -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o copyout.o copyout.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..  -I. -I.. -I../gnu -I../gnu  -I../lib -I../lib -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o copypass.o copypass.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..  -I. -I.. -I../gnu -I../gnu  -I../lib -I../lib -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o defer.o defer.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..  -I. -I.. -I../gnu -I../gnu  -I../lib -I../lib -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o dstring.o dstring.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..  -I. -I.. -I../gnu -I../gnu  -I../lib -I../lib -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o global.o global.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..  -I. -I.. -I../gnu -I../gnu  -I../lib -I../lib -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o fatal.o fatal.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..  -I. -I.. -I../gnu -I../gnu  -I../lib -I../lib -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o main.o main.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..  -I. -I.. -I../gnu -I../gnu  -I../lib -I../lib -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o tar.o tar.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..  -I. -I.. -I../gnu -I../gnu  -I../lib -I../lib -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o util.o util.c
-util.c: In function 'prepare_append':
-util.c:653:7: warning: ignoring return value of 'read' declared with attribute 'warn_unused_result' [-Wunused-result]
-  653 |       read (out_file_des, tmp_buf, useful_bytes_in_block);
-      |       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..  -I. -I.. -I../gnu -I../gnu  -I../lib -I../lib -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o filemode.o filemode.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..  -I. -I.. -I../gnu -I../gnu  -I../lib -I../lib -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o idcache.o idcache.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..  -I. -I.. -I../gnu -I../gnu  -I../lib -I../lib -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o makepath.o makepath.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..  -I. -I.. -I../gnu -I../gnu  -I../lib -I../lib -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -c -o userspec.o userspec.c
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc  -O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include   -L/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/lib  -o cpio copyin.o copyout.o copypass.o defer.o dstring.o global.o fatal.o main.o tar.o util.o filemode.o idcache.o makepath.o userspec.o ../lib/libpax.a ../gnu/libgnu.a  
-make[6]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15/src'
-Making all in po
-make[6]: Entering directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15/po'
-make[6]: Nothing to be done for 'all'.
-make[6]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15/po'
-Making all in tests
-make[6]: Entering directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15/tests'
-make[6]: Nothing to be done for 'all'.
-make[6]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15/tests'
-make[6]: Entering directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15'
-make[6]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15'
-make[5]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15'
-make[4]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15'
-touch /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15/.built
-CFLAGS="-O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include " CPPFLAGS="-I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include " CXXFLAGS="-O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include " LDFLAGS="-L/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/lib " make -j1 -C /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15/.   install
-make[4]: Entering directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15'
-Making install in doc
-make[5]: Entering directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15/doc'
-make[6]: Entering directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15/doc'
-make[6]: Nothing to be done for 'install-exec-am'.
- /usr/bin/mkdir -p '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/share/info'
- /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/install -c -m 644 ./cpio.info '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/share/info'
- install-info --info-dir='/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/share/info' '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/share/info/cpio.info'
- /usr/bin/mkdir -p '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/share/man/man1'
- /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/install -c -m 644 cpio.1 '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/share/man/man1'
- /usr/bin/mkdir -p '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/share/man/man8'
- /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/install -c -m 644 rmt.8 '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/share/man/man8'
-make[6]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15/doc'
-make[5]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15/doc'
-Making install in gnu
-make[5]: Entering directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15/gnu'
-make  install-recursive
-make[6]: Entering directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15/gnu'
-make[7]: Entering directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15/gnu'
-make[8]: Entering directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15/gnu'
-make[8]: Nothing to be done for 'install-exec-am'.
-make[8]: Nothing to be done for 'install-data-am'.
-make[8]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15/gnu'
-make[7]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15/gnu'
-make[6]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15/gnu'
-make[5]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15/gnu'
-Making install in lib
-make[5]: Entering directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15/lib'
-make  install-am
-make[6]: Entering directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15/lib'
-make[7]: Entering directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15/lib'
-make[7]: Nothing to be done for 'install-exec-am'.
-make[7]: Nothing to be done for 'install-data-am'.
-make[7]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15/lib'
-make[6]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15/lib'
-make[5]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15/lib'
-Making install in rmt
-make[5]: Entering directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15/rmt'
-make[6]: Entering directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15/rmt'
-make[6]: Nothing to be done for 'install-exec-am'.
- /usr/bin/mkdir -p '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/libexec'
-  /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/install -c rmt '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/libexec'
-make[6]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15/rmt'
-make[5]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15/rmt'
-Making install in src
-make[5]: Entering directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15/src'
-make[6]: Entering directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15/src'
- /usr/bin/mkdir -p '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin'
-  /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/install -c cpio '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin'
-make[6]: Nothing to be done for 'install-data-am'.
-make[6]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15/src'
-make[5]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15/src'
-Making install in po
-make[5]: Entering directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15/po'
-installing bg.gmo as /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/share/locale/bg/LC_MESSAGES/cpio.mo
-installing da.gmo as /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/share/locale/da/LC_MESSAGES/cpio.mo
-installing de.gmo as /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/share/locale/de/LC_MESSAGES/cpio.mo
-installing es.gmo as /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/share/locale/es/LC_MESSAGES/cpio.mo
-installing fi.gmo as /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/share/locale/fi/LC_MESSAGES/cpio.mo
-installing fr.gmo as /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/share/locale/fr/LC_MESSAGES/cpio.mo
-installing ga.gmo as /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/share/locale/ga/LC_MESSAGES/cpio.mo
-installing gl.gmo as /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/share/locale/gl/LC_MESSAGES/cpio.mo
-installing hr.gmo as /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/share/locale/hr/LC_MESSAGES/cpio.mo
-installing hu.gmo as /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/share/locale/hu/LC_MESSAGES/cpio.mo
-installing id.gmo as /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/share/locale/id/LC_MESSAGES/cpio.mo
-installing it.gmo as /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/share/locale/it/LC_MESSAGES/cpio.mo
-installing ja.gmo as /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/share/locale/ja/LC_MESSAGES/cpio.mo
-installing ka.gmo as /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/share/locale/ka/LC_MESSAGES/cpio.mo
-installing ko.gmo as /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/share/locale/ko/LC_MESSAGES/cpio.mo
-installing nl.gmo as /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/share/locale/nl/LC_MESSAGES/cpio.mo
-installing pl.gmo as /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/share/locale/pl/LC_MESSAGES/cpio.mo
-installing pt.gmo as /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/share/locale/pt/LC_MESSAGES/cpio.mo
-installing pt_BR.gmo as /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/share/locale/pt_BR/LC_MESSAGES/cpio.mo
-installing ro.gmo as /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/share/locale/ro/LC_MESSAGES/cpio.mo
-installing ru.gmo as /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/share/locale/ru/LC_MESSAGES/cpio.mo
-installing sr.gmo as /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/share/locale/sr/LC_MESSAGES/cpio.mo
-installing sv.gmo as /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/share/locale/sv/LC_MESSAGES/cpio.mo
-installing tr.gmo as /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/share/locale/tr/LC_MESSAGES/cpio.mo
-installing uk.gmo as /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/share/locale/uk/LC_MESSAGES/cpio.mo
-installing vi.gmo as /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/share/locale/vi/LC_MESSAGES/cpio.mo
-installing zh_CN.gmo as /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/share/locale/zh_CN/LC_MESSAGES/cpio.mo
-installing zh_TW.gmo as /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/share/locale/zh_TW/LC_MESSAGES/cpio.mo
-if test "cpio" = "gettext-tools"; then \
-  /usr/bin/mkdir -p /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/share/gettext/po; \
-  for file in Makefile.in.in remove-potcdate.sin quot.sed boldquot.sed en@quot.header en@boldquot.header insert-header.sin Rules-quot   Makevars.template; do \
-    /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/install -c -m 644 ./$file \
-		    /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/share/gettext/po/$file; \
-  done; \
-  for file in Makevars; do \
-    rm -f /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/share/gettext/po/$file; \
-  done; \
-else \
-  : ; \
-fi
-make[5]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15/po'
-Making install in tests
-make[5]: Entering directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15/tests'
-make[6]: Entering directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15/tests'
-make[6]: Nothing to be done for 'install-exec-am'.
-make[6]: Nothing to be done for 'install-data-am'.
-make[6]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15/tests'
-make[5]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15/tests'
-make[5]: Entering directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15'
-make[6]: Entering directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15'
-make[6]: Nothing to be done for 'install-exec-am'.
-make[6]: Nothing to be done for 'install-data-am'.
-make[6]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15'
-make[5]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15'
-make[4]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15'
-mkdir -p /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/stamp
-touch /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/host/cpio-2.15/.built
-touch /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/stamp/.cpio_installed 
-make[3]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/tools/cpio'
-time: tools/cpio/compile#23.86#16.49#51.81
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/generic/hack-6.6/781-usb-net-rndis-support-asr.patch using plaintext: 
+patching file drivers/net/usb/rndis_host.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/generic/hack-6.6/790-SFP-GE-T-ignore-TX_FAULT.patch using plaintext: 
+patching file drivers/net/phy/sfp.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/generic/hack-6.6/800-GPIO-add-named-gpio-exports.patch using plaintext: 
+patching file drivers/gpio/gpiolib-of.c
+patching file include/linux/gpio/consumer.h
+patching file drivers/gpio/gpiolib-sysfs.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/generic/hack-6.6/810-bcma-ssb-fallback-sprom.patch using plaintext: 
+patching file drivers/bcma/Kconfig
+patching file drivers/bcma/Makefile
+patching file drivers/bcma/bcma_private.h
+patching file drivers/bcma/main.c
+patching file drivers/bcma/sprom.c
+patching file drivers/ssb/Kconfig
+patching file drivers/ssb/Makefile
+patching file drivers/ssb/main.c
+patching file drivers/ssb/sprom.c
+patching file drivers/ssb/ssb_private.h
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/generic/hack-6.6/901-debloat_sock_diag.patch using plaintext: 
+patching file net/Kconfig
+patching file net/core/Makefile
+patching file net/core/sock.c
+patching file net/core/sock_diag.c
+patching file net/ipv4/Kconfig
+patching file net/netlink/Kconfig
+patching file net/packet/Kconfig
+patching file net/unix/Kconfig
+patching file net/xdp/Kconfig
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/generic/hack-6.6/902-debloat_proc.patch using plaintext: 
+patching file fs/locks.c
+patching file fs/proc/Kconfig
+patching file fs/proc/consoles.c
+patching file fs/proc/proc_tty.c
+patching file include/net/snmp.h
+patching file ipc/msg.c
+patching file ipc/sem.c
+patching file ipc/shm.c
+patching file ipc/util.c
+patching file kernel/exec_domain.c
+patching file kernel/irq/proc.c
+patching file kernel/time/timer_list.c
+patching file mm/vmalloc.c
+patching file mm/vmstat.c
+patching file net/8021q/vlanproc.c
+patching file net/core/net-procfs.c
+patching file net/core/sock.c
+patching file net/ipv4/fib_trie.c
+patching file net/ipv4/proc.c
+patching file net/ipv4/route.c
+patching file net/ipv4/inet_timewait_sock.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/generic/hack-6.6/904-debloat_dma_buf.patch using plaintext: 
+patching file drivers/base/Kconfig
+patching file drivers/dma-buf/heaps/Makefile
+patching file drivers/dma-buf/Makefile
+patching file drivers/dma-buf/dma-buf.c
+patching file kernel/sched/core.c
+patching file fs/d_path.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/generic/hack-6.6/910-kobject_uevent.patch using plaintext: 
+patching file lib/kobject_uevent.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/generic/hack-6.6/911-kobject_add_broadcast_uevent.patch using plaintext: 
+patching file include/linux/kobject.h
+patching file lib/kobject_uevent.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/generic/hack-6.6/920-device_tree_cmdline.patch using plaintext: 
+patching file drivers/of/fdt.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/generic/hack-6.6/930-Revert-Revert-Revert-driver-core-Set-fw_devlink-on-b.patch using plaintext: 
+patching file drivers/base/core.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/100-dts-update-mt7622-rfb1.patch using plaintext: 
+patching file arch/arm64/boot/dts/mediatek/mt7622-rfb1.dts
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/101-dts-update-mt7629-rfb.patch using plaintext: 
+patching file arch/arm/boot/dts/mediatek/mt7629-rfb.dts
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/103-mt7623-enable-arch-timer.patch using plaintext: 
+patching file arch/arm/mach-mediatek/Kconfig
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/104-mt7622-add-snor-irq.patch using plaintext: 
+patching file arch/arm64/boot/dts/mediatek/mt7622.dtsi
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/105-dts-mt7622-enable-pstore.patch using plaintext: 
+patching file arch/arm64/boot/dts/mediatek/mt7622.dtsi
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/106-dts-mt7622-disable_btif.patch using plaintext: 
+patching file arch/arm64/boot/dts/mediatek/mt7622-bananapi-bpi-r64.dts
+patching file arch/arm64/boot/dts/mediatek/mt7622-rfb1.dts
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/107-mt7622_fix_dts_mt7531_reg.patch using plaintext: 
+patching file arch/arm64/boot/dts/mediatek/mt7622-bananapi-bpi-r64.dts
+patching file arch/arm64/boot/dts/mediatek/mt7622-rfb1.dts
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/110-dts-fix-bpi2-console.patch using plaintext: 
+patching file arch/arm/boot/dts/mediatek/mt7623n-bananapi-bpi-r2.dts
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/111-dts-fix-bpi64-console.patch using plaintext: 
+patching file arch/arm64/boot/dts/mediatek/mt7622-bananapi-bpi-r64.dts
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/112-dts-fix-bpi64-lan-names.patch using plaintext: 
+patching file arch/arm64/boot/dts/mediatek/mt7622-bananapi-bpi-r64.dts
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/113-dts-fix-bpi64-leds-and-buttons.patch using plaintext: 
+patching file arch/arm64/boot/dts/mediatek/mt7622-bananapi-bpi-r64.dts
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/114-dts-bpi64-disable-rtc.patch using plaintext: 
+patching file arch/arm64/boot/dts/mediatek/mt7622-bananapi-bpi-r64.dts
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/115-Revert-arm64-dts-mediatek-fix-t-phy-unit-name.patch using plaintext: 
+patching file arch/arm64/boot/dts/mediatek/mt7622.dtsi
+patching file arch/arm64/boot/dts/mediatek/mt7986a.dtsi
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/116-arm64-dts-mediatek-mt7622-readd-syscon-to-pciesys-no.patch using plaintext: 
+patching file arch/arm64/boot/dts/mediatek/mt7622.dtsi
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/121-hack-spi-nand-1b-bbm.patch using plaintext: 
+patching file drivers/mtd/nand/spi/core.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/130-dts-mt7629-add-snand-support.patch using plaintext: 
+patching file arch/arm/boot/dts/mediatek/mt7629.dtsi
+patching file arch/arm/boot/dts/mediatek/mt7629-rfb.dts
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/131-dts-mt7622-add-snand-support.patch using plaintext: 
+patching file arch/arm64/boot/dts/mediatek/mt7622-rfb1.dts
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/140-dts-fix-wmac-support-for-mt7622-rfb1.patch using plaintext: 
+patching file arch/arm64/boot/dts/mediatek/mt7622-rfb1.dts
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/150-dts-mt7623-eip97-inside-secure-support.patch using plaintext: 
+patching file arch/arm/boot/dts/mediatek/mt7623.dtsi
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/160-dts-mt7623-bpi-r2-earlycon.patch using plaintext: 
+patching file arch/arm/boot/dts/mediatek/mt7623n-bananapi-bpi-r2.dts
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/161-dts-mt7623-bpi-r2-mmc-device-order.patch using plaintext: 
+patching file arch/arm/boot/dts/mediatek/mt7623n-bananapi-bpi-r2.dts
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/162-dts-mt7623-bpi-r2-led-aliases.patch using plaintext: 
+patching file arch/arm/boot/dts/mediatek/mt7623n-bananapi-bpi-r2.dts
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/163-dts-mt7623-bpi-r2-ethernet-alias.patch using plaintext: 
+patching file arch/arm/boot/dts/mediatek/mt7623n-bananapi-bpi-r2.dts
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/164-dts-mt7623-bpi-r2-rootdisk-for-fitblk.patch using plaintext: 
+patching file arch/arm/boot/dts/mediatek/mt7623n-bananapi-bpi-r2.dts
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/190-arm64-dts-mediatek-mt7622-fix-GICv2-range.patch using plaintext: 
+patching file arch/arm64/boot/dts/mediatek/mt7622.dtsi
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/193-dts-mt7623-thermal_zone_fix.patch using plaintext: 
+patching file arch/arm/boot/dts/mediatek/mt7623.dtsi
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/194-dts-mt7968a-add-ramoops.patch using plaintext: 
+patching file arch/arm64/boot/dts/mediatek/mt7986a.dtsi
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/195-dts-mt7986a-bpi-r3-leds-port-names-and-wifi-eeprom.patch using plaintext: 
+patching file arch/arm64/boot/dts/mediatek/mt7986a-bananapi-bpi-r3.dts
+patching file arch/arm64/boot/dts/mediatek/mt7986a-bananapi-bpi-r3-nor.dtso
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/196-dts-mt7986a-bpi-r3-use-all-ubi-nand-layout.patch using plaintext: 
+patching file arch/arm64/boot/dts/mediatek/mt7986a-bananapi-bpi-r3-emmc.dtso
+patching file arch/arm64/boot/dts/mediatek/mt7986a-bananapi-bpi-r3-nand.dtso
+patching file arch/arm64/boot/dts/mediatek/mt7986a-bananapi-bpi-r3-nor.dtso
+patching file arch/arm64/boot/dts/mediatek/mt7986a-bananapi-bpi-r3-sd.dtso
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/200-phy-phy-mtk-tphy-Add-hifsys-support.patch using plaintext: 
+patching file drivers/phy/mediatek/phy-mtk-tphy.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/218-pinctrl-mediatek-mt7981-add-additional-uart-groups.patch using plaintext: 
+patching file drivers/pinctrl/mediatek/pinctrl-mt7981.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/240-pinctrl-mediatek-add-support-for-MT7988-SoC.patch using plaintext: 
+patching file drivers/pinctrl/mediatek/Kconfig
+patching file drivers/pinctrl/mediatek/Makefile
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/244-v6.8-dt-bindings-arm-mediatek-move-ethsys-controller-conv.patch using plaintext: 
+patching file Documentation/devicetree/bindings/arm/mediatek/mediatek,ethsys.txt
+patching file Documentation/devicetree/bindings/clock/mediatek,ethsys.yaml
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/245-v6.8-dt-bindings-reset-mediatek-add-MT7988-ethwarp-reset-.patch using plaintext: 
+patching file include/dt-bindings/reset/mediatek,mt7988-resets.h
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/246-v6.8-dt-bindings-clock-mediatek-add-MT7988-clock-IDs.patch using plaintext: 
+patching file include/dt-bindings/clock/mediatek,mt7988-clk.h
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/247-v6.8-dt-bindings-clock-mediatek-add-clock-controllers-of-.patch using plaintext: 
+patching file Documentation/devicetree/bindings/arm/mediatek/mediatek,infracfg.yaml
+patching file Documentation/devicetree/bindings/clock/mediatek,apmixedsys.yaml
+patching file Documentation/devicetree/bindings/clock/mediatek,ethsys.yaml
+patching file Documentation/devicetree/bindings/clock/mediatek,mt7988-ethwarp.yaml
+patching file Documentation/devicetree/bindings/clock/mediatek,mt7988-xfi-pll.yaml
+patching file Documentation/devicetree/bindings/clock/mediatek,topckgen.yaml
+patching file Documentation/devicetree/bindings/net/pcs/mediatek,sgmiisys.yaml
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/248-v6.8-clk-mediatek-add-pcw_chg_bit-control-for-PLLs-of-MT7.patch using plaintext: 
+patching file drivers/clk/mediatek/clk-pll.c
+patching file drivers/clk/mediatek/clk-pll.h
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/249-v6.8-clk-mediatek-add-drivers-for-MT7988-SoC.patch using plaintext: 
+patching file drivers/clk/mediatek/Kconfig
+patching file drivers/clk/mediatek/Makefile
+patching file drivers/clk/mediatek/clk-mt7988-apmixed.c
+patching file drivers/clk/mediatek/clk-mt7988-eth.c
+patching file drivers/clk/mediatek/clk-mt7988-infracfg.c
+patching file drivers/clk/mediatek/clk-mt7988-topckgen.c
+patching file drivers/clk/mediatek/clk-mt7988-xfipll.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/250-clk-mediatek-add-infracfg-reset-controller-for-mt798.patch using plaintext: 
+patching file drivers/clk/mediatek/clk-mt7988-infracfg.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/250-dt-bindings-reset-mediatek-add-MT7988-reset-IDs.patch using plaintext: 
+patching file include/dt-bindings/reset/mediatek,mt7988-resets.h
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/251-v6.8-watchdog-mediatek-mt7988-add-wdt-support.patch using plaintext: 
+patching file drivers/watchdog/mtk_wdt.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/252-clk-mediatek-mt7988-infracfg-fix-clocks-for-2nd-PCIe.patch using plaintext: 
+patching file drivers/clk/mediatek/clk-mt7988-infracfg.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/253-pinctrl-mediatek-mt7981-add-additional-uart-group.patch using plaintext: 
+patching file drivers/pinctrl/mediatek/pinctrl-mt7981.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/254-pinctrl-mediatek-mt7981-add-additional-emmc-group.patch using plaintext: 
+patching file drivers/pinctrl/mediatek/pinctrl-mt7981.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/255-clk-mediatek-mt7988-infracfg-SPI0-clocks-are-not-critical.patch using plaintext: 
+patching file drivers/clk/mediatek/clk-mt7988-infracfg.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/330-snand-mtk-bmt-support.patch using plaintext: 
+patching file drivers/mtd/nand/spi/core.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/331-mt7622-rfb1-enable-bmt.patch using plaintext: 
+patching file arch/arm64/boot/dts/mediatek/mt7622-rfb1.dts
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/340-mtd-spinand-Add-support-for-the-Fidelix-FM35X1GA.patch using plaintext: 
+patching file drivers/mtd/nand/spi/Makefile
+patching file drivers/mtd/nand/spi/core.c
+patching file drivers/mtd/nand/spi/fidelix.c
+patching file include/linux/mtd/spinand.h
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/350-21-cpufreq-mediatek-Add-support-for-MT7988.patch using plaintext: 
+patching file drivers/cpufreq/mediatek-cpufreq.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/351-pinctrl-add-mt7988-pd-pulltype-support.patch using plaintext: 
+patching file drivers/pinctrl/mediatek/pinctrl-mtk-common-v2.c
+patching file drivers/pinctrl/mediatek/pinctrl-mtk-common-v2.h
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/400-crypto-add-eip97-inside-secure-support.patch using plaintext: 
+patching file drivers/crypto/inside-secure/safexcel.c
+patching file drivers/crypto/inside-secure/safexcel.h
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/401-crypto-fix-eip97-cache-incoherent.patch using plaintext: 
+patching file drivers/crypto/inside-secure/safexcel.h
+patching file drivers/crypto/inside-secure/safexcel_hash.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/410-bt-mtk-serial-fix.patch using plaintext: 
+patching file drivers/tty/serial/8250/8250.h
+patching file drivers/tty/serial/8250/8250_port.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/411-mtd-spinand-fix-support-for-FORESEE.patch using plaintext: 
+patching file drivers/mtd/nand/spi/foresee.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/431-drivers-spi-mt65xx-Move-chip_config-to-driver-s-priv.patch using plaintext: 
+patching file drivers/spi/spi-mt65xx.c
+patching file include/linux/platform_data/spi-mt65xx.h
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/432-drivers-spi-Add-support-for-dynamic-calibration.patch using plaintext: 
+patching file drivers/spi/spi.c
+patching file include/linux/spi/spi.h
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/433-drivers-spi-mem-Add-spi-calibration-hook.patch using plaintext: 
+patching file drivers/spi/spi-mem.c
+patching file include/linux/spi/spi-mem.h
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/434-drivers-spi-mt65xx-Add-controller-s-calibration-para.patch using plaintext: 
+patching file drivers/spi/spi-mt65xx.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/435-drivers-mtd-spinand-Add-calibration-support-for-spin.patch using plaintext: 
+patching file drivers/mtd/nand/spi/core.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/436-drivers-mtd-spi-nor-Add-calibration-support-for-spi-.patch using plaintext: 
+patching file drivers/mtd/nand/spi/core.c
+patching file drivers/mtd/spi-nor/core.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/450-nvmem-add-layout-for-Adtran-devices.patch using plaintext: 
+patching file drivers/nvmem/layouts/Kconfig
+patching file drivers/nvmem/layouts/Makefile
+patching file drivers/nvmem/layouts/adtran.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/500-gsw-rtl8367s-mt7622-support.patch using plaintext: 
+patching file drivers/net/phy/Kconfig
+patching file drivers/net/phy/Makefile
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/601-PCI-mediatek-Assert-PERST-for-100ms-for-power-and-cl.patch using plaintext: 
+patching file drivers/pci/controller/pcie-mediatek.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/602-arm64-dts-mediatek-add-mt7622-pcie-slot-node.patch using plaintext: 
+patching file arch/arm64/boot/dts/mediatek/mt7622.dtsi
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/610-pcie-mediatek-fix-clearing-interrupt-status.patch using plaintext: 
+patching file drivers/pci/controller/pcie-mediatek.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/611-pcie-mediatek-gen3-PERST-for-100ms.patch using plaintext: 
+patching file drivers/pci/controller/pcie-mediatek-gen3.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/613-netfilter-optional-tcp-window-check.patch using plaintext: 
+patching file net/netfilter/nf_conntrack_proto_tcp.c
+patching file net/netfilter/nf_conntrack_standalone.c
+Hunk #3 succeeded at 1004 (offset 4 lines).
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/615-phy-phy-mtk-xsphy-support-type-switch-by-pericfg.patch using plaintext: 
+patching file drivers/phy/mediatek/phy-mtk-xsphy.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/700-arm64-kernel-add-memdump-on-panic.patch using plaintext: 
+patching file arch/arm64/include/asm/memdump.h
+patching file arch/arm64/kernel/Makefile
+patching file arch/arm64/kernel/memdump.c
+patching file arch/arm64/kernel/smp.c
+patching file arch/arm64/kernel/traps.c
+patching file kernel/Makefile
+patching file kernel/crash_core.c
+patching file kernel/kexec_core.c
+patching file kernel/panic.c
+patching file kernel/printk/printk.c
+patching file lib/buildid.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/710-pci-pcie-mediatek-add-support-for-coherent-DMA.patch using plaintext: 
+patching file arch/arm64/boot/dts/mediatek/mt7622.dtsi
+patching file drivers/pci/controller/pcie-mediatek.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/721-dts-mt7622-mediatek-fix-300mhz.patch using plaintext: 
+patching file arch/arm64/boot/dts/mediatek/mt7622.dtsi
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/722-remove-300Hz-to-prevent-freeze.patch using plaintext: 
+patching file arch/arm64/boot/dts/mediatek/mt7622.dtsi
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/732-net-phy-mxl-gpy-don-t-use-SGMII-AN-if-using-phylink.patch using plaintext: 
+patching file drivers/net/phy/mxl-gpy.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/733-01-net-phy-mediatek-Re-organize-MediaTek-ethernet-phy-d.patch using plaintext: 
+patching file drivers/net/phy/Kconfig
+patching file drivers/net/phy/Makefile
+patching file drivers/net/phy/mediatek/Kconfig
+patching file drivers/net/phy/mediatek/Makefile
+patching file drivers/net/phy/mediatek-ge-soc.c
+patching file drivers/net/phy/mediatek-ge.c
+patching file drivers/net/phy/mediatek/mtk-ge-soc.c
+patching file drivers/net/phy/mediatek/mtk-ge.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/733-02-net-phy-mediatek-Fix-spelling-errors-and-rearrange-v.patch using plaintext: 
+patching file drivers/net/phy/mediatek/mtk-ge-soc.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/733-03-net-phy-mediatek-Move-LED-helper-functions-into-mtk-.patch using plaintext: 
+patching file drivers/net/phy/mediatek/Kconfig
+patching file drivers/net/phy/mediatek/Makefile
+patching file drivers/net/phy/mediatek/mtk-ge-soc.c
+patching file drivers/net/phy/mediatek/mtk-phy-lib.c
+patching file drivers/net/phy/mediatek/mtk.h
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/733-04-net-phy-mediatek-Improve-readability-of-mtk-phy-lib..patch using plaintext: 
+patching file drivers/net/phy/mediatek/mtk-phy-lib.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/733-05-net-phy-mediatek-Integrate-read-write-page-helper-fu.patch using plaintext: 
+patching file drivers/net/phy/mediatek/mtk-ge-soc.c
+patching file drivers/net/phy/mediatek/mtk-ge.c
+patching file drivers/net/phy/mediatek/mtk-phy-lib.c
+patching file drivers/net/phy/mediatek/mtk.h
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/733-06-net-phy-mediatek-Hook-LED-helper-functions-in-mtk-ge.patch using plaintext: 
+patching file drivers/net/phy/mediatek/mtk-ge.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/733-07-net-phy-mediatek-add-MT7530-MT7531-s-PHY-ID-macros.patch using plaintext: 
+patching file drivers/net/phy/mediatek/mtk-ge.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/733-08-net-phy-mediatek-Change-mtk-ge-soc.c-line-wrapping.patch using plaintext: 
+patching file drivers/net/phy/mediatek/mtk-ge-soc.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/733-09-net-phy-mediatek-Add-token-ring-access-helper-functi.patch using plaintext: 
+patching file drivers/net/phy/mediatek/mtk-ge-soc.c
+patching file drivers/net/phy/mediatek/mtk-ge.c
+patching file drivers/net/phy/mediatek/mtk-phy-lib.c
+patching file drivers/net/phy/mediatek/mtk.h
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/733-11-net-phy-add-driver-for-built-in-2.5G-ethernet-PHY-on.patch using plaintext: 
+patching file drivers/net/phy/mediatek/Kconfig
+patching file drivers/net/phy/mediatek/Makefile
+patching file drivers/net/phy/mediatek/mtk-2p5ge.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/734-net-phy-add-Airoha-EN8801SC-PHY.patch using plaintext: 
+patching file drivers/net/phy/Kconfig
+patching file drivers/net/phy/Makefile
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/735-net-phy-realtek-rtl8261n.patch using plaintext: 
+patching file drivers/net/phy/Kconfig
+patching file drivers/net/phy/Makefile
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/736-net-pcs-mtk_usxgmii-add-polarity-control.patch using plaintext: 
+patching file drivers/net/pcs/pcs-mtk-usxgmii.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/737-net-dsa-add-Airoha-AN8855.patch using plaintext: 
+patching file drivers/mfd/Kconfig
+patching file drivers/mfd/Makefile
+patching file drivers/net/dsa/Kconfig
+patching file drivers/net/dsa/Makefile
+patching file drivers/net/mdio/Kconfig
+patching file drivers/net/mdio/Makefile
+patching file drivers/net/phy/Kconfig
+patching file drivers/net/phy/Makefile
+patching file drivers/nvmem/Kconfig
+patching file drivers/nvmem/Makefile
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/738-net-phylink-move-phylink_pcs_neg_mode.patch using plaintext: 
+patching file drivers/net/phy/phylink.c
+patching file include/linux/phylink.h
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/739-net-add-negotiation-of-in-band-capabilities.patch using plaintext: 
+patching file drivers/net/phy/phylink.c
+patching file drivers/net/phy/phy.c
+patching file include/linux/phy.h
+patching file drivers/net/phy/bcm84881.c
+patching file drivers/net/phy/marvell.c
+patching file include/linux/phylink.h
+patching file drivers/net/ethernet/marvell/mvneta.c
+patching file drivers/net/ethernet/marvell/mvpp2/mvpp2_main.c
+patching file drivers/net/pcs/pcs-lynx.c
+patching file drivers/net/pcs/pcs-mtk-lynxi.c
+patching file drivers/net/pcs/pcs-xpcs.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/806-v6.9-pwm-mediatek-add-support-for-MT7988.patch using plaintext: 
+patching file drivers/pwm/pwm-mediatek.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/830-v6.7-39-thermal-lvts-Convert-to-platform-remove-callback-ret.patch using plaintext: 
+patching file drivers/thermal/mediatek/lvts_thermal.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/830-v6.7-40-thermal-drivers-mediatek-lvts_thermal-Make-coeff-con.patch using plaintext: 
+patching file drivers/thermal/mediatek/lvts_thermal.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/830-v6.7-41-dt-bindings-thermal-mediatek-Add-LVTS-thermal-sensor.patch using plaintext: 
+patching file include/dt-bindings/thermal/mediatek,lvts-thermal.h
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/830-v6.7-42-thermal-drivers-mediatek-lvts_thermal-Add-mt7988-sup.patch using plaintext: 
+patching file drivers/thermal/mediatek/lvts_thermal.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/830-v6.7-43-thermal-drivers-mediatek-lvts_thermal-Fix-error-chec.patch using plaintext: 
+patching file drivers/thermal/mediatek/lvts_thermal.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/830-v6.7-45-thermal-drivers-mediatek-lvts_thermal-Add-suspend-an.patch using plaintext: 
+patching file drivers/thermal/mediatek/lvts_thermal.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/830-v6.7-46-dt-bindings-thermal-mediatek-Add-LVTS-thermal-contro.patch using plaintext: 
+patching file include/dt-bindings/thermal/mediatek,lvts-thermal.h
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/830-v6.7-47-thermal-drivers-mediatek-lvts_thermal-Add-mt8192-sup.patch using plaintext: 
+patching file drivers/thermal/mediatek/lvts_thermal.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/830-v6.7-48-thermal-drivers-mediatek-lvts_thermal-Update-calibra.patch using plaintext: 
+patching file drivers/thermal/mediatek/lvts_thermal.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/855-i2c-mt65xx-allow-optional-pmic-clock.patch using plaintext: 
+patching file drivers/i2c/busses/i2c-mt65xx.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/860-v6.7-07-ASoC-mediatek-mt7986-drop-the-remove-callback-of-mt7.patch using plaintext: 
+patching file sound/soc/mediatek/mt7986/mt7986-wm8960.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/860-v6.7-08-ASoC-mediatek-mt7986-remove-the-mt7986_wm8960_priv-s.patch using plaintext: 
+patching file sound/soc/mediatek/mt7986/mt7986-wm8960.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/860-v6.7-09-ASoC-mediatek-mt7986-add-sample-rate-checker.patch using plaintext: 
+patching file sound/soc/mediatek/mt7986/mt7986-dai-etdm.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/861-pending-10-ASoC-mediatek-mt7986-silence-error-in-case-of-EPROBE.patch using plaintext: 
+patching file sound/soc/mediatek/mt7986/mt7986-wm8960.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/862-arm64-dts-mt7986-add-afe.patch using plaintext: 
+patching file arch/arm64/boot/dts/mediatek/mt7986a.dtsi
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/863-arm64-dts-mt7986-add-sound-wm8960.patch using plaintext: 
+patching file arch/arm64/boot/dts/mediatek/mt7986a-rfb-spim-nand.dts
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/864-arm64-dts-mt7986-add-sound-overlay-for-bpi-r3.patch using plaintext: 
+patching file arch/arm64/boot/dts/mediatek/mt7986a-bananapi-bpi-r3-respeaker-2mics.dtso
+patching file arch/arm64/boot/dts/mediatek/Makefile
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/900-dts-mt7622-bpi-r64-aliases-for-dtoverlay.patch using plaintext: 
+patching file arch/arm64/boot/dts/mediatek/mt7622-bananapi-bpi-r64.dts
+patching file arch/arm64/boot/dts/mediatek/mt7622-bananapi-bpi-r64-sata.dtso
+patching file arch/arm64/boot/dts/mediatek/mt7622-bananapi-bpi-r64-pcie1.dtso
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/901-arm-add-cmdline-override.patch using plaintext: 
+patching file arch/arm/Kconfig
+patching file drivers/of/fdt.c
+patching file arch/arm64/Kconfig
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/910-dts-mt7622-bpi-r64-wifi-eeprom.patch using plaintext: 
+patching file arch/arm64/boot/dts/mediatek/mt7622-bananapi-bpi-r64.dts
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/911-dts-mt7622-bpi-r64-add-rootdisk.patch using plaintext: 
+patching file arch/arm64/boot/dts/mediatek/mt7622-bananapi-bpi-r64.dts
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/930-spi-mt65xx-enable-sel-clk.patch using plaintext: 
+patching file drivers/spi/spi-mt65xx.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/940-net-ethernet-mtk_wed-rename-mtk_wed_get_memory_regio.patch using plaintext: 
+patching file drivers/net/ethernet/mediatek/mtk_wed_mcu.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/941-arm64-dts-mt7986-move-cpuboot-in-a-dedicated-node.patch using plaintext: 
+patching file arch/arm64/boot/dts/mediatek/mt7986a.dtsi
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/942-net-ethernet-mtk_wed-move-cpuboot-in-a-dedicated-dts.patch using plaintext: 
+patching file drivers/net/ethernet/mediatek/mtk_wed_mcu.c
+patching file drivers/net/ethernet/mediatek/mtk_wed_wo.h
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/943-net-ethernet-mtk_wed-move-ilm-a-dedicated-dts-node.patch using plaintext: 
+patching file drivers/net/ethernet/mediatek/mtk_wed_mcu.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/944-net-ethernet-mtk_wed-move-dlm-a-dedicated-dts-node.patch using plaintext: 
+patching file drivers/net/ethernet/mediatek/mtk_wed.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/945-arm64-dts-mt7986-move-ilm-in-a-dedicated-node.patch using plaintext: 
+patching file arch/arm64/boot/dts/mediatek/mt7986a.dtsi
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/946-arm64-dts-mt7986-move-dlm-in-a-dedicated-node.patch using plaintext: 
+patching file arch/arm64/boot/dts/mediatek/mt7986a.dtsi
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/950-smartrg-i2c-led-driver.patch using plaintext: 
+patching file drivers/leds/Kconfig
+patching file drivers/leds/Makefile
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/960-asus-hack-u-boot-ignore-mtdparts.patch using plaintext: 
+patching file drivers/mtd/nand/spi/core.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-1701-v6.8-net-phy-2p5g-eee-backport-ethtool-Add-forced-speed-to-supported-l.patch using plaintext: 
+patching file include/linux/ethtool.h
+patching file include/linux/linkmode.h
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-1702-v6.8-net-phy-2p5g-eee-backport-untangle-the-linkmode-and-ethtool-heade.patch using plaintext: 
+patching file include/linux/ethtool.h
+patching file include/linux/linkmode.h
+patching file net/ethtool/common.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-1703-v6.9-net-phy-2p5g-eee-backport-ethtool-switch-EEE-netlink-interface-to.patch using plaintext: 
+patching file drivers/net/dsa/b53/b53_common.c
+Hunk #1 succeeded at 1281 (offset 20 lines).
+Hunk #2 succeeded at 2268 (offset 40 lines).
+Hunk #3 succeeded at 2285 (offset 40 lines).
+patching file drivers/net/dsa/b53/b53_priv.h
+patching file drivers/net/dsa/bcm_sf2.c
+patching file drivers/net/dsa/microchip/ksz_common.c
+patching file drivers/net/dsa/mt7530.c
+Hunk #1 succeeded at 3054 (offset 23 lines).
+Hunk #2 succeeded at 3066 (offset 23 lines).
+patching file drivers/net/dsa/mv88e6xxx/chip.c
+patching file drivers/net/dsa/qca/qca8k-common.c
+patching file drivers/net/dsa/qca/qca8k.h
+Hunk #1 succeeded at 518 (offset 1 line).
+patching file drivers/net/ethernet/aquantia/atlantic/aq_ethtool.c
+patching file drivers/net/ethernet/broadcom/asp2/bcmasp.h
+patching file drivers/net/ethernet/broadcom/asp2/bcmasp_ethtool.c
+patching file drivers/net/ethernet/broadcom/bnx2x/bnx2x_ethtool.c
+patching file drivers/net/ethernet/broadcom/bnxt/bnxt.c
+Hunk #1 succeeded at 9597 (offset 6 lines).
+Hunk #2 succeeded at 9703 (offset 6 lines).
+Hunk #3 succeeded at 9712 (offset 6 lines).
+Hunk #4 succeeded at 9723 (offset 6 lines).
+Hunk #5 succeeded at 9897 (offset 6 lines).
+Hunk #6 succeeded at 9909 (offset 6 lines).
+Hunk #7 succeeded at 10337 (offset 6 lines).
+Hunk #8 succeeded at 10351 (offset 6 lines).
+patching file drivers/net/ethernet/broadcom/bnxt/bnxt.h
+patching file drivers/net/ethernet/broadcom/bnxt/bnxt_ethtool.c
+Hunk #1 succeeded at 3128 (offset 26 lines).
+Hunk #2 succeeded at 3163 (offset 26 lines).
+Hunk #3 succeeded at 3186 (offset 26 lines).
+Hunk #4 succeeded at 3198 (offset 26 lines).
+patching file drivers/net/ethernet/broadcom/genet/bcmgenet.c
+patching file drivers/net/ethernet/broadcom/genet/bcmgenet.h
+patching file drivers/net/ethernet/broadcom/tg3.c
+patching file drivers/net/ethernet/broadcom/tg3.h
+patching file drivers/net/ethernet/engleder/tsnep_main.c
+Hunk #1 succeeded at 240 (offset 12 lines).
+Hunk #2 succeeded at 259 (offset 12 lines).
+patching file drivers/net/ethernet/freescale/enetc/enetc.c
+Hunk #1 succeeded at 2471 (offset 45 lines).
+Hunk #2 succeeded at 2487 (offset 45 lines).
+patching file drivers/net/ethernet/freescale/fec.h
+patching file drivers/net/ethernet/freescale/fec_main.c
+Hunk #1 succeeded at 3176 (offset 1 line).
+Hunk #2 succeeded at 3203 (offset 1 line).
+Hunk #3 succeeded at 3223 (offset 1 line).
+patching file drivers/net/ethernet/freescale/gianfar.c
+patching file drivers/net/ethernet/intel/e1000e/ethtool.c
+patching file drivers/net/ethernet/intel/i40e/i40e_ethtool.c
+Hunk #1 succeeded at 5628 (offset 1 line).
+Hunk #2 succeeded at 5648 (offset 1 line).
+Hunk #3 succeeded at 5666 (offset 1 line).
+Hunk #4 succeeded at 5675 (offset 1 line).
+Hunk #5 succeeded at 5693 (offset 1 line).
+patching file drivers/net/ethernet/intel/igb/igb_ethtool.c
+patching file drivers/net/ethernet/intel/igc/igc.h
+patching file drivers/net/ethernet/intel/igc/igc_ethtool.c
+patching file drivers/net/ethernet/intel/ixgbe/ixgbe_ethtool.c
+patching file drivers/net/ethernet/marvell/mvneta.c
+patching file drivers/net/ethernet/microchip/lan743x_ethtool.c
+Hunk #1 succeeded at 1066 (offset 14 lines).
+Hunk #2 succeeded at 1104 (offset 14 lines).
+patching file drivers/net/ethernet/qlogic/qede/qede_ethtool.c
+patching file drivers/net/ethernet/realtek/r8169_main.c
+Hunk #1 succeeded at 2156 (offset 60 lines).
+Hunk #2 succeeded at 2174 (offset 60 lines).
+patching file drivers/net/ethernet/samsung/sxgbe/sxgbe_ethtool.c
+patching file drivers/net/ethernet/stmicro/stmmac/stmmac_ethtool.c
+patching file drivers/net/ethernet/ti/am65-cpsw-ethtool.c
+patching file drivers/net/ethernet/ti/cpsw_ethtool.c
+patching file drivers/net/ethernet/ti/cpsw_priv.h
+patching file drivers/net/ethernet/ti/icssg/icssg_ethtool.c
+patching file drivers/net/phy/marvell.c
+patching file drivers/net/phy/phy-c45.c
+Hunk #1 succeeded at 1424 (offset -19 lines).
+Hunk #2 succeeded at 1443 (offset -19 lines).
+Hunk #3 succeeded at 1454 (offset -19 lines).
+Hunk #4 succeeded at 1463 (offset -19 lines).
+patching file drivers/net/phy/phy.c
+patching file drivers/net/phy/phylink.c
+patching file drivers/net/usb/ax88179_178a.c
+patching file drivers/net/usb/lan78xx.c
+patching file drivers/net/usb/r8152.c
+Hunk #1 succeeded at 893 (offset 1 line).
+Hunk #2 succeeded at 8955 (offset 1 line).
+Hunk #3 succeeded at 8971 (offset 1 line).
+Hunk #4 succeeded at 8990 (offset 1 line).
+Hunk #5 succeeded at 9006 (offset 1 line).
+Hunk #6 succeeded at 9041 (offset 1 line).
+patching file include/linux/ethtool.h
+patching file include/linux/phy.h
+Hunk #1 succeeded at 1946 (offset -4 lines).
+Hunk #2 succeeded at 2026 (offset -4 lines).
+patching file include/linux/phylink.h
+patching file include/net/dsa.h
+patching file net/ethtool/common.c
+patching file net/ethtool/common.h
+patching file net/ethtool/eee.c
+patching file net/ethtool/ioctl.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-1704-v6.9-net-phy-2p5g-eee-backport-net-phy-add-support-for-the-EEE-2-regis.patch using plaintext: 
+patching file drivers/net/phy/phy-c45.c
+patching file drivers/net/phy/phy_device.c
+patching file include/linux/mdio.h
+Hunk #1 succeeded at 436 (offset -3 lines).
+Hunk #2 succeeded at 497 (offset -3 lines).
+patching file include/linux/phy.h
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-1705-v6.9-net-phy-2p5g-eee-backport-net-phy-Add-BaseT1-auto-negotiation-con.patch using plaintext: 
+patching file include/uapi/linux/mdio.h
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-1706-v6.9-net-phy-2p5g-eee-backport-net-phy-Support-100-1000BT1-linkmode-ad.patch using plaintext: 
+patching file include/linux/mdio.h
+Hunk #1 succeeded at 369 (offset -3 lines).
+Hunk #2 succeeded at 409 (offset -3 lines).
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-1707-v6.9-net-phy-2p5g-eee-backport-net-phy-c45-detect-100-1000BASE-T1-link.patch using plaintext: 
+patching file drivers/net/phy/phy-c45.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-1708-v6.9-net-phy-2p5g-eee-backport-net-phy-simplify-genphy_c45_ethtool_set.patch using plaintext: 
+patching file drivers/net/phy/phy-c45.c
+Hunk #1 succeeded at 1542 (offset -19 lines).
+Hunk #2 succeeded at 1552 (offset -19 lines).
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-1709-v6.9-net-phy-2p5g-eee-backport-net-ethernet-Rework-EEE.patch using plaintext: 
+patching file drivers/net/phy/phy-c45.c
+Hunk #1 succeeded at 1531 (offset -19 lines).
+Hunk #2 succeeded at 1559 (offset -19 lines).
+patching file drivers/net/phy/phy.c
+patching file drivers/net/phy/phy_device.c
+Hunk #1 succeeded at 2911 (offset 2 lines).
+patching file include/linux/phy.h
+Hunk #5 succeeded at 2007 (offset -4 lines).
+patching file include/net/eee.h
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-1710-v6.9-net-phy-2p5g-eee-backport-net-phy-add-and-use-helper-phy_advertis.patch using plaintext: 
+patching file drivers/net/phy/phy_device.c
+Hunk #1 succeeded at 2897 (offset 2 lines).
+patching file include/linux/phy.h
+Hunk #1 succeeded at 2005 (offset -4 lines).
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-1711-v6.9-net-phy-2p5g-eee-backport-net-phy-respect-cached-advertising-when.patch using plaintext: 
+patching file drivers/net/phy/phy-c45.c
+Hunk #1 succeeded at 1549 (offset -19 lines).
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-1712-v6.13-net-phy-2p5g-eee-backport-net-phy-remove-genphy_config_eee_adver.patch using plaintext: 
+patching file drivers/net/phy/phy-c45.c
+patching file drivers/net/phy/phy_device.c
+Hunk #1 succeeded at 2182 (offset 2 lines).
+patching file include/linux/phy.h
+Hunk #1 succeeded at 1889 (offset -3 lines).
+Hunk #2 succeeded at 1955 (offset -4 lines).
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-1713-v6.13-net-phy-2p5g-eee-backport-net-simplify-eeecfg_mac_can_tx_lpi.patch using plaintext: 
+patching file include/net/eee.h
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-1714-v6.13-net-phy-2p5g-eee-backport-net-phy-c45-don-t-use-temporary-linkmo.patch using plaintext: 
+patching file drivers/net/phy/phy-c45.c
+Hunk #1 succeeded at 1504 (offset -19 lines).
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-1715-v6.13-net-phy-2p5g-eee-backport-net-phy-switch-eee_broken_modes-to-lin.patch using plaintext: 
+patching file drivers/net/phy/phy-c45.c
+patching file drivers/net/phy/phy-core.c
+patching file include/linux/phy.h
+Hunk #2 succeeded at 1285 (offset -3 lines).
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-1716-v6.13-net-phy-2p5g-eee-backport-net-phy-fix-phylib-s-dual-eee_enabled.patch using plaintext: 
+patching file drivers/net/phy/phy-c45.c
+Hunk #2 succeeded at 1552 (offset -19 lines).
+patching file drivers/net/phy/phy_device.c
+Hunk #1 succeeded at 3503 (offset 2 lines).
+patching file include/linux/phy.h
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-1717-v6.9-net-phy-2p5g-phy-backport-net-phy-simplify-a-check-in-phy_check_l.patch using plaintext: 
+patching file drivers/net/phy/phy.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-1718-v6.12-net-phy-2p5g-phy-backport-net-phy-Add-phy-library-support-to-che.patch using plaintext: 
+patching file drivers/net/phy/phy.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-1719-v6.12-net-phy-2p5g-phy-backport-net-phy-Check-for-read-errors-in-SIOCG.patch using plaintext: 
+patching file drivers/net/phy/phy.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-1720-v6.13-net-phy-2p5g-phy-backport-net-phy-ensure-that-genphy_c45_an_conf.patch using plaintext: 
+patching file drivers/net/phy/phy.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-1721-v6.13-net-phy-2p5g-eee-backport-net-phy-fix-phy_ethtool_set_eee-incorr.patch using plaintext: 
+patching file drivers/net/phy/phy-c45.c
+Hunk #1 succeeded at 1511 (offset -19 lines).
+patching file drivers/net/phy/phy.c
+patching file include/linux/phy.h
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-1722-v6.14-net-phy-2p5g-eee-backport-net-phylib-eee-cleanups.patch using plaintext: 
+patching file drivers/net/phy/phy-c45.c
+Hunk #1 succeeded at 1450 (offset -19 lines).
+Hunk #2 succeeded at 1471 (offset -19 lines).
+Hunk #3 succeeded at 1482 (offset -19 lines).
+Hunk #4 succeeded at 1498 (offset -19 lines).
+patching file drivers/net/phy/phy.c
+patching file include/linux/phy.h
+Hunk #1 succeeded at 1959 (offset -4 lines).
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-1723-v6.10-net-phy-sfp-allow-use-2500base-X-for-2500base-T-modules.patch using plaintext: 
+patching file drivers/net/phy/sfp-bus.c
+Hunk #1 succeeded at 373 (offset -3 lines).
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2000-arm64-dts-mt7988-move-phys-to-sgmiipcs-and-usxgmiisy.patch using plaintext: 
+patching file arch/arm64/boot/dts/mediatek/mt7988a.dtsi
+Hunk #1 succeeded at 631 (offset 15 lines).
+Hunk #2 succeeded at 650 (offset 15 lines).
+Hunk #3 succeeded at 662 (offset 15 lines).
+Hunk #4 succeeded at 670 (offset 15 lines).
+Hunk #5 succeeded at 1562 (offset 18 lines).
+Hunk #6 succeeded at 1569 (offset 18 lines).
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2001-arm64-dts-mt7988-aqr-10gphy-disable-eee.patch using plaintext: 
+patching file arch/arm64/boot/dts/mediatek/mt7988a-rfb-eth1-aqr.dtso
+patching file arch/arm64/boot/dts/mediatek/mt7988a-rfb-eth1-cux3410.dtso
+patching file arch/arm64/boot/dts/mediatek/mt7988a-rfb-eth2-aqr.dtso
+patching file arch/arm64/boot/dts/mediatek/mt7988a-rfb-eth2-cux3410.dtso
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2002-arm64-dts-mt7988-increase-mdc-for-aqr-10gphy.patch using plaintext: 
+patching file arch/arm64/boot/dts/mediatek/mt7988a-rfb-eth1-aqr.dtso
+patching file arch/arm64/boot/dts/mediatek/mt7988a-rfb-eth1-cux3410.dtso
+patching file arch/arm64/boot/dts/mediatek/mt7988a-rfb-eth2-aqr.dtso
+patching file arch/arm64/boot/dts/mediatek/mt7988a-rfb-eth2-cux3410.dtso
+patching file arch/arm64/boot/dts/mediatek/mt7988a-rfb.dts
+Hunk #1 succeeded at 26 (offset -24 lines).
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2003-arm64-dts-mt7988-use-software-reset-for-aqr-10gphy.patch using plaintext: 
+patching file arch/arm64/boot/dts/mediatek/mt7988a-rfb-eth1-aqr.dtso
+Hunk #1 FAILED at 24.
+1 out of 1 hunk FAILED -- saving rejects to file arch/arm64/boot/dts/mediatek/mt7988a-rfb-eth1-aqr.dtso.rej
+patching file arch/arm64/boot/dts/mediatek/mt7988a-rfb-eth1-cux3410.dtso
+patching file arch/arm64/boot/dts/mediatek/mt7988a-rfb-eth2-aqr.dtso
+Hunk #1 FAILED at 24.
+1 out of 1 hunk FAILED -- saving rejects to file arch/arm64/boot/dts/mediatek/mt7988a-rfb-eth2-aqr.dtso.rej
+patching file arch/arm64/boot/dts/mediatek/mt7988a-rfb-eth2-cux3410.dtso
+Patch failed!  Please fix /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2003-arm64-dts-mt7988-use-software-reset-for-aqr-10gphy.patch!
+make[4]: *** [Makefile:27: /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.6.104/.prepared_8fabf0600a5ade29bfb485fe83af3390] Error 1
+make[4]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek'
+make[3]: *** [Makefile:12: compile] Error 2
+make[3]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux'
+time: target/linux/compile#6.75#7.16#22.76
+    ERROR: target/linux failed to build.
+make[2]: *** [target/Makefile:32: target/linux/compile] Error 1
 make[2]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt'
-make[1]: *** [tools/Makefile:230: /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/stamp/.tools_compile_nyyyynyynnnyyynynyyyyyyyynyyynynyynnynnyyyyyynyyyyyyyyyyynynnyyyyynyyy] Error 2
+make[1]: *** [target/Makefile:25: /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/stamp/.target_compile] Error 2
 make[1]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt'
 make: *** [/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/include/toplevel.mk:233: world] Error 2
