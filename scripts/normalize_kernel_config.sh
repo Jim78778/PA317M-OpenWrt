@@ -11,25 +11,37 @@ OWRT="${1:?usage: $0 <openwrt-dir>}"
 cd "$OWRT"
 
 # 内核版本自动探测（24.10=config-6.6 / 25.12=config-6.12）
-KCFG="$(ls target/linux/mediatek/filogic/config-6.* 2>/dev/null | head -1)"
+# 注意：set -e + pipefail 下，命令替换里的 `ls` 失败会直接静默退出，必须 `|| true`
+KCFG="$(ls target/linux/mediatek/filogic/config-6.* 2>/dev/null | head -1 || true)"
 HNAT_MODE="${HNAT_MODE:-builtin}"
 echo "KCFG=$KCFG HNAT_MODE=$HNAT_MODE"
-[ -f "$KCFG" ] || { echo "FATAL: $KCFG not found" >&2; exit 1; }
+echo "== disk =="; df -h . | tail -2
+echo "== build_dir =="; ls -d build_dir/target-* 2>/dev/null || echo "(no build_dir)"
+[ -n "$KCFG" ] && [ -f "$KCFG" ] || { echo "FATAL: config-6.x not found in target/linux/mediatek/filogic" >&2; exit 1; }
 
 # 1) 解包 + 打补丁，让内核源码与 Kconfig 落到 build_dir
 if ! ls -d build_dir/target-*/linux-mediatek_filogic/linux-* >/dev/null 2>&1; then
   echo "== prepare kernel source =="
-  make target/linux/prepare V=s > prep.log 2>&1 || echo "WARN: prepare rc=$?"
+  set +e
+  make target/linux/prepare V=s > prep.log 2>&1
+  prc=$?
+  set -e
+  echo "prepare rc=$prc"
+  [ "$prc" -eq 0 ] || { echo "FATAL: kernel prepare failed (see prep.log tail)" >&2; tail -80 prep.log; exit 1; }
 fi
 
-LINUX_DIR="$(ls -d build_dir/target-*/linux-mediatek_filogic/linux-* 2>/dev/null | head -1)"
-[ -n "$LINUX_DIR" ] || { echo "FATAL: LINUX_DIR not found" >&2; tail -30 prep.log 2>/dev/null; exit 1; }
+LINUX_DIR="$(ls -d build_dir/target-*/linux-mediatek_filogic/linux-* 2>/dev/null | head -1 || true)"
+[ -n "$LINUX_DIR" ] || { echo "FATAL: LINUX_DIR not found" >&2; tail -80 prep.log 2>/dev/null; exit 1; }
 echo "LINUX_DIR=$LINUX_DIR"
 
 # 2) 生成 .config.set（此步 syncconfig 会因 (NEW) 符号失败，忽略）
 echo "== generate .config.set =="
-make target/linux/configure V=s > conf.log 2>&1 || echo "WARN: configure rc=$?"
-[ -f "$LINUX_DIR/.config.set" ] || { echo "FATAL: .config.set missing" >&2; tail -40 conf.log; exit 1; }
+set +e
+make target/linux/configure V=s > conf.log 2>&1
+crc=$?
+set -e
+echo "configure rc=$crc"
+[ -f "$LINUX_DIR/.config.set" ] || { echo "FATAL: .config.set missing" >&2; tail -60 conf.log; exit 1; }
 
 # 3) olddefconfig：所有 (NEW) 符号按默认值落盘
 cp -f "$LINUX_DIR/.config.set" "$LINUX_DIR/.config"
