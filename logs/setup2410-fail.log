@@ -1,25 +1,200 @@
-+ set -euo pipefail
-++ cd /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds
-++ pwd
-+ MTK=/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds
-++ cd /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt
-++ pwd
-+ REPO=/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt
-+ OWRT=/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt
-+ BR=24.10
-+ echo '== OpenWrt: /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt'
-== OpenWrt: /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt
-+ echo '== mtk feed: /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds (branch 24.10)'
-== mtk feed: /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds (branch 24.10)
-+ echo '== repo: /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt'
-== repo: /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt
-+ echo '===== [1/7] apply 24.10/patches-base ====='
-===== [1/7] apply 24.10/patches-base =====
-+ shopt -s nullglob
-+ n=0
-+ echo 'applied 0 patches-base patches'
-applied 0 patches-base patches
-+ echo '===== [2/7] copy 24.10/files ====='
-===== [2/7] copy 24.10/files =====
-+ cp -avfL /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/24.10/files/. /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/
-cp: cannot stat '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/24.10/files/.': No such file or directory
+Installing package 'luci-lib-json' from luci
+Installing package 'luci-app-chrony' from luci
+Installing package 'luci-app-clamav' from luci
+Installing package 'luci-app-cloudflared' from luci
+Installing package 'luci-app-commands' from luci
+Installing package 'luci-app-coovachilli' from luci
+Installing package 'luci-app-crowdsec-firewall-bouncer' from luci
+Installing package 'luci-app-cshark' from luci
+Installing package 'luci-app-dawn' from luci
+Installing package 'luci-app-dcwapd' from luci
+Installing package 'luci-app-ddns' from luci
+Installing package 'luci-app-dockerman' from luci
+Installing package 'luci-lib-docker' from luci
+Installing package 'luci-app-dump1090' from luci
+Installing package 'luci-app-dynapoint' from luci
+Installing package 'luci-lib-ipkg' from luci
+Installing package 'luci-app-email' from luci
+Installing package 'luci-app-eoip' from luci
+Installing package 'luci-app-example' from luci
+Installing package 'luci-app-filebrowser' from luci
+Installing package 'luci-app-filemanager' from luci
+Installing package 'luci-app-frpc' from luci
+Installing package 'luci-app-frps' from luci
+Installing package 'luci-app-fwknopd' from luci
+Installing package 'luci-app-hd-idle' from luci
+Installing package 'luci-app-https-dns-proxy' from luci
+Installing package 'luci-app-irqbalance' from luci
+Installing package 'luci-app-keepalived' from luci
+Installing package 'luci-app-ksmbd' from luci
+Installing package 'luci-app-ledtrig-rssi' from luci
+Installing package 'luci-app-ledtrig-switch' from luci
+Installing package 'luci-app-ledtrig-usbport' from luci
+Installing package 'luci-app-libreswan' from luci
+Installing package 'luci-app-lldpd' from luci
+Installing package 'luci-app-lorawan-basicstation' from luci
+Installing package 'luci-app-ltqtapi' from luci
+Installing package 'luci-app-lxc' from luci
+Installing package 'luci-app-minidlna' from luci
+Installing package 'luci-app-mjpg-streamer' from luci
+Installing package 'luci-app-mosquitto' from luci
+Installing package 'luci-app-mwan3' from luci
+Installing package 'luci-app-natmap' from luci
+Installing package 'luci-app-nextdns' from luci
+Installing package 'luci-app-nft-qos' from luci
+Installing package 'luci-app-nlbwmon' from luci
+Installing package 'luci-lib-chartjs' from luci
+Installing package 'luci-app-nut' from luci
+Installing package 'luci-app-ocserv' from luci
+Installing package 'luci-app-olsr' from luci
+Installing package 'olsrd' from routing
+Installing package 'luci-app-olsr-services' from luci
+Installing package 'luci-app-olsr-viz' from luci
+Installing package 'luci-app-omcproxy' from luci
+Installing package 'luci-app-openlist' from luci
+Installing package 'luci-app-openvpn' from luci
+Installing package 'luci-app-openwisp' from luci
+Installing package 'luci-app-p910nd' from luci
+Installing package 'luci-app-pagekitec' from luci
+Installing package 'luci-app-pbr' from luci
+Installing package 'luci-app-privoxy' from luci
+Installing package 'luci-app-qos' from luci
+Installing package 'luci-app-radicale3' from luci
+WARNING: No feed for package 'rpcd-mod-rad3-enc' found
+Installing package 'luci-app-rp-pppoe-server' from luci
+Installing package 'luci-app-samba4' from luci
+Installing package 'luci-app-ser2net' from luci
+Installing package 'luci-app-siitwizard' from luci
+Installing package 'luci-app-smartdns' from luci
+Installing package 'luci-app-snmpd' from luci
+Installing package 'luci-app-softether' from luci
+Installing package 'luci-app-splash' from luci
+Installing package 'luci-lib-iptparser' from luci
+Installing package 'luci-app-sqm' from luci
+Installing package 'luci-app-squid' from luci
+Installing package 'luci-app-sshtunnel' from luci
+Installing package 'luci-app-statistics' from luci
+Installing package 'luci-app-strongswan-swanctl' from luci
+Installing package 'luci-app-tinyproxy' from luci
+Installing package 'luci-app-tor' from luci
+Installing package 'luci-app-transmission' from luci
+Installing package 'luci-app-travelmate' from luci
+Installing package 'luci-lib-uqr' from luci
+Installing package 'luci-app-ttyd' from luci
+Installing package 'luci-app-udpxy' from luci
+Installing package 'luci-app-uhttpd' from luci
+Installing package 'luci-app-unbound' from luci
+Installing package 'luci-app-upnp' from luci
+Installing package 'luci-app-usteer' from luci
+Installing package 'luci-app-v2raya' from luci
+Installing package 'luci-app-vnstat2' from luci
+Installing package 'luci-app-watchcat' from luci
+Installing package 'luci-app-wifischedule' from luci
+Installing package 'luci-app-wol' from luci
+Installing package 'luci-app-xfrpc' from luci
+Installing package 'luci-app-xinetd' from luci
+Installing package 'luci-lib-httpclient' from luci
+Installing package 'luci-lib-httpprotoutils' from luci
+Installing package 'luci-lib-px5g' from luci
+Installing package 'luci-mod-battstatus' from luci
+Installing package 'luci-mod-dashboard' from luci
+Installing package 'luci-mod-dsl' from luci
+Installing package 'luci-mod-rpc' from luci
+Installing package 'luci-nginx' from luci
+Installing package 'luci-proto-3g' from luci
+Installing package 'luci-proto-autoip' from luci
+Installing package 'luci-proto-batman-adv' from luci
+Installing package 'batman-adv' from routing
+Installing package 'batctl' from routing
+Installing package 'luci-proto-external' from luci
+Installing package 'luci-proto-gre' from luci
+Installing package 'luci-proto-hnet' from luci
+Installing package 'luci-proto-ipip' from luci
+Installing package 'luci-proto-mbim' from luci
+Installing package 'luci-proto-modemmanager' from luci
+Installing package 'luci-proto-ncm' from luci
+Installing package 'luci-proto-nebula' from luci
+Installing package 'luci-proto-openconnect' from luci
+Installing package 'luci-proto-openfortivpn' from luci
+Installing package 'luci-proto-pppossh' from luci
+Installing package 'luci-proto-qmi' from luci
+Installing package 'luci-proto-relay' from luci
+Installing package 'luci-proto-sstp' from luci
+Installing package 'luci-proto-unet' from luci
+Installing package 'luci-proto-vpnc' from luci
+Installing package 'luci-proto-vti' from luci
+Installing package 'luci-proto-vxlan' from luci
+Installing package 'luci-proto-wireguard' from luci
+Installing package 'luci-proto-xfrm' from luci
+Installing package 'luci-proto-yggdrasil' from luci
+Installing package 'luci-ssl' from luci
+Installing package 'luci-ssl-openssl' from luci
+Installing package 'luci-theme-material' from luci
+Installing package 'luci-theme-openwrt' from luci
+Installing package 'luci-theme-openwrt-2020' from luci
+Installing package 'ahcpd' from routing
+Installing all packages from feed routing.
+Installing package 'alfred' from routing
+Installing package 'babel-pinger' from routing
+Installing package 'batmand' from routing
+Installing package 'bird2' from routing
+Installing package 'bird3' from routing
+Installing package 'cjdns' from routing
+Installing package 'hnetd' from routing
+Installing package 'ohybridproxy' from routing
+Installing package 'minimalist-pcproxy' from routing
+Installing package 'luci-app-cjdns' from routing
+Installing package 'luci-app-olsrd2' from routing
+Installing package 'mesh11sd' from routing
+Installing package 'naywatch' from routing
+Installing package 'ndppd' from routing
+Installing package 'nodogsplash' from routing
+Installing package 'oonf-dlep-proxy' from routing
+Installing package 'oonf-init-scripts' from routing
+Installing package 'oonf-dlep-radio' from routing
+Installing package 'oonf-olsrd2' from routing
+Installing package 'opennds' from routing
+Installing package 'pimbd' from routing
+Installing package 'prince' from routing
+Installing package 'vis' from routing
+Installing package 'asterisk' from telephony
+Installing all packages from feed telephony.
+Installing package 'dahdi-tools' from telephony
+Installing package 'dahdi-linux' from telephony
+Installing package 'libpri' from telephony
+Installing package 'pjproject' from telephony
+Installing package 'iksemel' from telephony
+Installing package 'spandsp' from telephony
+Installing package 'libsrtp' from telephony
+Installing package 'asterisk-chan-dongle' from telephony
+Installing package 'asterisk-chan-lantiq' from telephony
+Installing package 'asterisk-chan-sccp' from telephony
+Installing package 'asterisk-g72x' from telephony
+Installing package 'bcg729' from telephony
+Installing package 'asterisk-opus' from telephony
+Installing package 'baresip' from telephony
+Installing package 're' from telephony
+Installing package 'rem' from telephony
+Installing package 'coturn' from telephony
+Installing package 'freeswitch' from telephony
+Installing package 'spandsp3' from telephony
+Installing package 'sofia-sip' from telephony
+Installing package 'gsmlib' from telephony
+Installing package 'libctb' from telephony
+Installing package 'signalwire-client-c' from telephony
+Installing package 'libks' from telephony
+Installing package 'freeswitch-mod-bcg729' from telephony
+Installing package 'freetdm' from telephony
+Installing package 'kamailio' from telephony
+Installing package 'libosip2' from telephony
+Installing package 'miax' from telephony
+Installing package 'pcapsipdump' from telephony
+Installing package 'rtpengine' from telephony
+Installing package 'rtpproxy' from telephony
+Installing package 'sipgrep' from telephony
+Installing package 'sipp' from telephony
+Installing package 'siproxd' from telephony
+Installing package 'sngrep' from telephony
+Installing package 'yate' from telephony
++ echo '===== setup done ====='
+===== setup done =====
