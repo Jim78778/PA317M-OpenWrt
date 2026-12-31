@@ -1,119 +1,119 @@
-Hunk #2 succeeded at 1559 (offset -19 lines).
-patching file drivers/net/phy/phy.c
-patching file drivers/net/phy/phy_device.c
-Hunk #1 succeeded at 2911 (offset 2 lines).
-patching file include/linux/phy.h
-Hunk #5 succeeded at 2007 (offset -4 lines).
-patching file include/net/eee.h
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2753-net-phy-sfp-support-additional-RollBall-modules.patch using plaintext: 
+patching file drivers/net/phy/sfp.c
+Hunk #1 succeeded at 502 (offset -22 lines).
 
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-1710-v6.9-net-phy-2p5g-eee-backport-net-phy-add-and-use-helper-phy_advertis.patch using plaintext: 
-patching file drivers/net/phy/phy_device.c
-Hunk #1 succeeded at 2897 (offset 2 lines).
-patching file include/linux/phy.h
-Hunk #1 succeeded at 2005 (offset -4 lines).
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2754-net-phy-sfp-support-shared-mod-def0-gpio.patch using plaintext: 
+patching file drivers/net/phy/sfp.c
+Hunk #2 succeeded at 562 (offset 16 lines).
+Hunk #3 succeeded at 3063 (offset 21 lines).
 
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-1711-v6.9-net-phy-2p5g-eee-backport-net-phy-respect-cached-advertising-when.patch using plaintext: 
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2755-add-mt753x-gsw-support.patch using plaintext: 
+patching file drivers/net/phy/Kconfig
+patching file drivers/net/phy/Makefile
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2756-net-dsa-change-mt753x-agetime-setting-method.patch using plaintext: 
+patching file drivers/net/dsa/mt7530.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2757-net-dsa-add-an8855-v2p0p1-and-netlink-support.patch using plaintext: 
+patching file drivers/mfd/airoha-an8855.c
+patching file drivers/net/dsa/Makefile
+patching file drivers/net/dsa/an8855.c
+patching file drivers/net/dsa/an8855.h
+patching file drivers/net/mdio/mdio-an8855.c
+patching file drivers/net/phy/air_an8855.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2758-net-dsa-add-mxl862xx-special-tag-support.patch using plaintext: 
+patching file include/net/dsa.h
+patching file net/dsa/Kconfig
+patching file net/dsa/Makefile
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2759-net-dsa-add-mxl862xx-dsa-driver.patch using plaintext: 
+patching file drivers/net/dsa/Kconfig
+patching file drivers/net/dsa/Makefile
+Hunk #1 succeeded at 24 (offset 2 lines).
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2760-net-phy-mediatek-add-i2p5g-support-for-mt7987.patch using plaintext: 
+patching file drivers/net/phy/mediatek/mtk-2p5ge.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2761-net-phy-check-an-complete-during-get-lpa-eee.patch using plaintext: 
 patching file drivers/net/phy/phy-c45.c
-Hunk #1 succeeded at 1549 (offset -19 lines).
 
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-1712-v6.13-net-phy-2p5g-eee-backport-net-phy-remove-genphy_config_eee_adver.patch using plaintext: 
-patching file drivers/net/phy/phy-c45.c
-patching file drivers/net/phy/phy_device.c
-Hunk #1 succeeded at 2182 (offset 2 lines).
-patching file include/linux/phy.h
-Hunk #1 succeeded at 1889 (offset -3 lines).
-Hunk #2 succeeded at 1955 (offset -4 lines).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-1713-v6.13-net-phy-2p5g-eee-backport-net-simplify-eeecfg_mac_can_tx_lpi.patch using plaintext: 
-patching file include/net/eee.h
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-1714-v6.13-net-phy-2p5g-eee-backport-net-phy-c45-don-t-use-temporary-linkmo.patch using plaintext: 
-patching file drivers/net/phy/phy-c45.c
-Hunk #1 succeeded at 1504 (offset -19 lines).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-1715-v6.13-net-phy-2p5g-eee-backport-net-phy-switch-eee_broken_modes-to-lin.patch using plaintext: 
-patching file drivers/net/phy/phy-c45.c
-patching file drivers/net/phy/phy-core.c
-patching file include/linux/phy.h
-Hunk #2 succeeded at 1285 (offset -3 lines).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-1716-v6.13-net-phy-2p5g-eee-backport-net-phy-fix-phylib-s-dual-eee_enabled.patch using plaintext: 
-patching file drivers/net/phy/phy-c45.c
-Hunk #2 succeeded at 1552 (offset -19 lines).
-patching file drivers/net/phy/phy_device.c
-Hunk #1 succeeded at 3503 (offset 2 lines).
-patching file include/linux/phy.h
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-1717-v6.9-net-phy-2p5g-phy-backport-net-phy-simplify-a-check-in-phy_check_l.patch using plaintext: 
-patching file drivers/net/phy/phy.c
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-1718-v6.12-net-phy-2p5g-phy-backport-net-phy-Add-phy-library-support-to-che.patch using plaintext: 
-patching file drivers/net/phy/phy.c
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-1719-v6.12-net-phy-2p5g-phy-backport-net-phy-Check-for-read-errors-in-SIOCG.patch using plaintext: 
-patching file drivers/net/phy/phy.c
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-1720-v6.13-net-phy-2p5g-phy-backport-net-phy-ensure-that-genphy_c45_an_conf.patch using plaintext: 
-patching file drivers/net/phy/phy.c
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-1721-v6.13-net-phy-2p5g-eee-backport-net-phy-fix-phy_ethtool_set_eee-incorr.patch using plaintext: 
-patching file drivers/net/phy/phy-c45.c
-Hunk #1 succeeded at 1511 (offset -19 lines).
-patching file drivers/net/phy/phy.c
-patching file include/linux/phy.h
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-1722-v6.14-net-phy-2p5g-eee-backport-net-phylib-eee-cleanups.patch using plaintext: 
-patching file drivers/net/phy/phy-c45.c
-Hunk #1 succeeded at 1450 (offset -19 lines).
-Hunk #2 succeeded at 1471 (offset -19 lines).
-Hunk #3 succeeded at 1482 (offset -19 lines).
-Hunk #4 succeeded at 1498 (offset -19 lines).
-patching file drivers/net/phy/phy.c
-patching file include/linux/phy.h
-Hunk #1 succeeded at 1959 (offset -4 lines).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-1723-v6.10-net-phy-sfp-allow-use-2500base-X-for-2500base-T-modules.patch using plaintext: 
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2762-net-phy-sfp-add-debug-information.patch using plaintext: 
+patching file drivers/net/phy/phylink.c
 patching file drivers/net/phy/sfp-bus.c
-Hunk #1 succeeded at 373 (offset -3 lines).
+patching file drivers/net/phy/sfp.c
+Hunk #1 succeeded at 538 (offset -20 lines).
+Hunk #2 succeeded at 549 (offset -20 lines).
+Hunk #3 succeeded at 1676 (offset -20 lines).
+Hunk #4 succeeded at 1792 (offset -20 lines).
+Hunk #5 succeeded at 1814 (offset -20 lines).
+Hunk #6 succeeded at 1920 (offset -20 lines).
+Hunk #7 succeeded at 2389 (offset -32 lines).
+Hunk #8 succeeded at 2741 (offset -32 lines).
+Hunk #9 succeeded at 2751 (offset -32 lines).
+patching file include/linux/mdio/mdio-i2c.h
 
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2000-arm64-dts-mt7988-move-phys-to-sgmiipcs-and-usxgmiisy.patch using plaintext: 
-patching file arch/arm64/boot/dts/mediatek/mt7988a.dtsi
-Hunk #1 succeeded at 631 (offset 15 lines).
-Hunk #2 succeeded at 650 (offset 15 lines).
-Hunk #3 succeeded at 662 (offset 15 lines).
-Hunk #4 succeeded at 670 (offset 15 lines).
-Hunk #5 succeeded at 1562 (offset 18 lines).
-Hunk #6 succeeded at 1569 (offset 18 lines).
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2763-net-phy-marvell-add-features-callback-for-88E1111.patch using plaintext: 
+patching file drivers/net/phy/marvell.c
 
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2001-arm64-dts-mt7988-aqr-10gphy-disable-eee.patch using plaintext: 
-patching file arch/arm64/boot/dts/mediatek/mt7988a-rfb-eth1-aqr.dtso
-patching file arch/arm64/boot/dts/mediatek/mt7988a-rfb-eth1-cux3410.dtso
-patching file arch/arm64/boot/dts/mediatek/mt7988a-rfb-eth2-aqr.dtso
-patching file arch/arm64/boot/dts/mediatek/mt7988a-rfb-eth2-cux3410.dtso
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2764-net-phy-sfp-add-some-FS-copper-SFP-fixes.patch using plaintext: 
+patching file drivers/net/phy/realtek/realtek_main.c
+Hunk #1 succeeded at 1038 (offset 198 lines).
+Hunk #2 succeeded at 1819 (offset 204 lines).
+patching file drivers/net/phy/sfp.c
+Hunk #1 succeeded at 467 (offset -22 lines).
+Hunk #2 succeeded at 2670 (offset -34 lines).
 
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2002-arm64-dts-mt7988-increase-mdc-for-aqr-10gphy.patch using plaintext: 
-patching file arch/arm64/boot/dts/mediatek/mt7988a-rfb-eth1-aqr.dtso
-patching file arch/arm64/boot/dts/mediatek/mt7988a-rfb-eth1-cux3410.dtso
-patching file arch/arm64/boot/dts/mediatek/mt7988a-rfb-eth2-aqr.dtso
-patching file arch/arm64/boot/dts/mediatek/mt7988a-rfb-eth2-cux3410.dtso
-patching file arch/arm64/boot/dts/mediatek/mt7988a-rfb.dts
-Hunk #1 succeeded at 26 (offset -24 lines).
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2765-net-phy-sfp-add-some-checksum-fail-SFP-war.patch using plaintext: 
+patching file drivers/net/phy/sfp.c
+Hunk #2 succeeded at 2243 (offset 3 lines).
+Hunk #3 succeeded at 2298 (offset 3 lines).
+Hunk #4 succeeded at 2323 (offset 3 lines).
 
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2003-arm64-dts-mt7988-use-software-reset-for-aqr-10gphy.patch using plaintext: 
-patching file arch/arm64/boot/dts/mediatek/mt7988a-rfb-eth1-aqr.dtso
-Hunk #1 FAILED at 24.
-1 out of 1 hunk FAILED -- saving rejects to file arch/arm64/boot/dts/mediatek/mt7988a-rfb-eth1-aqr.dtso.rej
-patching file arch/arm64/boot/dts/mediatek/mt7988a-rfb-eth1-cux3410.dtso
-patching file arch/arm64/boot/dts/mediatek/mt7988a-rfb-eth2-aqr.dtso
-Hunk #1 FAILED at 24.
-1 out of 1 hunk FAILED -- saving rejects to file arch/arm64/boot/dts/mediatek/mt7988a-rfb-eth2-aqr.dtso.rej
-patching file arch/arm64/boot/dts/mediatek/mt7988a-rfb-eth2-cux3410.dtso
-Patch failed!  Please fix /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2003-arm64-dts-mt7988-use-software-reset-for-aqr-10gphy.patch!
-make[3]: *** [Makefile:27: /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.6.104/.prepared_8fabf0600a5ade29bfb485fe83af3390] Error 1
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2766-net-phy-airoha-add-an8801sb.patch using plaintext: 
+patching file drivers/net/phy/Kconfig
+patching file drivers/net/phy/Makefile
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2767-net-phy-air_en8811h-update-to-v2.0.4.patch using plaintext: 
+patching file drivers/clk/clk.c
+patching file drivers/net/phy/Kconfig
+Hunk #1 succeeded at 164 (offset -2 lines).
+patching file drivers/net/phy/air_en8811h.c
+patching file drivers/net/phy/air_en8811h.h
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2768-net-phy-add-an8855-gsw-support.patch using plaintext: 
+patching file drivers/net/phy/Kconfig
+patching file drivers/net/phy/Makefile
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2769-net-phy-aquantia-add-software-reset-to-aqr107_probe.patch using plaintext: 
+patching file drivers/net/phy/aquantia/aquantia_main.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2770-net-phy-add-mxl862xx-built-in-phy-support.patch using plaintext: 
+patching file drivers/net/phy/mxl-gpy.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2771-net-ethernet-mtk_eth_soc-add-unregister-notifier.patch using plaintext: 
+patching file drivers/net/ethernet/mediatek/mtk_eth_soc.c
+Hunk #1 succeeded at 6565 (offset 6 lines).
+Hunk #2 succeeded at 6969 (offset 6 lines).
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2772-net-dsa-fix-vlan-del-to-override-fid.patch using plaintext: 
+patching file drivers/net/dsa/mt7530.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2773-net-ethernet-mtk_eth_soc-add-dynamic-rx-buffer-adjustment-support.patch using plaintext: 
+patching file drivers/net/ethernet/mediatek/mtk_eth_soc.c
+Hunk #6 succeeded at 4386 (offset -13 lines).
+Hunk #7 FAILED at 5378.
+Hunk #8 FAILED at 5389.
+Hunk #9 succeeded at 6465 (offset -27 lines).
+Hunk #10 succeeded at 6963 (offset -27 lines).
+2 out of 10 hunks FAILED -- saving rejects to file drivers/net/ethernet/mediatek/mtk_eth_soc.c.rej
+patching file drivers/net/ethernet/mediatek/mtk_eth_soc.h
+Patch failed!  Please fix /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2773-net-ethernet-mtk_eth_soc-add-dynamic-rx-buffer-adjustment-support.patch!
+make[3]: *** [Makefile:27: /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.6.104/.prepared_6ca00520fff64b3ec77d7faf986b3e2f] Error 1
 make[3]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek'
 make[2]: *** [Makefile:12: prepare] Error 2
 make[2]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux'
-time: target/linux/prepare#5.67#5.78#6.58
+time: target/linux/prepare#7.95#8.15#8.62
     ERROR: target/linux failed to build.
 make[1]: *** [target/Makefile:32: target/linux/prepare] Error 1
 make[1]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt'
