@@ -148,6 +148,12 @@ done
 # 即使硬贴上下文也会在链接期缺符号。属以太网增强特性（非 HNAT/PHY/WED 必需），剔除。
 rm -f target/linux/mediatek/patches-6.6/999-2773-net-ethernet-mtk_eth_soc-add-dynamic-rx-buffer-adjustment-support.patch
 
+# 2779 Aeonsemi AS21xxx PHY：独立 2.5G PHY，PA317M 用 EN8811H(Airoha)+EN8801SC，
+# 不接该 PHY。补丁按 vendor 内核 phy/Makefile 行序编写，6.6.104 主线 Makefile 顺序对不上，
+# Hunk #1 FAILED；仅给该 PHY 加 Kconfig source 与 Makefile obj，与 HNAT/WED/EN8811H 无关，
+# 剔除。其驱动源码目录随 files-6.6 拷入但 Makefile 不引 obj，不会被编译。
+rm -f target/linux/mediatek/patches-6.6/999-2779-net-phy-add-aeonsemi-as21xxx-support.patch
+
 # ---------- 6. PA317M device integration ----------
 echo "===== [6/7] integrate PA317M ====="
 cp -f "$REPO"/device/dts/mt7981b-jcg-pa317m.dts target/linux/mediatek/dts/
