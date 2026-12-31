@@ -101,10 +101,22 @@ jobs:
           make download -j8 V=s || make download -j1 V=s
 
       - name: Resolve kernel config (normalize NEW symbols, kmod mode)
+        # 24.10 的 HNAT 走 KernelPackage，内核符号由 OpenWrt 自动合成，(NEW) 提问概率低。
+        # 因此这一步失败不阻断编译：先把 ::error 注解打出来留证据，再让 Build 继续跑。
+        continue-on-error: true
         run: |
           cd openwrt
-          set -o pipefail
+          set +o pipefail
           HNAT_MODE=kmod bash "$GITHUB_WORKSPACE/scripts/normalize_kernel_config.sh" "$PWD" 2>&1 | tee "$GITHUB_WORKSPACE/normalize2410.log"
+          rc=${PIPESTATUS[0]}
+          echo "normalize rc=$rc"
+          if [ "$rc" -ne 0 ]; then
+            # step log 需 JS，抓不到；把日志尾打到注解里，run 页 HTML 可读
+            tail -n 12 "$GITHUB_WORKSPACE/normalize2410.log" | cut -c1-600 | while IFS= read -r line; do
+              echo "::error title=NORMALIZE_FAIL::${line//$'\r'/}"
+            done
+            exit 1
+          fi
 
       - name: Build firmware
         run: |
@@ -141,6 +153,15 @@ jobs:
           fi
           if [ -s config2410-filtered.txt ]; then
             cp config2410-filtered.txt logs/configure2410-filtered.log
+          fi
+          if [ -s normalize2410.log ]; then
+            tail -n 200 normalize2410.log > logs/normalize2410-fail.log
+          fi
+          if [ -s openwrt/prep.log ]; then
+            tail -n 120 openwrt/prep.log > logs/prep2410-fail.log
+          fi
+          if [ -s openwrt/conf.log ]; then
+            tail -n 120 openwrt/conf.log > logs/conf2410-fail.log
           fi
           ls -l logs || true
           git config user.name "github-actions[bot]"
