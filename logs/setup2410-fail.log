@@ -1,300 +1,300 @@
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0032-mtk-hostapd-Add-muru-user-number-debug-command.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0032-mtk-hostapd-Add-muru-user-number-debug-command.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0033-mtk-hostapd-add-connac3-PHY-MURU-manual-mode-config-.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0033-mtk-hostapd-add-connac3-PHY-MURU-manual-mode-config-.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0034-mtk-hostapd-Add-HE-capabilities-check.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0034-mtk-hostapd-Add-HE-capabilities-check.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0035-mtk-hostapd-Fix-background-channel-overlapping-opera.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0035-mtk-hostapd-Fix-background-channel-overlapping-opera.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0036-mtk-hostapd-Fix-hostapd_dfs_start_cac-log.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0036-mtk-hostapd-Fix-hostapd_dfs_start_cac-log.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0037-mtk-hostapd-Check-the-bridge-after-ioctl-SIOCBRADDIF.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0037-mtk-hostapd-Check-the-bridge-after-ioctl-SIOCBRADDIF.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0038-mtk-hostapd-Update-parameter_set_count-in-MU-EDCA-IE.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0038-mtk-hostapd-Update-parameter_set_count-in-MU-EDCA-IE.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0039-mtk-hostapd-add-extension-IE-list-for-non-inherit-IE.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0039-mtk-hostapd-add-extension-IE-list-for-non-inherit-IE.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0040-mtk-hostapd-add-back-ht-vht-cap-missing-field-before.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0040-mtk-hostapd-add-back-ht-vht-cap-missing-field-before.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0041-mtk-hostapd-Add-support-for-gtk-rekeying-in-hostapd-.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0041-mtk-hostapd-Add-support-for-gtk-rekeying-in-hostapd-.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0042-mtk-hostapd-Set-WMM-and-TX-queue-parameters-for-wpa_.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0042-mtk-hostapd-Set-WMM-and-TX-queue-parameters-for-wpa_.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0043-mtk-hostapd-Set-STA-TX-queue-parameters-configuratio.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0043-mtk-hostapd-Set-STA-TX-queue-parameters-configuratio.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0044-mtk-hostapd-avoid-color-switch-when-beacon-is-not-se.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0044-mtk-hostapd-avoid-color-switch-when-beacon-is-not-se.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0045-mtk-hostapd-6g-bss-connect-do-not-consider-ht-operat.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0045-mtk-hostapd-6g-bss-connect-do-not-consider-ht-operat.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0046-mtk-hostapd-Add-ACS-chanlist-info-in-get_config.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0046-mtk-hostapd-Add-ACS-chanlist-info-in-get_config.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0047-mtk-hostapd-Fix-RSNXE-Interop-issue-with-STA.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0047-mtk-hostapd-Fix-RSNXE-Interop-issue-with-STA.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0048-mtk-hostapd-add-support-for-ucode-to-parse-BW320MHz-.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0048-mtk-hostapd-add-support-for-ucode-to-parse-BW320MHz-.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0049-mtk-hostapd-synchronize-bandwidth-in-AP-STA-support.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0049-mtk-hostapd-synchronize-bandwidth-in-AP-STA-support.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0050-mtk-hostapd-Add-support-for-updating-background-chan.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0050-mtk-hostapd-Add-support-for-updating-background-chan.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0051-mtk-hostapd-add-zwdfs-mode-ctrl-for-mt7996-efem.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0051-mtk-hostapd-add-zwdfs-mode-ctrl-for-mt7996-efem.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0052-mtk-hostapd-add-support-enable-disable-preamble-punc.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0052-mtk-hostapd-add-support-enable-disable-preamble-punc.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0053-mtk-hostapd-add-no_beacon-vendor-command-for-cert.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0053-mtk-hostapd-add-no_beacon-vendor-command-for-cert.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0054-mtk-hostapd-WPS-added-change-to-configure-AP-PIN-loc.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0054-mtk-hostapd-WPS-added-change-to-configure-AP-PIN-loc.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0055-mtk-hostapd-remove-chan-freq-list-check-when-scan-re.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0055-mtk-hostapd-remove-chan-freq-list-check-when-scan-re.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0056-mtk-hostapd-Fix-chan_switch-to-usable-DFS-channel-fa.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0056-mtk-hostapd-Fix-chan_switch-to-usable-DFS-channel-fa.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0057-mtk-hostapd-initialize-i802_bss-s-flink-freq-with-if.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0057-mtk-hostapd-initialize-i802_bss-s-flink-freq-with-if.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0058-mtk-wpa_supplicant-correctly-get-assoc-frequency.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0058-mtk-wpa_supplicant-correctly-get-assoc-frequency.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0059-mtk-wpa_supplicant-force-MLD-STA-to-use-SAE-H2E-duri.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0059-mtk-wpa_supplicant-force-MLD-STA-to-use-SAE-H2E-duri.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0060-mtk-hostapd-extend-ap_get_sta-to-find-the-correct-st.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0060-mtk-hostapd-extend-ap_get_sta-to-find-the-correct-st.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0061-mtk-hostapd-update-cookie-only-when-noack-is-unset.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0061-mtk-hostapd-update-cookie-only-when-noack-is-unset.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0062-mtk-wpa_supplicant-fix-bss-selection-when-setting-ml.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0062-mtk-wpa_supplicant-fix-bss-selection-when-setting-ml.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0063-mtk-hostapd-add-mld_primary-option.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0063-mtk-hostapd-add-mld_primary-option.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0064-mtk-wpa_supplicant-add-mld_allowed_phy-configuration.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0064-mtk-wpa_supplicant-add-mld_allowed_phy-configuration.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0065-mtk-hostapd-Handle-DFS-radar-detection-in-MLO.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0065-mtk-hostapd-Handle-DFS-radar-detection-in-MLO.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0066-mtk-hostapd-add-wds-mlo-support.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0066-mtk-hostapd-add-wds-mlo-support.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0067-mtk-hostapd-prevent-getting-non-MLD-STA-for-other-li.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0067-mtk-hostapd-prevent-getting-non-MLD-STA-for-other-li.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0068-mtk-hostapd-specify-link-id-for-unicast-DEAUTH.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0068-mtk-hostapd-specify-link-id-for-unicast-DEAUTH.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0069-mtk-hostapd-using-MLD-addr-as-SA-BSSID-for-broadcast.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0069-mtk-hostapd-using-MLD-addr-as-SA-BSSID-for-broadcast.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0070-mtk-hostapd-support-vht-bfee-sts-can-be-up-to-0x4.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0070-mtk-hostapd-support-vht-bfee-sts-can-be-up-to-0x4.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0071-mtk-hostapd-add-connac3-csi-control-interface.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0071-mtk-hostapd-add-connac3-csi-control-interface.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0072-mtk-hostapd-add-support-for-basic-MLD-Extender.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0072-mtk-hostapd-add-support-for-basic-MLD-Extender.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0073-mtk-hostapd-Refactor-static-PP-and-mld-support.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0073-mtk-hostapd-Refactor-static-PP-and-mld-support.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0074-mtk-hostapd-make-sure-all-links-are-set-before-enabl.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0074-mtk-hostapd-make-sure-all-links-are-set-before-enabl.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0075-mtk-hostapd-add-hidden-SSID-support.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0075-mtk-hostapd-add-hidden-SSID-support.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0076-mtk-hostapd-do-not-roam-within-the-same-MLD.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0076-mtk-hostapd-do-not-roam-within-the-same-MLD.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0077-mtk-hostapd-update-op_class-in-channel-switch-fallba.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0077-mtk-hostapd-update-op_class-in-channel-switch-fallba.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0078-mtk-hostapd-always-do-ML-probe-request-before-authen.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0078-mtk-hostapd-always-do-ML-probe-request-before-authen.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0079-mtk-hostapd-prevent-responding-to-mgmt-while-AP-MLD-.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0079-mtk-hostapd-prevent-responding-to-mgmt-while-AP-MLD-.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0080-mtk-hostapd-add-critical-update-support.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0080-mtk-hostapd-add-critical-update-support.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0081-mtk-hostapd-add-support-for-emlsr.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0081-mtk-hostapd-add-support-for-emlsr.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0082-mtk-hostapd-Fix-Operating-Mode-Notification-issue-in.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0082-mtk-hostapd-Fix-Operating-Mode-Notification-issue-in.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0083-mtk-hostapd-add-mlo-probe-client-support.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0083-mtk-hostapd-add-mlo-probe-client-support.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0084-mtk-hostapd-add-support-for-channel-switch.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0084-mtk-hostapd-add-support-for-channel-switch.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0085-mtk-hostapd-extend-MLO-information-getting.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0085-mtk-hostapd-extend-MLO-information-getting.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0086-mtk-hostapd-refactor-the-operating-channel-width-nam.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0086-mtk-hostapd-refactor-the-operating-channel-width-nam.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0087-mtk-hostapd-refactor-legacy-STA-getting-operating-ch.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0087-mtk-hostapd-refactor-legacy-STA-getting-operating-ch.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0088-mtk-hostapd-get-link-channel-information-and-synchro.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0088-mtk-hostapd-get-link-channel-information-and-synchro.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0089-mtk-hostapd-Remove-BPCC-and-ML-ie-in-per-sta-profile.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0089-mtk-hostapd-Remove-BPCC-and-ML-ie-in-per-sta-profile.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0090-mtk-hostapd-add-channel-switch-band-sanity-check.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0090-mtk-hostapd-add-channel-switch-band-sanity-check.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0091-mtk-hostapd-Fix-the-issue-with-the-presence-of-MLD_I.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0091-mtk-hostapd-Fix-the-issue-with-the-presence-of-MLD_I.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0092-mtk-hostapd-add-support-for-DFS-channel-switching-wi.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0092-mtk-hostapd-add-support-for-DFS-channel-switching-wi.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0093-mtk-hostapd-Temporary-non-inheritance-IE-solution.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0093-mtk-hostapd-Temporary-non-inheritance-IE-solution.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0094-mtk-hostapd-ensure-only-a-scan-callback-is-called-on.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0094-mtk-hostapd-ensure-only-a-scan-callback-is-called-on.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0095-mtk-hostapd-add-support-for-get_survey-to-specify-li.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0095-mtk-hostapd-add-support-for-get_survey-to-specify-li.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0096-mtk-hostapd-sequentially-conduct-multiple-setup-ACS.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0096-mtk-hostapd-sequentially-conduct-multiple-setup-ACS.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0097-mtk-hostapd-do-not-consider-bss-ignore-list-when-par.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0097-mtk-hostapd-do-not-consider-bss-ignore-list-when-par.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0098-mtk-hostapd-support-vendor-command-trig_type-and-ap_.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0098-mtk-hostapd-support-vendor-command-trig_type-and-ap_.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0099-mtk-hostapd-add-support-for-link-add.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0099-mtk-hostapd-add-support-for-link-add.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0100-mtk-hostapd-Fix-the-op_class-value-in-the-RNR-IE-to-.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0100-mtk-hostapd-Fix-the-op_class-value-in-the-RNR-IE-to-.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0101-mtk-hostapd-support-enable-disable-preamble-puncture.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0101-mtk-hostapd-support-enable-disable-preamble-puncture.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0102-mtk-hostapd-do-not-consider-ht-operation-update-for-.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0102-mtk-hostapd-do-not-consider-ht-operation-update-for-.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0103-mtk-hostapd-fix-Multiple-MLDs-to-use-the-conf-s-own_.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0103-mtk-hostapd-fix-Multiple-MLDs-to-use-the-conf-s-own_.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0104-mtk-hostapd-handle-5G-link-setup-after-DFS-bootup-CA.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0104-mtk-hostapd-handle-5G-link-setup-after-DFS-bootup-CA.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0105-mtk-hostapd-support-MLD-AP-affiliated-link-removal.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0105-mtk-hostapd-support-MLD-AP-affiliated-link-removal.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0106-mtk-hostapd-add-A-TTLM-support.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0106-mtk-hostapd-add-A-TTLM-support.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0107-mtk-hostapd-Add-txpower-vendor-command.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0107-mtk-hostapd-Add-txpower-vendor-command.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0108-mtk-hostapd-Add-Triggered-Uplink-Access-Optimization.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0108-mtk-hostapd-Add-Triggered-Uplink-Access-Optimization.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0109-mtk-hostapd-fix-6G-EHT-BW-320-channel-switch-issue.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0109-mtk-hostapd-fix-6G-EHT-BW-320-channel-switch-issue.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0110-mtk-hostapd-add-puncture-bitmap-to-ucode.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0110-mtk-hostapd-add-puncture-bitmap-to-ucode.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0111-mtk-hostapd-Add-AFC-and-lpi-driver-power-support.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0111-mtk-hostapd-Add-AFC-and-lpi-driver-power-support.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0112-mtk-hostapd-Fix-hostapd-crash-in-wds-mode-during-fre.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0112-mtk-hostapd-Fix-hostapd-crash-in-wds-mode-during-fre.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0113-mtk-hostapd-add-CU-status-update-support.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0113-mtk-hostapd-add-CU-status-update-support.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0114-mtk-hostapd-add-Extender-PP-bitmap-synchronization.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0114-mtk-hostapd-add-Extender-PP-bitmap-synchronization.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0115-mtk-hostapd-fix-wds-remove-flow.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0115-mtk-hostapd-fix-wds-remove-flow.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0116-mtk-hostapd-remove-the-STA-when-receiving-AUTH-from-.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0116-mtk-hostapd-remove-the-STA-when-receiving-AUTH-from-.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0117-mtk-hostapd-fix-per-sta-profile-and-bw-indication-el.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0117-mtk-hostapd-fix-per-sta-profile-and-bw-indication-el.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0118-mtk-hostapd-update-channel-information-in-WBCS-to-ca.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0118-mtk-hostapd-update-channel-information-in-WBCS-to-ca.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0119-mtk-hostapd-do-reconnect-if-receiving-CSA-during-ass.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0119-mtk-hostapd-do-reconnect-if-receiving-CSA-during-ass.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0120-mtk-hostapd-update-partner-link-s-per-STA-profile-af.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0120-mtk-hostapd-update-partner-link-s-per-STA-profile-af.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0121-mtk-hostapd-remove-sta_info-from-partner-links-when-.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0121-mtk-hostapd-remove-sta_info-from-partner-links-when-.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0122-mtk-hostapd-skip-BSS-from-disallowed-channel-when-ma.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0122-mtk-hostapd-skip-BSS-from-disallowed-channel-when-ma.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0123-mtk-hostapd-add-mld_link_id-configuration.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0123-mtk-hostapd-add-mld_link_id-configuration.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0124-mtk-hostapd-Add-support-for-TSF-offset.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0124-mtk-hostapd-Add-support-for-TSF-offset.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0125-mtk-hostapd-clear-authroized-flag-when-removing-STA-.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0125-mtk-hostapd-clear-authroized-flag-when-removing-STA-.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0126-mtk-hostapd-add-return-value-for-ieee802_11_set_beac.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0126-mtk-hostapd-add-return-value-for-ieee802_11_set_beac.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0127-mtk-hostapd-add-support-for-removeing-the-main-BSS.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0127-mtk-hostapd-add-support-for-removeing-the-main-BSS.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0128-mtk-hostapd-add-support-for-enable-disable-single-BS.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0128-mtk-hostapd-add-support-for-enable-disable-single-BS.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0129-mtk-hostapd-add-support-for-removing-AP-MLD.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0129-mtk-hostapd-add-support-for-removing-AP-MLD.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0130-mtk-hostapd-refactor-upstream-s-enable-disable-MLD-o.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0130-mtk-hostapd-refactor-upstream-s-enable-disable-MLD-o.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0131-mtk-hostapd-Fix-bugs-in-FT-initial-mobility-domain-a.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0131-mtk-hostapd-Fix-bugs-in-FT-initial-mobility-domain-a.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0132-mtk-hostapd-Fix-hostapd-crash-if-setup-a-iface-with-.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0132-mtk-hostapd-Fix-hostapd-crash-if-setup-a-iface-with-.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0133-mtk-hostapd-set-radio_mask-when-adding-interface.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0133-mtk-hostapd-set-radio_mask-when-adding-interface.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0134-mtk-hostapd-reset-bss-scan_link-after-getting-survey.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0134-mtk-hostapd-reset-bss-scan_link-after-getting-survey.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0135-mtk-hostapd-Add-DFS-offchain-control-support.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0135-mtk-hostapd-Add-DFS-offchain-control-support.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0136-mtk-hostapd-change-vendor-cmd-band-idx-into-radio-id.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0136-mtk-hostapd-change-vendor-cmd-band-idx-into-radio-id.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0137-mtk-hostapd-replace-band-idx-with-radio-idx-in-ucode.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0137-mtk-hostapd-replace-band-idx-with-radio-idx-in-ucode.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0138-mtk-hostapd-rename-mld_id-to-requested_mld_ap-in-pro.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0138-mtk-hostapd-rename-mld_id-to-requested_mld_ap-in-pro.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0139-mtk-hostapd-fix-ap_mld-access-on-wrong-hapd.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0139-mtk-hostapd-fix-ap_mld-access-on-wrong-hapd.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0140-mtk-hostapd-add-11v-MLD-BPCC-critical-update-support.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0140-mtk-hostapd-add-11v-MLD-BPCC-critical-update-support.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0141-mtk-hostapd-fix-hostapd-crash-when-building-per-sta-.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0141-mtk-hostapd-fix-hostapd-crash-when-building-per-sta-.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0142-mtk-hostapd-WPS-use-passphrase-over-psk-file.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0142-mtk-hostapd-WPS-use-passphrase-over-psk-file.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0143-mtk-hostapd-add-background-radar-standalone-mode.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0143-mtk-hostapd-add-background-radar-standalone-mode.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0144-mtk-hostapd-move-attlm_settings-to-ieee802_11_def.h.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0144-mtk-hostapd-move-attlm_settings-to-ieee802_11_def.h.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0145-mtk-hostapd-add-Adv-TTLM-helper-functions.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0145-mtk-hostapd-add-Adv-TTLM-helper-functions.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0146-mtk-wpa_s-add-Neg-TTLM-setup-and-teardown-for-STA-ML.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0146-mtk-wpa_s-add-Neg-TTLM-setup-and-teardown-for-STA-ML.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0147-mtk-hostapd-add-Neg-TTLM-support-for-AP-MLD.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0147-mtk-hostapd-add-Neg-TTLM-support-for-AP-MLD.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0148-mtk-hostapd-unset-MLE-cap-bit-3-for-Wi-Fi-7-CERT-4.5.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0148-mtk-hostapd-unset-MLE-cap-bit-3-for-Wi-Fi-7-CERT-4.5.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0149-mtk-hostapd-add-link-id-for-air-monitor.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0149-mtk-hostapd-add-link-id-for-air-monitor.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0150-mtk-hostapd-fix-radio_mask-for-WDS-interface.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0150-mtk-hostapd-fix-radio_mask-for-WDS-interface.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0151-mtk-hostapd-add-a-variable-of-type-struct-hostapd_in.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0151-mtk-hostapd-add-a-variable-of-type-struct-hostapd_in.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0152-mtk-hostapd-refactor-beacon-setting-after-interface-.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0152-mtk-hostapd-refactor-beacon-setting-after-interface-.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0153-mtk-hostapd-Add-FT-Auth-mld-support.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0153-mtk-hostapd-Add-FT-Auth-mld-support.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0154-mtk-hostapd-FT-Add-FT-DS-mld-sta-info-handling-in-as.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0154-mtk-hostapd-FT-Add-FT-DS-mld-sta-info-handling-in-as.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0155-mtk-hostapd-Fix-reassoc-cb-can-t-get-STA-error.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0155-mtk-hostapd-Fix-reassoc-cb-can-t-get-STA-error.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0156-mtk-hostapd-FT-Add-AP-FT-Assoc-mld-support.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0156-mtk-hostapd-FT-Add-AP-FT-Assoc-mld-support.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0157-mtk-wpa_s-fix-MLD-connection-issue-when-WPS-is-used.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0157-mtk-wpa_s-fix-MLD-connection-issue-when-WPS-is-used.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0158-mtk-hostapd-allow-only-new-association-to-enter-WPA-.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0158-mtk-hostapd-allow-only-new-association-to-enter-WPA-.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0159-mtk-hostapd-add-support-for-EPCS.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0159-mtk-hostapd-add-support-for-EPCS.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0160-mtk-hostapd-fix-RNR-unsync-issue-after-channel-switc.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0160-mtk-hostapd-fix-RNR-unsync-issue-after-channel-switc.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0161-mtk-hostapd-update-preference-val-of-neighbor-report.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0161-mtk-hostapd-update-preference-val-of-neighbor-report.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0162-mtk-hostapd-update-preference-val-of-neighbor-report.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0162-mtk-hostapd-update-preference-val-of-neighbor-report.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0163-mtk-hostapd-add-new-argument-mbo_cert-for-hostapd_cl.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0163-mtk-hostapd-add-new-argument-mbo_cert-for-hostapd_cl.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0164-mtk-wpa_s-also-allow-AKM24-SAE-EXT-when-wps_cred_add.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0164-mtk-wpa_s-also-allow-AKM24-SAE-EXT-when-wps_cred_add.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0165-mtk-hostapd-rework-add-txpower-vendor-command.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0165-mtk-hostapd-rework-add-txpower-vendor-command.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0166-mtk-hostapd-fix-aid-allocation.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0166-mtk-hostapd-fix-aid-allocation.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0167-mtk-hostapd-send-beacon-request-to-STA-s-MLD-address.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0167-mtk-hostapd-send-beacon-request-to-STA-s-MLD-address.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0168-mtk-hostapd-remove-interface-count-check-from-hostap.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0168-mtk-hostapd-remove-interface-count-check-from-hostap.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0169-mtk-hostapd-properly-reset-ret-value-so-that-followi.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0169-mtk-hostapd-properly-reset-ret-value-so-that-followi.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0170-mtk-hostapd-support-handle-mscs-protocol.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0170-mtk-hostapd-support-handle-mscs-protocol.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0171-mtk-hostapd-add-hostapd_eid_wmm_len.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0171-mtk-hostapd-add-hostapd_eid_wmm_len.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0172-mtk-hostapd-refactor-MTK-configuration-options-in-ho.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0172-mtk-hostapd-refactor-MTK-configuration-options-in-ho.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0173-mtk-hostapd-refactor-for-mld-active_links.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0173-mtk-hostapd-refactor-for-mld-active_links.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0174-mtk-hostapd-prevent-repeatly-adding-link-to-MLD.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0174-mtk-hostapd-prevent-repeatly-adding-link-to-MLD.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0175-mtk-hostapd-ucode-fix-Extender-MLD-setup-when-backgr.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0175-mtk-hostapd-ucode-fix-Extender-MLD-setup-when-backgr.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0176-mtk-hostapd-update-freq-on-i802_bss-s-link-only-afte.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0176-mtk-hostapd-update-freq-on-i802_bss-s-link-only-afte.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0177-mtk-hostapd-support-delete-mscs-policy-for-the-speci.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0177-mtk-hostapd-support-delete-mscs-policy-for-the-speci.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0178-mtk-hostapd-FT-Add-FT-MIC-calculation-support-mlo.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0178-mtk-hostapd-FT-Add-FT-MIC-calculation-support-mlo.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0179-mtk-hostapd-FT-Add-rrb-frame-support-mld-address.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0179-mtk-hostapd-FT-Add-rrb-frame-support-mld-address.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0180-mtk-hostapd-fix-set-key-fail-when-11v-mbss-is-enable.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0180-mtk-hostapd-fix-set-key-fail-when-11v-mbss-is-enable.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0181-mtk-hostapd-include-BPCC-in-MLE-STA-control-when-han.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0181-mtk-hostapd-include-BPCC-in-MLE-STA-control-when-han.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0182-mtk-hostapd-prevent-repeating-beacon-set-in-handle_a.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0182-mtk-hostapd-prevent-repeating-beacon-set-in-handle_a.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0183-mtk-hostapd-FT-Use-primary-wpa_auth-to-handle-rrb-in.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0183-mtk-hostapd-FT-Use-primary-wpa_auth-to-handle-rrb-in.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0184-mtk-hostapd-Add-support-for-printing-eml_cap-using-h.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0184-mtk-hostapd-Add-support-for-printing-eml_cap-using-h.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0185-hostapd-mtk-drop-contiguous-association-frame-before.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0185-hostapd-mtk-drop-contiguous-association-frame-before.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0186-mtk-hostapd-refactor-BSS-color-change-collision-dete.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0186-mtk-hostapd-refactor-BSS-color-change-collision-dete.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0187-mtk-hostapd-fix-get-set-edcca-vendor-command-for-sin.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0187-mtk-hostapd-fix-get-set-edcca-vendor-command-for-sin.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0188-mtk-hostapd-add-802.1X-support-AP-MLD.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0188-mtk-hostapd-add-802.1X-support-AP-MLD.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0189-mtk-hostapd-add-support-to-dump-STA-Neg-TTLM-status.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0189-mtk-hostapd-add-support-to-dump-STA-Neg-TTLM-status.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0190-mtk-hostapd-prevent-NULL-pointer-access-in-hostapd_f.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0190-mtk-hostapd-prevent-NULL-pointer-access-in-hostapd_f.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0191-mtk-hostapd-FT-Set-mld-AP-handle-OTD-roaming-with-th.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0191-mtk-hostapd-FT-Set-mld-AP-handle-OTD-roaming-with-th.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0192-mtk-hostapd-fix-complie-warnings-for-hostapd_cli-cmd.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0192-mtk-hostapd-fix-complie-warnings-for-hostapd_cli-cmd.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0193-mtk-hostapd-FT-Add-rrb-frame-support-remove-sta.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0193-mtk-hostapd-FT-Add-rrb-frame-support-remove-sta.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0194-mtk-hostapd-avoid-adding-empty-channel-switch-wrappe.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0194-mtk-hostapd-avoid-adding-empty-channel-switch-wrappe.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0195-mtk-hostapd-tmp-fix-to-adapt-to-new-PMKSA-flow.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0195-mtk-hostapd-tmp-fix-to-adapt-to-new-PMKSA-flow.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0196-mtk-hostapd-avoid-clearing-vht-160-support-during-do.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0196-mtk-hostapd-avoid-clearing-vht-160-support-during-do.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0197-mtk-hostapd-fix-start_disabled.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0197-mtk-hostapd-fix-start_disabled.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0198-mtk-hostapd-fix-wbcs-values-when-pp-is-enabled.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0198-mtk-hostapd-fix-wbcs-values-when-pp-is-enabled.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0199-mtk-hostapd-fix-compile-error-when-TESTING_OPTION-is.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0199-mtk-hostapd-fix-compile-error-when-TESTING_OPTION-is.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0200-mtk-hostapd-Add-RSNE-in-per-sta-profile.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0200-mtk-hostapd-Add-RSNE-in-per-sta-profile.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0201-mtk-wpa_s-Find-partner-links-by-BSSID-and-SSID.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0201-mtk-wpa_s-Find-partner-links-by-BSSID-and-SSID.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0202-mtk-wpa_s-add-driver-operation-to-get-interface-s-ra.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0202-mtk-wpa_s-add-driver-operation-to-get-interface-s-ra.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0203-mtk-hostapd-ucode-no-longer-check-Milti-Link-relatio.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0203-mtk-hostapd-ucode-no-longer-check-Milti-Link-relatio.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0204-mtk-wpa_s-ucode-refactor-Extender-setup.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0204-mtk-wpa_s-ucode-refactor-Extender-setup.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0205-mtk-hostapd-update-DFS-detection-mode.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0205-mtk-hostapd-update-DFS-detection-mode.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0206-mtk-hostapd-Add-BSS-Transition-Candidate-Preference-.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0206-mtk-hostapd-Add-BSS-Transition-Candidate-Preference-.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0207-mtk-hostapd-no-longer-check-Milti-Link-relation-when.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0207-mtk-hostapd-no-longer-check-Milti-Link-relation-when.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0208-mtk-hostapd-refactor-upstream-11v-MLD-implementation.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0208-mtk-hostapd-refactor-upstream-11v-MLD-implementation.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0209-mtk-hostapd-include-vendor-element-in-MBSSID-nontran.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0209-mtk-hostapd-include-vendor-element-in-MBSSID-nontran.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0210-mtk-hostapd-fix-hostapd-crash-due-to-missing-bss-fli.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0210-mtk-hostapd-fix-hostapd-crash-due-to-missing-bss-fli.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0211-mtk-hostapd-add-6g-check-before-hostapd_config_check.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0211-mtk-hostapd-add-6g-check-before-hostapd_config_check.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0212-mtk-hostapd-add-disconnect-counter-for-AP-interface.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0212-mtk-hostapd-add-disconnect-counter-for-AP-interface.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0213-mtk-hostapd-add-support-to-get-Adv-TTLM-of-a-AP-MLD-.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0213-mtk-hostapd-add-support-to-get-Adv-TTLM-of-a-AP-MLD-.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0214-mtk-hostapd-support-handle-mtk_vendor-element.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0214-mtk-hostapd-support-handle-mtk_vendor-element.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0215-mtk-wpa_supplicant-support-add-mtk-vendor-element-in.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0215-mtk-wpa_supplicant-support-add-mtk-vendor-element-in.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0216-mtk-wpa_s-add-support-to-disable-Radio-Resource-Mana.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0216-mtk-wpa_s-add-support-to-disable-Radio-Resource-Mana.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0217-mtk-hostapd-increase-csa-count-for-radar-triggered-c.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0217-mtk-hostapd-increase-csa-count-for-radar-triggered-c.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0218-mtk-hostapd-switch-to-the-hapd-specified-by-link_id-.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0218-mtk-hostapd-switch-to-the-hapd-specified-by-link_id-.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0219-mtk-hostapd-fix-cca-csa-collision-issue.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0219-mtk-hostapd-fix-cca-csa-collision-issue.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0220-mtk-hostapd-Deauth-single-link-or-legacy-STA-when-AP.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0220-mtk-hostapd-Deauth-single-link-or-legacy-STA-when-AP.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0221-mtk-hostapd-add-11v-adv-TTLM-support.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0221-mtk-hostapd-add-11v-adv-TTLM-support.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0222-mtk-hostapd-use-assoc_sm-s-auth_alg-when-validating-.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0222-mtk-hostapd-use-assoc_sm-s-auth_alg-when-validating-.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0223-mtk-hostapd-add-checks-for-csa-cca-attlm-reconfig-fl.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0223-mtk-hostapd-add-checks-for-csa-cca-attlm-reconfig-fl.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0224-mtk-hostapd-fix-acs-ht-coex-issue.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0224-mtk-hostapd-fix-acs-ht-coex-issue.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0225-mtk-hostapd-fix-debug-log-parameters-order-in-ap_sta.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0225-mtk-hostapd-fix-debug-log-parameters-order-in-ap_sta.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0226-mtk-hostapd-free-link-STA-for-user-triggering-deauth.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0226-mtk-hostapd-free-link-STA-for-user-triggering-deauth.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0227-mtk-hostapd-always-do-WPA-initialization-in-hostapd_.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0227-mtk-hostapd-always-do-WPA-initialization-in-hostapd_.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0228-mtk-hostapd-avoid-deauthentication-disassociation-re.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0228-mtk-hostapd-avoid-deauthentication-disassociation-re.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0229-mtk-hostapd-properly-assign-sta-to-NULL-in-handle_au.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0229-mtk-hostapd-properly-assign-sta-to-NULL-in-handle_au.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0230-mtk-hostapd-add-dfs-channel-state-update-cmd.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0230-mtk-hostapd-add-dfs-channel-state-update-cmd.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0231-mtk-hostapd-make-sure-that-hostapd_ml_get_assoc_sta-.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0231-mtk-hostapd-make-sure-that-hostapd_ml_get_assoc_sta-.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0232-mtk-hostapd-add-new-function-ap_cleanup_sta.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0232-mtk-hostapd-add-new-function-ap_cleanup_sta.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0233-mtk-hostapd-use-ap_celanup_sta-to-safely-cleanup-STA.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0233-mtk-hostapd-use-ap_celanup_sta-to-safely-cleanup-STA.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0234-mtk-hostapd-properly-call-ap_sta_remove_link_sta-bef.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0234-mtk-hostapd-properly-call-ap_sta_remove_link_sta-bef.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0235-mtk-hostapd-replace-callback-is_mld_finished-with-ge.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0235-mtk-hostapd-replace-callback-is_mld_finished-with-ge.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0236-mtk-hostapd-add-MLD-support-for-command-STA-FIRST-an.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0236-mtk-hostapd-add-MLD-support-for-command-STA-FIRST-an.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0250-cp-fixup-mtk-hostapd-always-do-WPA-initialization-in-ho.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0250-cp-fixup-mtk-hostapd-always-do-WPA-initialization-in-ho.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0251-cp-Upstream-fix-HE-PHY-cap-for-wtbl-fcap.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0251-cp-Upstream-fix-HE-PHY-cap-for-wtbl-fcap.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0252-cp-mtk-hostapd-Fix-iFEM-background-radar-channel-switch.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0252-cp-mtk-hostapd-Fix-iFEM-background-radar-channel-switch.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0253-cp-mtk-hostapd-Add-support-mld-link-init-group-key.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0253-cp-mtk-hostapd-Add-support-mld-link-init-group-key.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0254-cp-mtk-hostapd-avoid-finding-wrong-link_sta.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0254-cp-mtk-hostapd-avoid-finding-wrong-link_sta.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0255-cp-mtk-hostapd-handle-the-case-that-legacy-STA-send-AUT.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0255-cp-mtk-hostapd-handle-the-case-that-legacy-STA-send-AUT.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0256-cp-mtk-hostapd-fix-uninitialized-channel-in-background-.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0256-cp-mtk-hostapd-fix-uninitialized-channel-in-background-.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0257-cp-mtk-hostapd-fix-DFS-bootup-radar-detection-issues.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0257-cp-mtk-hostapd-fix-DFS-bootup-radar-detection-issues.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/services/hostapd/patches/0258-cp-mtk-hostapd-parse-and-use-link_id-from-lower-layer-i.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/services/hostapd/patches/0258-cp-mtk-hostapd-parse-and-use-link_id-from-lower-layer-i.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/utils/iw/patches' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/utils/iw/patches'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/utils/iw/patches/0001-openwrt-Revert-iw-allow-specifying-CFLAGS-LIBS-exter.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/utils/iw/patches/0001-openwrt-Revert-iw-allow-specifying-CFLAGS-LIBS-exter.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/utils/iw/patches/0002-openwrt-survey-bss-rx-time.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/utils/iw/patches/0002-openwrt-survey-bss-rx-time.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/utils/iw/patches/0003-openwrt-vif-radio-mask.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/utils/iw/patches/0003-openwrt-vif-radio-mask.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/utils/iw/patches/0004-mtk-sync-nl80211.h.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/utils/iw/patches/0004-mtk-sync-nl80211.h.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/utils/iw/patches/0005-iw-support-link-id-in-set-bitrates-command.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/utils/iw/patches/0005-iw-support-link-id-in-set-bitrates-command.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/utils/iw/patches/0006-iw-add-link_id-for-offchannel-operation.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/utils/iw/patches/0006-iw-add-link_id-for-offchannel-operation.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/utils/iw/patches/0007-mtk-iw-dump-per-radio-antenna_mask.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/utils/iw/patches/0007-mtk-iw-dump-per-radio-antenna_mask.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/utils/iw/patches/0008-iw-add-radio-mask-for-scanning.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/utils/iw/patches/0008-iw-add-radio-mask-for-scanning.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./package/network/utils/iw/patches/0009-mtk-iw-support-per-radio-txpower-setting.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./package/network/utils/iw/patches/0009-mtk-iw-support-per-radio-txpower-setting.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./target/linux/mediatek/base-files/sbin' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./target/linux/mediatek/base-files/sbin'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./target/linux/mediatek/base-files/sbin/mt76_sns_dump.sh' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./target/linux/mediatek/base-files/sbin/mt76_sns_dump.sh'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./target/linux/mediatek/base-files/sbin/rsno-off.sh' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./target/linux/mediatek/base-files/sbin/rsno-off.sh'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./target/linux/mediatek/patches-6.6/999-3000-netfilter-add-bridging-support-to-xt_FLOWOFFLOAD.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./target/linux/mediatek/patches-6.6/999-3000-netfilter-add-bridging-support-to-xt_FLOWOFFLOAD.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./target/linux/mediatek/patches-6.6/999-3001-net-ethernet-mtk_ppe-change-to-internal-ppe-debugfs.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./target/linux/mediatek/patches-6.6/999-3001-net-ethernet-mtk_ppe-change-to-internal-ppe-debugfs.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./target/linux/mediatek/patches-6.6/999-3002-net-ethernet-mtk_ppe-keep-sp-in-the-info1.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./target/linux/mediatek/patches-6.6/999-3002-net-ethernet-mtk_ppe-keep-sp-in-the-info1.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./target/linux/mediatek/patches-6.6/999-3003-net-ethernet-mtk_ppe-change-to-internal-QoS-mode.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./target/linux/mediatek/patches-6.6/999-3003-net-ethernet-mtk_ppe-change-to-internal-QoS-mode.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./target/linux/mediatek/patches-6.6/999-3004-netfilter-add-DSCP-learning-flow-to-xt_FLOWOFFLOAD.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./target/linux/mediatek/patches-6.6/999-3004-netfilter-add-DSCP-learning-flow-to-xt_FLOWOFFLOAD.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./target/linux/mediatek/patches-6.6/999-3005-netfilter-add-DEV_PATH_MTK_WDMA-path-to-xt_FLOWOFFLO.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./target/linux/mediatek/patches-6.6/999-3005-netfilter-add-DEV_PATH_MTK_WDMA-path-to-xt_FLOWOFFLO.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./target/linux/mediatek/patches-6.6/999-3006-netfilter-add-ftnetlink-support.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./target/linux/mediatek/patches-6.6/999-3006-netfilter-add-ftnetlink-support.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./target/linux/mediatek/patches-6.6/999-3007-net-ethernet-mtk_ppe-add-roaming-handler.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./target/linux/mediatek/patches-6.6/999-3007-net-ethernet-mtk_ppe-add-roaming-handler.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./target/linux/mediatek/patches-6.6/999-3008-net-ethernet-mtk_ppe-enable-CS0_PIPE-and-SRH_CACHE_F.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./target/linux/mediatek/patches-6.6/999-3008-net-ethernet-mtk_ppe-enable-CS0_PIPE-and-SRH_CACHE_F.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./target/linux/mediatek/patches-6.6/999-3009-net-ethernet-mtk_ppe-fix-typo-for-enabling-MIB-cache.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./target/linux/mediatek/patches-6.6/999-3009-net-ethernet-mtk_ppe-fix-typo-for-enabling-MIB-cache.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./target/linux/mediatek/patches-6.6/999-3010-net-ethernet-mtk_ppe-dispatch-short-packets-a-high-p.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./target/linux/mediatek/patches-6.6/999-3010-net-ethernet-mtk_ppe-dispatch-short-packets-a-high-p.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./target/linux/mediatek/patches-6.6/999-3011-net-ethernet-mtk_ppe-change-TCP-UDP-aging-out-time.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./target/linux/mediatek/patches-6.6/999-3011-net-ethernet-mtk_ppe-change-TCP-UDP-aging-out-time.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./target/linux/mediatek/patches-6.6/999-3012-net-ethernet-mtk_ppe-delete-ib2-mcast-bit-from-ppe-e.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./target/linux/mediatek/patches-6.6/999-3012-net-ethernet-mtk_ppe-delete-ib2-mcast-bit-from-ppe-e.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./target/linux/mediatek/patches-6.6/999-3013-net-ethernet-mtk_ppe-add-PPE-cache-preserved-line-lo.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./target/linux/mediatek/patches-6.6/999-3013-net-ethernet-mtk_ppe-add-PPE-cache-preserved-line-lo.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./target/linux/mediatek/patches-6.6/999-3014-netfilter-add-bridging-support-to-the-nft_flow_offload.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./target/linux/mediatek/patches-6.6/999-3014-netfilter-add-bridging-support-to-the-nft_flow_offload.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./target/linux/mediatek/patches-6.6/999-3015-netfilter-add-DEV_PATH_MTK_WDMA-path-to-nft_flow_offload.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./target/linux/mediatek/patches-6.6/999-3015-netfilter-add-DEV_PATH_MTK_WDMA-path-to-nft_flow_offload.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./target/linux/mediatek/patches-6.6/999-3016-netfilter-add-DSCP-learning-flow-to-nft_flow_offload.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./target/linux/mediatek/patches-6.6/999-3016-netfilter-add-DSCP-learning-flow-to-nft_flow_offload.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./target/linux/mediatek/patches-6.6/999-3017-netfilter-fix-memory-leak-issue-for-the-xt_FLOWOFFLOAD.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./target/linux/mediatek/patches-6.6/999-3017-netfilter-fix-memory-leak-issue-for-the-xt_FLOWOFFLOAD.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./target/linux/mediatek/patches-6.6/999-3018-netfilter-fix-memory-leak-issue-for-the-nft_flow_offload.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./target/linux/mediatek/patches-6.6/999-3018-netfilter-fix-memory-leak-issue-for-the-nft_flow_offload.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./target/linux/mediatek/patches-6.6/999-3019-net-ethernet-mtk_ppe-add-adaptive-PPPQ-mode.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./target/linux/mediatek/patches-6.6/999-3019-net-ethernet-mtk_ppe-add-adaptive-PPPQ-mode.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./target/linux/mediatek/patches-6.6/999-3020-flow-offload-add-mtkhnat-macvlan-support.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./target/linux/mediatek/patches-6.6/999-3020-flow-offload-add-mtkhnat-macvlan-support.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./target/linux/mediatek/patches-6.6/999-3021-net-ethernet-mtk_ppe-add-tport_idx-for-QoS-on-MT7988.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./target/linux/mediatek/patches-6.6/999-3021-net-ethernet-mtk_ppe-add-tport_idx-for-QoS-on-MT7988.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./target/linux/mediatek/patches-6.6/999-3022-net-ethernet-mtk_ppe-add-keep-dscp-toggle.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./target/linux/mediatek/patches-6.6/999-3022-net-ethernet-mtk_ppe-add-keep-dscp-toggle.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./target/linux/mediatek/patches-6.6/999-3023-flow-offload-add-mxl862-switch-dsa-tag-8021q-support.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./target/linux/mediatek/patches-6.6/999-3023-flow-offload-add-mxl862-switch-dsa-tag-8021q-support.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./target/linux/mediatek/patches-6.6/999-3024-net-ethernet-mtk_ppe-support-multiple-dsa-switch-PPPQ.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./target/linux/mediatek/patches-6.6/999-3024-net-ethernet-mtk_ppe-support-multiple-dsa-switch-PPPQ.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./target/linux/mediatek/patches-6.6/999-3025-net-ethernet-mtk_eth_soc-fix-mtk_eth_offload_init-memory-leak.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./target/linux/mediatek/patches-6.6/999-3025-net-ethernet-mtk_eth_soc-fix-mtk_eth_offload_init-memory-leak.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./target/linux/mediatek/patches-6.6/999-3026-nft_flow_offload-add-macvlan-support.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./target/linux/mediatek/patches-6.6/999-3026-nft_flow_offload-add-macvlan-support.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./target/linux/mediatek/patches-6.6/999-3051-fix-SER-case-call-trace-due-to-double-free-hwrro-buf.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./target/linux/mediatek/patches-6.6/999-3051-fix-SER-case-call-trace-due-to-double-free-hwrro-buf.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./target/linux/mediatek/patches-6.6/999-3052-refactor-mtk_wed_assgin-not-base-on-pci-domain.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./target/linux/mediatek/patches-6.6/999-3052-refactor-mtk_wed_assgin-not-base-on-pci-domain.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./target/linux/mediatek/patches-6.6/999-3053-fix-wdma-rx-hang-on-wed1-after-SER.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./target/linux/mediatek/patches-6.6/999-3053-fix-wdma-rx-hang-on-wed1-after-SER.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./target/linux/mediatek/patches-6.6/999-3054-Fix-reinsert-wifi-module-cause-memory-leak-issue.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./target/linux/mediatek/patches-6.6/999-3054-Fix-reinsert-wifi-module-cause-memory-leak-issue.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./target/linux/mediatek/patches-6.6/999-3055-Fix-Eagle-mlo-tx-T.P-too-low-issue.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./target/linux/mediatek/patches-6.6/999-3055-Fix-Eagle-mlo-tx-T.P-too-low-issue.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./target/linux/mediatek/patches-6.6/999-3056-dts-88d-option-type-2-support.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./target/linux/mediatek/patches-6.6/999-3056-dts-88d-option-type-2-support.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./target/linux/mediatek/patches-6.6/999-3057-mtk-wed-add-hwpath-wmm-support.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./target/linux/mediatek/patches-6.6/999-3057-mtk-wed-add-hwpath-wmm-support.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./target/linux/mediatek/patches-6.6/999-3058-extended-wed-debugfs.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./target/linux/mediatek/patches-6.6/999-3058-extended-wed-debugfs.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./target/linux/mediatek/patches-6.6/999-3059-Refactor-RRO_RX_D_DRV-init-flow.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./target/linux/mediatek/patches-6.6/999-3059-Refactor-RRO_RX_D_DRV-init-flow.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./target/linux/mediatek/patches-6.6/999-3060-add-mt7987-hwpath-support.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./target/linux/mediatek/patches-6.6/999-3060-add-mt7987-hwpath-support.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./target/linux/mediatek/patches-6.6/999-3061-net-ethernet-mtk_wed-add-ppe-drop.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./target/linux/mediatek/patches-6.6/999-3061-net-ethernet-mtk_wed-add-ppe-drop.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./target/linux/mediatek/patches-6.6/999-3062-dts-mt7987-wed-changes.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./target/linux/mediatek/patches-6.6/999-3062-dts-mt7987-wed-changes.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./target/linux/mediatek/patches-6.6/999-3063-net-ethernet-mtk_wed-add-WDMA-disable-flow-to-WiFi-L.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./target/linux/mediatek/patches-6.6/999-3063-net-ethernet-mtk_wed-add-WDMA-disable-flow-to-WiFi-L.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./target/linux/mediatek/patches-6.6/999-3064-refactor-mtk_wed_irq_get-to-avoid-wed-status-false-a.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./target/linux/mediatek/patches-6.6/999-3064-refactor-mtk_wed_irq_get-to-avoid-wed-status-false-a.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./target/linux/mediatek/patches-6.6/999-3065-Refactor-wed-amsdu-init-value.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./target/linux/mediatek/patches-6.6/999-3065-Refactor-wed-amsdu-init-value.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./target/linux/mediatek/patches-6.6/999-3066-refactor-wdma-init-flow-to-avoid-double-init.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./target/linux/mediatek/patches-6.6/999-3066-refactor-wdma-init-flow-to-avoid-double-init.patch'
-'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/mtkfeeds/autobuild/unified/filogic/mac80211/24.10/files/./target/linux/mediatek/patches-6.6/999-3067-add-wedv3-support-RROQM-bypass-WO.patch' -> '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/./target/linux/mediatek/patches-6.6/999-3067-add-wedv3-support-RROQM-bypass-WO.patch'
-+ rm -f target/linux/mediatek/patches-6.6/999-wed-06-dts-88d-option-type-2-support.patch
-+ for dts_p in 999-2001-arm64-dts-mt7988-aqr-10gphy-disable-eee.patch 999-2002-arm64-dts-mt7988-increase-mdc-for-aqr-10gphy.patch 999-2003-arm64-dts-mt7988-use-software-reset-for-aqr-10gphy.patch 999-2004-arm64-dts-mt7988-fix-typo-for-the-LAN-and-WAN-MAC-address.patch 999-2005-arm64-dts-mt7988-add-cpufreq-cooling-device.patch 999-2006-arm64-dts-mt7988-add-pcie-wifi-reset-support.patch 999-2138-dts-add-zts8232.patch 999-3056-dts-88d-option-type-2-support.patch
-+ rm -f target/linux/mediatek/patches-6.6/999-2001-arm64-dts-mt7988-aqr-10gphy-disable-eee.patch
-+ for dts_p in 999-2001-arm64-dts-mt7988-aqr-10gphy-disable-eee.patch 999-2002-arm64-dts-mt7988-increase-mdc-for-aqr-10gphy.patch 999-2003-arm64-dts-mt7988-use-software-reset-for-aqr-10gphy.patch 999-2004-arm64-dts-mt7988-fix-typo-for-the-LAN-and-WAN-MAC-address.patch 999-2005-arm64-dts-mt7988-add-cpufreq-cooling-device.patch 999-2006-arm64-dts-mt7988-add-pcie-wifi-reset-support.patch 999-2138-dts-add-zts8232.patch 999-3056-dts-88d-option-type-2-support.patch
-+ rm -f target/linux/mediatek/patches-6.6/999-2002-arm64-dts-mt7988-increase-mdc-for-aqr-10gphy.patch
-+ for dts_p in 999-2001-arm64-dts-mt7988-aqr-10gphy-disable-eee.patch 999-2002-arm64-dts-mt7988-increase-mdc-for-aqr-10gphy.patch 999-2003-arm64-dts-mt7988-use-software-reset-for-aqr-10gphy.patch 999-2004-arm64-dts-mt7988-fix-typo-for-the-LAN-and-WAN-MAC-address.patch 999-2005-arm64-dts-mt7988-add-cpufreq-cooling-device.patch 999-2006-arm64-dts-mt7988-add-pcie-wifi-reset-support.patch 999-2138-dts-add-zts8232.patch 999-3056-dts-88d-option-type-2-support.patch
-+ rm -f target/linux/mediatek/patches-6.6/999-2003-arm64-dts-mt7988-use-software-reset-for-aqr-10gphy.patch
-+ for dts_p in 999-2001-arm64-dts-mt7988-aqr-10gphy-disable-eee.patch 999-2002-arm64-dts-mt7988-increase-mdc-for-aqr-10gphy.patch 999-2003-arm64-dts-mt7988-use-software-reset-for-aqr-10gphy.patch 999-2004-arm64-dts-mt7988-fix-typo-for-the-LAN-and-WAN-MAC-address.patch 999-2005-arm64-dts-mt7988-add-cpufreq-cooling-device.patch 999-2006-arm64-dts-mt7988-add-pcie-wifi-reset-support.patch 999-2138-dts-add-zts8232.patch 999-3056-dts-88d-option-type-2-support.patch
-+ rm -f target/linux/mediatek/patches-6.6/999-2004-arm64-dts-mt7988-fix-typo-for-the-LAN-and-WAN-MAC-address.patch
-+ for dts_p in 999-2001-arm64-dts-mt7988-aqr-10gphy-disable-eee.patch 999-2002-arm64-dts-mt7988-increase-mdc-for-aqr-10gphy.patch 999-2003-arm64-dts-mt7988-use-software-reset-for-aqr-10gphy.patch 999-2004-arm64-dts-mt7988-fix-typo-for-the-LAN-and-WAN-MAC-address.patch 999-2005-arm64-dts-mt7988-add-cpufreq-cooling-device.patch 999-2006-arm64-dts-mt7988-add-pcie-wifi-reset-support.patch 999-2138-dts-add-zts8232.patch 999-3056-dts-88d-option-type-2-support.patch
-+ rm -f target/linux/mediatek/patches-6.6/999-2005-arm64-dts-mt7988-add-cpufreq-cooling-device.patch
-+ for dts_p in 999-2001-arm64-dts-mt7988-aqr-10gphy-disable-eee.patch 999-2002-arm64-dts-mt7988-increase-mdc-for-aqr-10gphy.patch 999-2003-arm64-dts-mt7988-use-software-reset-for-aqr-10gphy.patch 999-2004-arm64-dts-mt7988-fix-typo-for-the-LAN-and-WAN-MAC-address.patch 999-2005-arm64-dts-mt7988-add-cpufreq-cooling-device.patch 999-2006-arm64-dts-mt7988-add-pcie-wifi-reset-support.patch 999-2138-dts-add-zts8232.patch 999-3056-dts-88d-option-type-2-support.patch
-+ rm -f target/linux/mediatek/patches-6.6/999-2006-arm64-dts-mt7988-add-pcie-wifi-reset-support.patch
-+ for dts_p in 999-2001-arm64-dts-mt7988-aqr-10gphy-disable-eee.patch 999-2002-arm64-dts-mt7988-increase-mdc-for-aqr-10gphy.patch 999-2003-arm64-dts-mt7988-use-software-reset-for-aqr-10gphy.patch 999-2004-arm64-dts-mt7988-fix-typo-for-the-LAN-and-WAN-MAC-address.patch 999-2005-arm64-dts-mt7988-add-cpufreq-cooling-device.patch 999-2006-arm64-dts-mt7988-add-pcie-wifi-reset-support.patch 999-2138-dts-add-zts8232.patch 999-3056-dts-88d-option-type-2-support.patch
-+ rm -f target/linux/mediatek/patches-6.6/999-2138-dts-add-zts8232.patch
-+ for dts_p in 999-2001-arm64-dts-mt7988-aqr-10gphy-disable-eee.patch 999-2002-arm64-dts-mt7988-increase-mdc-for-aqr-10gphy.patch 999-2003-arm64-dts-mt7988-use-software-reset-for-aqr-10gphy.patch 999-2004-arm64-dts-mt7988-fix-typo-for-the-LAN-and-WAN-MAC-address.patch 999-2005-arm64-dts-mt7988-add-cpufreq-cooling-device.patch 999-2006-arm64-dts-mt7988-add-pcie-wifi-reset-support.patch 999-2138-dts-add-zts8232.patch 999-3056-dts-88d-option-type-2-support.patch
-+ rm -f target/linux/mediatek/patches-6.6/999-3056-dts-88d-option-type-2-support.patch
-+ rm -f target/linux/mediatek/patches-6.6/999-2773-net-ethernet-mtk_eth_soc-add-dynamic-rx-buffer-adjustment-support.patch
-+ echo '===== [6/7] integrate PA317M ====='
-===== [6/7] integrate PA317M =====
-+ cp -f /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/device/dts/mt7981b-jcg-pa317m.dts target/linux/mediatek/dts/
-+ grep -q Device/jcg_pa317m target/linux/mediatek/image/filogic.mk
-+ '[' -f /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/device/filogic.mk.fragment.2410 ']'
-+ cat /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/device/filogic.mk.fragment.2410
-+ python3 - /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt
-  File "<stdin>", line 1
-    	p = 'target/linux/mediatek/filogic/base-files/etc/board.d/02_network'
-    ^
-IndentationError: unexpected indent
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libopenssl' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libjson-c' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libpcre2' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libopenssl' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libuuid' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libopenssl' found
+WARNING: No feed for package 'libunistring' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+Installing package 'libosip2' from telephony
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'librt' found
+Installing package 'miax' from telephony
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libpthread' found
+Installing package 'pcapsipdump' from telephony
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libstdcpp' found
+WARNING: No feed for package 'libbsd' found
+WARNING: No feed for package 'libpcap' found
+Installing package 'rtpengine' from telephony
+WARNING: No feed for source package 'gperf' found
+WARNING: No feed for package 'kmod-crypto-aead' found
+WARNING: No feed for package 'kmod-crypto-hash' found
+WARNING: No feed for package 'kmod-ipt-core' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libevent2' found
+WARNING: No feed for package 'libevent2-pthreads' found
+WARNING: No feed for package 'libip4tc' found
+WARNING: No feed for package 'libopenssl' found
+WARNING: No feed for package 'libpcap' found
+WARNING: No feed for package 'libpcre2' found
+WARNING: No feed for package 'zlib' found
+WARNING: No feed for package 'libip6tc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libxtables' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libevent2' found
+WARNING: No feed for package 'libevent2-pthreads' found
+WARNING: No feed for package 'libip4tc' found
+WARNING: No feed for package 'libopenssl' found
+WARNING: No feed for package 'libpcap' found
+WARNING: No feed for package 'libpcre2' found
+WARNING: No feed for package 'zlib' found
+WARNING: No feed for package 'libip6tc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libopenssl' found
+Installing package 'rtpproxy' from telephony
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libatomic' found
+WARNING: No feed for package 'libpthread' found
+WARNING: No feed for package 'librt' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+Installing package 'sipgrep' from telephony
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libpcap' found
+WARNING: No feed for package 'libpcre2' found
+Installing package 'sipp' from telephony
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libstdcpp' found
+WARNING: No feed for package 'libncurses' found
+WARNING: No feed for package 'libpcap' found
+WARNING: No feed for package 'libpthread' found
+Installing package 'siproxd' from telephony
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libltdl' found
+WARNING: No feed for package 'libpthread' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+Installing package 'sngrep' from telephony
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libncursesw' found
+WARNING: No feed for package 'libopenssl' found
+WARNING: No feed for package 'libpcap' found
+WARNING: No feed for package 'libpcre2' found
+WARNING: No feed for package 'zlib' found
+Installing package 'yate' from telephony
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libpthread' found
+WARNING: No feed for package 'libstdcpp' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libopenssl' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'libc' found
+WARNING: No feed for package 'zlib' found
++ echo '===== setup done ====='
+===== setup done =====
