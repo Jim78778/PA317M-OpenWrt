@@ -79,6 +79,8 @@ jobs:
           cp "$GITHUB_WORKSPACE/configs/pa317m-2410.seed" .config
           make defconfig
           grep -E "CONFIG_TARGET_mediatek_filogic_DEVICE_jcg_pa317m|CONFIG_PACKAGE_kmod-mediatek_hnat|CONFIG_PACKAGE_luci=|CONFIG_PACKAGE_kmod-phy-airoha-en8811h|CONFIG_PACKAGE_wpad-openssl" .config || true
+          # 把关键配置落到仓库（step log 需 JS 抓不到，只能靠提交进仓库的文件回读）
+          grep -E "CONFIG_PACKAGE_kmod|CONFIG_TARGET_mediatek|CONFIG_MEDIATEK|CONFIG_AIROHA|CONFIG_NET_MEDIATEK|CONFIG_LINUX_" .config > "$GITHUB_WORKSPACE/config2410-filtered.txt" || true
           # 硬校验：设备 profile / HNAT kmod / EN8811H 驱动缺一个就停，别白等一小时编译
           # 注意：kmod 包在 .config 里是 =m（tristate），只有 bool 型才是 =y
           if ! grep -qx "CONFIG_TARGET_mediatek_filogic_DEVICE_jcg_pa317m=y" .config; then
@@ -133,13 +135,18 @@ jobs:
           mkdir -p logs
           if [ -s openwrt/build2410.log ]; then
             tail -n 800 openwrt/build2410.log > logs/build-fail-2410.log
-          elif [ -s setup2410.log ]; then
-            tail -n 300 setup2410.log > logs/setup2410-fail.log
+          fi
+          if [ -s setup2410.log ]; then
+            tail -n 200 setup2410.log > logs/setup2410-fail.log
+          fi
+          if [ -s config2410-filtered.txt ]; then
+            cp config2410-filtered.txt logs/configure2410-filtered.log
           fi
           ls -l logs || true
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add logs/build-fail-2410.log logs/setup2410-fail.log 2>/dev/null || git add logs
+          git pull --rebase --autostash || true
+          git add logs
           git commit -m "ci: 2410 failure log for run ${{ github.run_number }}" || echo "no change"
           git push || true
 
