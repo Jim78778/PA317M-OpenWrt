@@ -1,15 +1,19 @@
 #!/usr/bin/env bash
 # 归一化内核 Kconfig：把所有 (NEW) 符号取默认值后，回写到 target config 源头
-#   target/linux/mediatek/filogic/config-6.12
+#   target/linux/mediatek/filogic/config-6.6 / config-6.12
 # 原因：OpenWrt 每次 build 都会用 kconfig.pl 重新合成 $LINUX_DIR/.config.set，
 #       直接改 $LINUX_DIR/.config 会被覆盖；只有 target config 文件是权威来源。
-# 同时强制开启 MTK 硬件加速（HNAT / NETSYS V2），因为这两个符号是无 default 的 tristate。
+# HNAT_MODE=builtin（默认，25.12 patch 方案）：强制 NET_MEDIATEK_HNAT=y
+# HNAT_MODE=kmod（24.10）：HNAT 由 KernelPackage/mediatek_hnat 自动写 =m，不覆盖
 set -euo pipefail
 
 OWRT="${1:?usage: $0 <openwrt-dir>}"
 cd "$OWRT"
 
-KCFG="target/linux/mediatek/filogic/config-6.12"
+# 内核版本自动探测（24.10=config-6.6 / 25.12=config-6.12）
+KCFG="$(ls target/linux/mediatek/filogic/config-6.* 2>/dev/null | head -1)"
+HNAT_MODE="${HNAT_MODE:-builtin}"
+echo "KCFG=$KCFG HNAT_MODE=$HNAT_MODE"
 [ -f "$KCFG" ] || { echo "FATAL: $KCFG not found" >&2; exit 1; }
 
 # 1) 解包 + 打补丁，让内核源码与 Kconfig 落到 build_dir
@@ -43,7 +47,7 @@ fi
 
 # 4) 把「归一化后新增的符号」按 kconfig 格式追加到 target config 源头
 python3 - "$LINUX_DIR/.config.set" "$LINUX_DIR/.config" "$KCFG" <<'PY'
-import re, sys
+import os, re, sys
 old_p, new_p, kcfg_p = sys.argv[1:4]
 
 def parse(path):
@@ -59,12 +63,14 @@ old = parse(old_p)
 new = parse(new_p)
 existing = parse(kcfg_p)
 
-# 强制开启的硬件加速符号（无 default 的 tristate，olddefconfig 会给 n）
-FORCE = {
+# 无 default 的 tristate，olddefconfig 会给 n
+_NETSYS = {
     'MEDIATEK_NETSYS_V2': 'CONFIG_MEDIATEK_NETSYS_V2=y',
-    'NET_MEDIATEK_HNAT': 'CONFIG_NET_MEDIATEK_HNAT=y',
     'MEDIATEK_NETSYS_V3': '# CONFIG_MEDIATEK_NETSYS_V3 is not set',
 }
+FORCE = dict(_NETSYS)
+if os.environ.get('HNAT_MODE', 'builtin') == 'builtin':
+    FORCE['NET_MEDIATEK_HNAT'] = 'CONFIG_NET_MEDIATEK_HNAT=y'
 
 added = []
 for sym, line in new.items():
