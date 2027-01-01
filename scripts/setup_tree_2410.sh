@@ -110,7 +110,7 @@ echo "===== [4/7] remove_list ====="
 if [ -f "$MAC/remove_list.txt" ]; then
 	while IFS= read -r rel; do
 		[ -n "$rel" ] || continue
-		case "$rel" in \#*) continue ;; esac
+		case "$rel" in \#*) continue ;;
 		if [ -e "$rel" ]; then
 			echo "rm -rf $rel"
 			rm -rf "$rel"
@@ -159,6 +159,20 @@ rm -f target/linux/mediatek/patches-6.6/999-2779-net-phy-add-aeonsemi-as21xxx-su
 # 补丁按 vendor 内核 mtk_ppe.h 349 行上下文编写，6.6.104 主线顺序对不上，Hunk #1 FAILED。
 # 已核对：roaming_* 符号仅被本补丁自身引用，HNAT 核心 2745 不依赖；剔除安全。
 rm -f target/linux/mediatek/patches-6.6/999-3007-net-ethernet-mtk_ppe-add-roaming-handler.patch
+
+# 3014/3016/3018 nft_flow_offload 桥接/DSCP/内存泄漏组：3014 把 nft_dev_fill_forward_path
+# 签名改成 net_device_path_ctx 新 API，并把路由/桥接两条路径拆成 nft_flow_route_routing /
+# nft_flow_route_bridging，按较新内核（vendor/6.12 风格）结构编写。6.6.104 主线
+# nft_flow_offload.c 仍是旧 API（dev_fill_forward_path、nft_flow_route 旧名），
+# DEV_PATH_BR_VLAN_UNTAG 也在 BRIDGE 的 vlan_mode 内层 switch，Hunk #6 结构不符 FAILED，
+# 非偏移可修。3016 调用 3014 新增的 nft_flow_offload_is_bridging / nft_flow_route_bridging；
+# 3018 基于 3014 拆分后的 nft_flow_route_routing 与新签名 nft_dev_forward_path(pkt,...)，
+# 不剔必 FAILED。三者全为 nft 侧 static 内部函数，HNAT 核心 2745 与 xt 侧(3000/3004/3017)
+# 均不引用；剔除后路由流量 nft offload 仍走主线，桥接流量不做 nft 软件卸载，MTK 硬件 HNAT
+# 走 mtk_eth_soc 层不受影响。
+rm -f target/linux/mediatek/patches-6.6/999-3014-netfilter-add-bridging-support-to-the-nft_flow_offload.patch
+rm -f target/linux/mediatek/patches-6.6/999-3016-netfilter-add-DSCP-learning-flow-to-nft_flow_offload.patch
+rm -f target/linux/mediatek/patches-6.6/999-3018-netfilter-fix-memory-leak-issue-for-the-nft_flow_offload.patch
 
 # ---------- 6. PA317M device integration ----------
 echo "===== [6/7] integrate PA317M ====="
