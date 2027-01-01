@@ -113,8 +113,8 @@ Hunk #1 succeeded at 2519 (offset 39 lines).
 Hunk #2 succeeded at 5027 (offset 40 lines).
 patching file drivers/usb/core/otg_productlist.h
 patching file drivers/usb/host/xhci-mtk.c
-touch /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.6.104/.prepared_8aa5ad6745909a86eb7e1a50a9af1097
+touch /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.6.104/.prepared_ebf68c54397e0c2d13e1ead9a7286def
 make[3]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek'
 make[2]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux'
-time: target/linux/prepare#6.11#6.33#7.31
+time: target/linux/prepare#9.60#5.61#9.16
 make[1]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt'
