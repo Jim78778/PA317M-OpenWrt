@@ -1,28 +1,3 @@
-  HDRINST usr/include/linux/perf_event.h
-  HDRINST usr/include/linux/uhid.h
-  HDRINST usr/include/linux/shm.h
-  HDRINST usr/include/linux/efs_fs_sb.h
-  HDRINST usr/include/linux/wireguard.h
-  HDRINST usr/include/linux/rpl_iptunnel.h
-  HDRINST usr/include/linux/nsfs.h
-  HDRINST usr/include/linux/netfilter_arp.h
-  HDRINST usr/include/linux/mii.h
-  HDRINST usr/include/linux/target_core_user.h
-  HDRINST usr/include/linux/lp.h
-  HDRINST usr/include/linux/psci.h
-  HDRINST usr/include/linux/if_tunnel.h
-  HDRINST usr/include/linux/wireless.h
-  HDRINST usr/include/linux/virtio_types.h
-  HDRINST usr/include/linux/hidraw.h
-  HDRINST usr/include/linux/netfilter/xt_nfacct.h
-  HDRINST usr/include/linux/netfilter/x_tables.h
-  HDRINST usr/include/linux/netfilter/xt_comment.h
-  HDRINST usr/include/linux/netfilter/xt_limit.h
-  HDRINST usr/include/linux/netfilter/xt_NFLOG.h
-  HDRINST usr/include/linux/netfilter/xt_CHECKSUM.h
-  HDRINST usr/include/linux/netfilter/xt_hashlimit.h
-  HDRINST usr/include/linux/netfilter/xt_NFQUEUE.h
-  HDRINST usr/include/linux/netfilter/nfnetlink_acct.h
   HDRINST usr/include/linux/netfilter/xt_realm.h
   HDRINST usr/include/linux/netfilter/xt_state.h
   HDRINST usr/include/linux/netfilter/xt_mark.h
@@ -781,7 +756,32 @@ PHY Device support and infrastructure (PHYLIB) [Y/?] y
   Airoha EN8801SC Gigabit PHY (AIROHA_EN8801SC_PHY) [Y/n/m/?] y
   Airoha AN8855 Internal Gigabit PHY (AIR_AN8855_PHY) [Y/n/m/?] y
   Airoha EN8811H 2.5 Gigabit PHY (AIR_EN8811H_PHY) [M/n/y/?] m
-    EN8811H debugfs support (AIR_EN8811H_PHY_DEBUGFS) [N/y/?] (NEW) make[8]: *** [scripts/kconfig/Makefile:77: syncconfig] Error 1
+    EN8811H debugfs support (AIR_EN8811H_PHY_DEBUGFS) [N/y/?] n
+  AMD and Altima PHYs (AMD_PHY) [N/m/y/?] n
+  Analog Devices Industrial Ethernet PHYs (ADIN_PHY) [N/m/y/?] n
+  Analog Devices Industrial Ethernet T1L PHYs (ADIN1100_PHY) [N/m/y/?] n
+  Aquantia PHYs (AQUANTIA_PHY) [M/n/y/?] m
+  Asix PHYs (AX88796B_PHY) [N/m/y/?] n
+  Broadcom 54XX PHYs (BROADCOM_PHY) [N/m/y/?] n
+  Broadcom BCM54140 PHY (BCM54140_PHY) [N/m/y/?] n
+  Broadcom 7xxx SOCs internal PHYs (BCM7XXX_PHY) [N/m/y/?] n
+  Broadcom BCM84881 PHY (BCM84881_PHY) [N/m/y/?] n
+  Broadcom BCM8706 and BCM8727 PHYs (BCM87XX_PHY) [N/m/y/?] n
+  Cicada PHYs (CICADA_PHY) [N/m/y/?] n
+  Cortina EDC CDR 10G Ethernet PHY (CORTINA_PHY) [N/m/y/?] n
+  Davicom PHYs (DAVICOM_PHY) [N/m/y/?] n
+  ICPlus PHYs (ICPLUS_PHY) [Y/n/m/?] y
+  Intel LXT PHYs (LXT_PHY) [N/m/y/?] n
+  Intel XWAY PHYs (INTEL_XWAY_PHY) [N/m/y/?] n
+  LSI ET1011C PHY (LSI_ET1011C_PHY) [N/m/y/?] n
+  Marvell Alaska PHYs (MARVELL_PHY) [N/m/y/?] n
+  Marvell Alaska 10Gbit PHYs (MARVELL_10G_PHY) [N/m/y/?] n
+  Marvell 88Q2XXX PHY (MARVELL_88Q2XXX_PHY) [N/m/y/?] n
+  Marvell 88X2222 PHY (MARVELL_88X2222_PHY) [N/m/y/?] n
+  Maxlinear Ethernet PHYs (MAXLINEAR_GPHY) [Y/n/m/?] y
+  MediaTek Gigabit Ethernet PHYs (MEDIATEK_GE_PHY) [Y/n/m/?] y
+  MediaTek SoC Ethernet PHYs (MEDIATEK_GE_SOC_PHY) [Y/n/m/?] y
+  MediaTek 2.5Gb Ethernet PHYs (MEDIATEK_2P5GE_PHY) [N/m/y/?] (NEW) make[8]: *** [scripts/kconfig/Makefile:77: syncconfig] Error 1
 make[7]: *** [Makefile:697: syncconfig] Error 2
 /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.6.104/Makefile:775: include/config/auto.conf.cmd: No such file or directory
 make[6]: *** [/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.6.104/Makefile:798: include/config/auto.conf] Error 2
@@ -791,7 +791,7 @@ make[4]: *** [Makefile:18: /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openw
 make[4]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek'
 make[3]: *** [Makefile:12: compile] Error 2
 make[3]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux'
-time: target/linux/compile#5.50#4.47#8.51
+time: target/linux/compile#7.58#4.16#9.68
     ERROR: target/linux failed to build.
 make[2]: *** [target/Makefile:32: target/linux/compile] Error 1
 make[2]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt'
