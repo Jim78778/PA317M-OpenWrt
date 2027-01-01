@@ -41,6 +41,14 @@ apply_set() {
 #     顶层的 24.10/patches-base 只有 MTK RFB 的 DTS/镜像定义，没有 hnat。
 apply_set "$MTK/autobuild/unified/filogic/$BR/patches-base" "autobuild/unified/filogic/$BR/patches-base"
 
+# 3200 dnsmasq 2.92.2 升级补丁基于 RELEASE=5 的 2.90，而 OpenWrt v24.10.3 主干是
+# RELEASE=4：Makefile 版本 hunk（PKG_RELEASE 5->2、PKG_HASH）上下文不匹配 FAILED，
+# 但同补丁里 200-ubus_dns.patch 的旧 2.90 上下文能匹配主干，被成功覆盖成 2.92 上下文新版，
+# 最终形成"dnsmasq-2.90 源码 + 2.92 版 200 补丁"错配，prepare 阶段 200-ubus_dns.patch
+# Hunk FAILED（package/network/services/dnsmasq/compile Error 1）。dnsmasq 走主干官方
+# 2.90（0001/0002/0003/100/200 全为 2.90 上下文，官方构建本就匹配），剥离该升级补丁。
+rm -f "$MTK/$BR/patches-base/3200-package-dnsmasq-v2_92-upgrade.patch"
+
 # 1b. MTK RFB 专用（mt7988/mt7987 的 DTS、镜像定义；与 PA317M 无关，失败不影响）
 apply_set "$MTK/$BR/patches-base" "$BR/patches-base" || true
 
@@ -99,7 +107,7 @@ for p in "$MAC"/patches-base/*.patch; do
 		echo "ok   $(basename "$p")"
 	else
 		echo "WARN: $(basename "$p") failed"
-		find . -name "*.rej" -delete
+		find . -name '*.rej' -delete
 	fi
 done
 # 默认 wpad 改为 openssl 完整版
@@ -191,10 +199,12 @@ rm -f target/linux/mediatek/patches-6.6/999-3026-nft_flow_offload-add-macvlan-su
 
 # ---------- 6. PA317M device integration ----------
 echo "===== [6/7] integrate PA317M ====="
-# dtc 1.7.1 host/target 包在新版 GCC 下：fdt_overlay.c 的 sep 声明为非 const，
-# memchr 来自 const 路径被判 discarded-qualifiers，并被 dtc 自带 -Werror 升级为
-# error（hostpkg/dtc-1.7.1/.built Error 1）。补丁把 sep 置 const（endptr 保持
-# char*，strtoul 第二参要 char**），package/utils/dtc/patches 对 host 与 target 同时生效。
+# dtc 1.7.1 host/target 包在新版 GCC 下被 -Werror 升级为 error（hostpkg/dtc-1.7.1/
+# .built Error 1）：(1) fdt_overlay.c 的 sep 声明为非 const，memchr 来自 const 路径
+# 被判 discarded-qualifiers，补丁把 sep 置 const（endptr 保持 char*，strtoul 第二参要
+# char**）；(2) fdtput.c create_node 形参误标 const char* 但函数体要改写该串，去 const
+# 的 cast 又触发 -Wcast-qual，故把形参直接改成 char*。package/utils/dtc/patches 对
+# host 与 target 同时生效。
 mkdir -p package/utils/dtc/patches
 cp -f "$REPO"/device/patches/000-dtc-fdt-overlay-const-qualifier.patch package/utils/dtc/patches/
 
