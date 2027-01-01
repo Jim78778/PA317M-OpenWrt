@@ -191,6 +191,13 @@ rm -f target/linux/mediatek/patches-6.6/999-3026-nft_flow_offload-add-macvlan-su
 
 # ---------- 6. PA317M device integration ----------
 echo "===== [6/7] integrate PA317M ====="
+# dtc 1.7.1 host/target 包在新版 GCC 下：fdt_overlay.c 的 sep 声明为非 const，
+# memchr 来自 const 路径被判 discarded-qualifiers，并被 dtc 自带 -Werror 升级为
+# error（hostpkg/dtc-1.7.1/.built Error 1）。补丁把 sep 置 const（endptr 保持
+# char*，strtoul 第二参要 char**），package/utils/dtc/patches 对 host 与 target 同时生效。
+mkdir -p package/utils/dtc/patches
+cp -f "$REPO"/device/patches/000-dtc-fdt-overlay-const-qualifier.patch package/utils/dtc/patches/
+
 cp -f "$REPO"/device/dts/mt7981b-jcg-pa317m.dts target/linux/mediatek/dts/
 
 if ! grep -q "Device/jcg_pa317m" target/linux/mediatek/image/filogic.mk; then
