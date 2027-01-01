@@ -230,6 +230,15 @@ while IFS= read -r kv; do
 	sym=$(echo "$kv" | sed -E 's/^#? ?CONFIG_([A-Z0-9_]+).*/\1/')
 	grep -q "CONFIG_${sym}[ =]" "$KCFG" || echo "$kv" >> "$KCFG"
 done <<'KCFG_LIST'
+# 内置 netfilter/conntrack/flow_table（复刻官方 autobuild filogic/rules）：
+# mtk_eth 主体（mtk_ppe_offload.o）是内置进 vmlinux 的，feed 补丁在其中引用了
+# conntrack 扩展符号 __nf_ct_ext_find（3010 nf_conn_acct_find）。若 NF_CONNTRACK=m，
+# 该符号只存在于 nf_conntrack.ko 模块，内置对象链接 vmlinux 时 undefined reference。
+# 官方把 NETFILTER/INGRESS/NF_CONNTRACK/NF_FLOW_TABLE 编成内置 =y，内置主体即可直接链接。
+CONFIG_NETFILTER=y
+CONFIG_NETFILTER_INGRESS=y
+CONFIG_NF_CONNTRACK=y
+CONFIG_NF_FLOW_TABLE=y
 CONFIG_NF_FLOW_TABLE_NETLINK=y
 CONFIG_MEDIATEK_NETSYS_V2=y
 # CONFIG_MEDIATEK_NETSYS_V3 is not set
@@ -250,7 +259,7 @@ CONFIG_MEDIATEK_NETSYS_V2=y
 # CONFIG_USB_XHCI_MTK_DEBUGFS is not set
 KCFG_LIST
 echo "kernel config additions:"
-grep -E "NETSYS|NF_FLOW_TABLE_NETLINK|MXL862|AN8801|AN8811HB|2P5GE_PHY|MT7987|MT753X_GSW|AN8855_GSW|ZTS80|ZTS82|XHCI_MTK_DEBUGFS" "$KCFG" || true
+grep -E "NETSYS|NETFILTER|NF_CONNTRACK|NF_FLOW_TABLE|MXL862|AN8801|AN8811HB|2P5GE_PHY|MT7987|MT753X_GSW|AN8855_GSW|ZTS80|ZTS82|XHCI_MTK_DEBUGFS" "$KCFG" || true
 
 # ---------- 7. feeds ----------
 echo "===== [7/7] feeds update/install ====="
