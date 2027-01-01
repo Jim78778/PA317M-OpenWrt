@@ -1,3 +1,1203 @@
+	test/buildtest_c_self_test-bin-buildtest_self_test.o \
+	-lssl -lcrypto -ldl -pthread 
+/usr/bin/perl test/generate_buildtest.pl sha > test/buildtest_sha.c
+gcc  -Iinclude  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/buildtest_c_sha-bin-buildtest_sha.d.tmp -c -o test/buildtest_c_sha-bin-buildtest_sha.o test/buildtest_sha.c
+rm -f test/buildtest_c_sha
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/buildtest_c_sha \
+	test/buildtest_c_sha-bin-buildtest_sha.o \
+	-lssl -lcrypto -ldl -pthread 
+/usr/bin/perl test/generate_buildtest.pl srtp > test/buildtest_srtp.c
+gcc  -Iinclude  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/buildtest_c_srtp-bin-buildtest_srtp.d.tmp -c -o test/buildtest_c_srtp-bin-buildtest_srtp.o test/buildtest_srtp.c
+rm -f test/buildtest_c_srtp
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/buildtest_c_srtp \
+	test/buildtest_c_srtp-bin-buildtest_srtp.o \
+	-lssl -lcrypto -ldl -pthread 
+/usr/bin/perl test/generate_buildtest.pl ssl2 > test/buildtest_ssl2.c
+gcc  -Iinclude  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/buildtest_c_ssl2-bin-buildtest_ssl2.d.tmp -c -o test/buildtest_c_ssl2-bin-buildtest_ssl2.o test/buildtest_ssl2.c
+rm -f test/buildtest_c_ssl2
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/buildtest_c_ssl2 \
+	test/buildtest_c_ssl2-bin-buildtest_ssl2.o \
+	-lssl -lcrypto -ldl -pthread 
+/usr/bin/perl test/generate_buildtest.pl sslerr_legacy > test/buildtest_sslerr_legacy.c
+gcc  -Iinclude  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/buildtest_c_sslerr_legacy-bin-buildtest_sslerr_legacy.d.tmp -c -o test/buildtest_c_sslerr_legacy-bin-buildtest_sslerr_legacy.o test/buildtest_sslerr_legacy.c
+rm -f test/buildtest_c_sslerr_legacy
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/buildtest_c_sslerr_legacy \
+	test/buildtest_c_sslerr_legacy-bin-buildtest_sslerr_legacy.o \
+	-lssl -lcrypto -ldl -pthread 
+/usr/bin/perl test/generate_buildtest.pl stack > test/buildtest_stack.c
+gcc  -Iinclude  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/buildtest_c_stack-bin-buildtest_stack.d.tmp -c -o test/buildtest_c_stack-bin-buildtest_stack.o test/buildtest_stack.c
+rm -f test/buildtest_c_stack
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/buildtest_c_stack \
+	test/buildtest_c_stack-bin-buildtest_stack.o \
+	-lssl -lcrypto -ldl -pthread 
+/usr/bin/perl test/generate_buildtest.pl store > test/buildtest_store.c
+gcc  -Iinclude  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/buildtest_c_store-bin-buildtest_store.d.tmp -c -o test/buildtest_c_store-bin-buildtest_store.o test/buildtest_store.c
+rm -f test/buildtest_c_store
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/buildtest_c_store \
+	test/buildtest_c_store-bin-buildtest_store.o \
+	-lssl -lcrypto -ldl -pthread 
+/usr/bin/perl test/generate_buildtest.pl symhacks > test/buildtest_symhacks.c
+gcc  -Iinclude  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/buildtest_c_symhacks-bin-buildtest_symhacks.d.tmp -c -o test/buildtest_c_symhacks-bin-buildtest_symhacks.o test/buildtest_symhacks.c
+rm -f test/buildtest_c_symhacks
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/buildtest_c_symhacks \
+	test/buildtest_c_symhacks-bin-buildtest_symhacks.o \
+	-lssl -lcrypto -ldl -pthread 
+/usr/bin/perl test/generate_buildtest.pl tls1 > test/buildtest_tls1.c
+gcc  -Iinclude  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/buildtest_c_tls1-bin-buildtest_tls1.d.tmp -c -o test/buildtest_c_tls1-bin-buildtest_tls1.o test/buildtest_tls1.c
+rm -f test/buildtest_c_tls1
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/buildtest_c_tls1 \
+	test/buildtest_c_tls1-bin-buildtest_tls1.o \
+	-lssl -lcrypto -ldl -pthread 
+/usr/bin/perl test/generate_buildtest.pl ts > test/buildtest_ts.c
+gcc  -Iinclude  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/buildtest_c_ts-bin-buildtest_ts.d.tmp -c -o test/buildtest_c_ts-bin-buildtest_ts.o test/buildtest_ts.c
+rm -f test/buildtest_c_ts
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/buildtest_c_ts \
+	test/buildtest_c_ts-bin-buildtest_ts.o \
+	-lssl -lcrypto -ldl -pthread 
+/usr/bin/perl test/generate_buildtest.pl txt_db > test/buildtest_txt_db.c
+gcc  -Iinclude  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/buildtest_c_txt_db-bin-buildtest_txt_db.d.tmp -c -o test/buildtest_c_txt_db-bin-buildtest_txt_db.o test/buildtest_txt_db.c
+rm -f test/buildtest_c_txt_db
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/buildtest_c_txt_db \
+	test/buildtest_c_txt_db-bin-buildtest_txt_db.o \
+	-lssl -lcrypto -ldl -pthread 
+/usr/bin/perl test/generate_buildtest.pl types > test/buildtest_types.c
+gcc  -Iinclude  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/buildtest_c_types-bin-buildtest_types.d.tmp -c -o test/buildtest_c_types-bin-buildtest_types.o test/buildtest_types.c
+rm -f test/buildtest_c_types
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/buildtest_c_types \
+	test/buildtest_c_types-bin-buildtest_types.o \
+	-lssl -lcrypto -ldl -pthread 
+/usr/bin/perl test/generate_buildtest.pl whrlpool > test/buildtest_whrlpool.c
+gcc  -Iinclude  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/buildtest_c_whrlpool-bin-buildtest_whrlpool.d.tmp -c -o test/buildtest_c_whrlpool-bin-buildtest_whrlpool.o test/buildtest_whrlpool.c
+rm -f test/buildtest_c_whrlpool
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/buildtest_c_whrlpool \
+	test/buildtest_c_whrlpool-bin-buildtest_whrlpool.o \
+	-lssl -lcrypto -ldl -pthread 
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/casttest-bin-casttest.d.tmp -c -o test/casttest-bin-casttest.o test/casttest.c
+rm -f test/casttest
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/casttest \
+	test/casttest-bin-casttest.o \
+	test/libtestutil.a -lcrypto -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -I. -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/chacha_internal_test-bin-chacha_internal_test.d.tmp -c -o test/chacha_internal_test-bin-chacha_internal_test.o test/chacha_internal_test.c
+rm -f test/chacha_internal_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3  -static \
+	-o test/chacha_internal_test \
+	test/chacha_internal_test-bin-chacha_internal_test.o \
+	test/libtestutil.a libcrypto.a -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -I. -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/cipher_overhead_test-bin-cipher_overhead_test.d.tmp -c -o test/cipher_overhead_test-bin-cipher_overhead_test.o test/cipher_overhead_test.c
+rm -f test/cipher_overhead_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3  -static \
+	-o test/cipher_overhead_test \
+	test/cipher_overhead_test-bin-cipher_overhead_test.o \
+	libssl.a test/libtestutil.a libcrypto.a -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/cipherbytes_test-bin-cipherbytes_test.d.tmp -c -o test/cipherbytes_test-bin-cipherbytes_test.o test/cipherbytes_test.c
+rm -f test/cipherbytes_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/cipherbytes_test \
+	test/cipherbytes_test-bin-cipherbytes_test.o \
+	-lssl test/libtestutil.a -lcrypto -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/cipherlist_test-bin-cipherlist_test.d.tmp -c -o test/cipherlist_test-bin-cipherlist_test.o test/cipherlist_test.c
+rm -f test/cipherlist_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/cipherlist_test \
+	test/cipherlist_test-bin-cipherlist_test.o \
+	-lssl test/libtestutil.a -lcrypto -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/ciphername_test-bin-ciphername_test.d.tmp -c -o test/ciphername_test-bin-ciphername_test.o test/ciphername_test.c
+rm -f test/ciphername_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/ciphername_test \
+	test/ciphername_test-bin-ciphername_test.o \
+	-lssl test/libtestutil.a -lcrypto -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/clienthellotest-bin-clienthellotest.d.tmp -c -o test/clienthellotest-bin-clienthellotest.o test/clienthellotest.c
+rm -f test/clienthellotest
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/clienthellotest \
+	test/clienthellotest-bin-clienthellotest.o \
+	-lssl test/libtestutil.a -lcrypto -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/cmactest-bin-cmactest.d.tmp -c -o test/cmactest-bin-cmactest.o test/cmactest.c
+rm -f test/cmactest
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3  -static \
+	-o test/cmactest \
+	test/cmactest-bin-cmactest.o \
+	test/libtestutil.a libcrypto.a -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -I. -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/cmp_asn_test-bin-cmp_asn_test.d.tmp -c -o test/cmp_asn_test-bin-cmp_asn_test.o test/cmp_asn_test.c
+gcc  -I. -Iinclude -Iapps/include -I. -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/helpers/cmp_asn_test-bin-cmp_testlib.d.tmp -c -o test/helpers/cmp_asn_test-bin-cmp_testlib.o test/helpers/cmp_testlib.c
+rm -f test/cmp_asn_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3  -static \
+	-o test/cmp_asn_test \
+	test/cmp_asn_test-bin-cmp_asn_test.o \
+	test/helpers/cmp_asn_test-bin-cmp_testlib.o \
+	test/libtestutil.a libcrypto.a -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iapps -I. -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF apps/lib/cmp_client_test-bin-cmp_mock_srv.d.tmp -c -o apps/lib/cmp_client_test-bin-cmp_mock_srv.o apps/lib/cmp_mock_srv.c
+gcc  -I. -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/cmp_client_test-bin-cmp_client_test.d.tmp -c -o test/cmp_client_test-bin-cmp_client_test.o test/cmp_client_test.c
+gcc  -I. -Iinclude -Iapps/include -I. -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/helpers/cmp_client_test-bin-cmp_testlib.d.tmp -c -o test/helpers/cmp_client_test-bin-cmp_testlib.o test/helpers/cmp_testlib.c
+rm -f test/cmp_client_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3  -static \
+	-o test/cmp_client_test \
+	apps/lib/cmp_client_test-bin-cmp_mock_srv.o \
+	test/cmp_client_test-bin-cmp_client_test.o \
+	test/helpers/cmp_client_test-bin-cmp_testlib.o \
+	test/libtestutil.a libcrypto.a -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -I. -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/cmp_ctx_test-bin-cmp_ctx_test.d.tmp -c -o test/cmp_ctx_test-bin-cmp_ctx_test.o test/cmp_ctx_test.c
+gcc  -I. -Iinclude -Iapps/include -I. -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/helpers/cmp_ctx_test-bin-cmp_testlib.d.tmp -c -o test/helpers/cmp_ctx_test-bin-cmp_testlib.o test/helpers/cmp_testlib.c
+rm -f test/cmp_ctx_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3  -static \
+	-o test/cmp_ctx_test \
+	test/cmp_ctx_test-bin-cmp_ctx_test.o \
+	test/helpers/cmp_ctx_test-bin-cmp_testlib.o \
+	test/libtestutil.a libcrypto.a -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -I. -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/cmp_hdr_test-bin-cmp_hdr_test.d.tmp -c -o test/cmp_hdr_test-bin-cmp_hdr_test.o test/cmp_hdr_test.c
+gcc  -I. -Iinclude -Iapps/include -I. -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/helpers/cmp_hdr_test-bin-cmp_testlib.d.tmp -c -o test/helpers/cmp_hdr_test-bin-cmp_testlib.o test/helpers/cmp_testlib.c
+rm -f test/cmp_hdr_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3  -static \
+	-o test/cmp_hdr_test \
+	test/cmp_hdr_test-bin-cmp_hdr_test.o \
+	test/helpers/cmp_hdr_test-bin-cmp_testlib.o \
+	test/libtestutil.a libcrypto.a -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -I. -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/cmp_msg_test-bin-cmp_msg_test.d.tmp -c -o test/cmp_msg_test-bin-cmp_msg_test.o test/cmp_msg_test.c
+gcc  -I. -Iinclude -Iapps/include -I. -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/helpers/cmp_msg_test-bin-cmp_testlib.d.tmp -c -o test/helpers/cmp_msg_test-bin-cmp_testlib.o test/helpers/cmp_testlib.c
+rm -f test/cmp_msg_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3  -static \
+	-o test/cmp_msg_test \
+	test/cmp_msg_test-bin-cmp_msg_test.o \
+	test/helpers/cmp_msg_test-bin-cmp_testlib.o \
+	test/libtestutil.a libcrypto.a -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -I. -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/cmp_protect_test-bin-cmp_protect_test.d.tmp -c -o test/cmp_protect_test-bin-cmp_protect_test.o test/cmp_protect_test.c
+gcc  -I. -Iinclude -Iapps/include -I. -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/helpers/cmp_protect_test-bin-cmp_testlib.d.tmp -c -o test/helpers/cmp_protect_test-bin-cmp_testlib.o test/helpers/cmp_testlib.c
+rm -f test/cmp_protect_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3  -static \
+	-o test/cmp_protect_test \
+	test/cmp_protect_test-bin-cmp_protect_test.o \
+	test/helpers/cmp_protect_test-bin-cmp_testlib.o \
+	test/libtestutil.a libcrypto.a -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -I. -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/cmp_server_test-bin-cmp_server_test.d.tmp -c -o test/cmp_server_test-bin-cmp_server_test.o test/cmp_server_test.c
+gcc  -I. -Iinclude -Iapps/include -I. -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/helpers/cmp_server_test-bin-cmp_testlib.d.tmp -c -o test/helpers/cmp_server_test-bin-cmp_testlib.o test/helpers/cmp_testlib.c
+rm -f test/cmp_server_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3  -static \
+	-o test/cmp_server_test \
+	test/cmp_server_test-bin-cmp_server_test.o \
+	test/helpers/cmp_server_test-bin-cmp_testlib.o \
+	test/libtestutil.a libcrypto.a -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -I. -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/cmp_status_test-bin-cmp_status_test.d.tmp -c -o test/cmp_status_test-bin-cmp_status_test.o test/cmp_status_test.c
+gcc  -I. -Iinclude -Iapps/include -I. -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/helpers/cmp_status_test-bin-cmp_testlib.d.tmp -c -o test/helpers/cmp_status_test-bin-cmp_testlib.o test/helpers/cmp_testlib.c
+rm -f test/cmp_status_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3  -static \
+	-o test/cmp_status_test \
+	test/cmp_status_test-bin-cmp_status_test.o \
+	test/helpers/cmp_status_test-bin-cmp_testlib.o \
+	test/libtestutil.a libcrypto.a -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -I. -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/cmp_vfy_test-bin-cmp_vfy_test.d.tmp -c -o test/cmp_vfy_test-bin-cmp_vfy_test.o test/cmp_vfy_test.c
+gcc  -I. -Iinclude -Iapps/include -I. -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/helpers/cmp_vfy_test-bin-cmp_testlib.d.tmp -c -o test/helpers/cmp_vfy_test-bin-cmp_testlib.o test/helpers/cmp_testlib.c
+rm -f test/cmp_vfy_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3  -static \
+	-o test/cmp_vfy_test \
+	test/cmp_vfy_test-bin-cmp_vfy_test.o \
+	test/helpers/cmp_vfy_test-bin-cmp_testlib.o \
+	test/libtestutil.a libcrypto.a -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/cmsapitest-bin-cmsapitest.d.tmp -c -o test/cmsapitest-bin-cmsapitest.o test/cmsapitest.c
+rm -f test/cmsapitest
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/cmsapitest \
+	test/cmsapitest-bin-cmsapitest.o \
+	test/libtestutil.a -lcrypto -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/conf_include_test-bin-conf_include_test.d.tmp -c -o test/conf_include_test-bin-conf_include_test.o test/conf_include_test.c
+rm -f test/conf_include_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/conf_include_test \
+	test/conf_include_test-bin-conf_include_test.o \
+	test/libtestutil.a -lcrypto -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/confdump-bin-confdump.d.tmp -c -o test/confdump-bin-confdump.o test/confdump.c
+rm -f test/confdump
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/confdump \
+	test/confdump-bin-confdump.o \
+	-lcrypto -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/constant_time_test-bin-constant_time_test.d.tmp -c -o test/constant_time_test-bin-constant_time_test.o test/constant_time_test.c
+rm -f test/constant_time_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/constant_time_test \
+	test/constant_time_test-bin-constant_time_test.o \
+	test/libtestutil.a -lcrypto -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -I. -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/context_internal_test-bin-context_internal_test.d.tmp -c -o test/context_internal_test-bin-context_internal_test.o test/context_internal_test.c
+rm -f test/context_internal_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3  -static \
+	-o test/context_internal_test \
+	test/context_internal_test-bin-context_internal_test.o \
+	test/libtestutil.a libcrypto.a -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/crltest-bin-crltest.d.tmp -c -o test/crltest-bin-crltest.o test/crltest.c
+rm -f test/crltest
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/crltest \
+	test/crltest-bin-crltest.o \
+	test/libtestutil.a -lcrypto -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/ct_test-bin-ct_test.d.tmp -c -o test/ct_test-bin-ct_test.o test/ct_test.c
+rm -f test/ct_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/ct_test \
+	test/ct_test-bin-ct_test.o \
+	test/libtestutil.a -lcrypto -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -I. -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/ctype_internal_test-bin-ctype_internal_test.d.tmp -c -o test/ctype_internal_test-bin-ctype_internal_test.o test/ctype_internal_test.c
+rm -f test/ctype_internal_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3  -static \
+	-o test/ctype_internal_test \
+	test/ctype_internal_test-bin-ctype_internal_test.o \
+	test/libtestutil.a libcrypto.a -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -I. -Iinclude -Iapps/include -Icrypto/ec/curve448  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/curve448_internal_test-bin-curve448_internal_test.d.tmp -c -o test/curve448_internal_test-bin-curve448_internal_test.o test/curve448_internal_test.c
+rm -f test/curve448_internal_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3  -static \
+	-o test/curve448_internal_test \
+	test/curve448_internal_test-bin-curve448_internal_test.o \
+	test/libtestutil.a libcrypto.a -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/d2i_test-bin-d2i_test.d.tmp -c -o test/d2i_test-bin-d2i_test.o test/d2i_test.c
+rm -f test/d2i_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/d2i_test \
+	test/d2i_test-bin-d2i_test.o \
+	test/libtestutil.a -lcrypto -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/danetest-bin-danetest.d.tmp -c -o test/danetest-bin-danetest.o test/danetest.c
+rm -f test/danetest
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/danetest \
+	test/danetest-bin-danetest.o \
+	-lssl test/libtestutil.a -lcrypto -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/defltfips_test-bin-defltfips_test.d.tmp -c -o test/defltfips_test-bin-defltfips_test.o test/defltfips_test.c
+rm -f test/defltfips_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/defltfips_test \
+	test/defltfips_test-bin-defltfips_test.o \
+	test/libtestutil.a -lcrypto -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/destest-bin-destest.d.tmp -c -o test/destest-bin-destest.o test/destest.c
+rm -f test/destest
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3  -static \
+	-o test/destest \
+	test/destest-bin-destest.o \
+	test/libtestutil.a libcrypto.a -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/dhtest-bin-dhtest.d.tmp -c -o test/dhtest-bin-dhtest.o test/dhtest.c
+rm -f test/dhtest
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3  -static \
+	-o test/dhtest \
+	test/dhtest-bin-dhtest.o \
+	test/libtestutil.a libcrypto.a -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include -Iproviders/common/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/drbgtest-bin-drbgtest.d.tmp -c -o test/drbgtest-bin-drbgtest.o test/drbgtest.c
+rm -f test/drbgtest
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3  -static \
+	-o test/drbgtest \
+	test/drbgtest-bin-drbgtest.o \
+	test/libtestutil.a libcrypto.a -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/dsa_no_digest_size_test-bin-dsa_no_digest_size_test.d.tmp -c -o test/dsa_no_digest_size_test-bin-dsa_no_digest_size_test.o test/dsa_no_digest_size_test.c
+rm -f test/dsa_no_digest_size_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3  -static \
+	-o test/dsa_no_digest_size_test \
+	test/dsa_no_digest_size_test-bin-dsa_no_digest_size_test.o \
+	test/libtestutil.a libcrypto.a -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/dsatest-bin-dsatest.d.tmp -c -o test/dsatest-bin-dsatest.o test/dsatest.c
+rm -f test/dsatest
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3  -static \
+	-o test/dsatest \
+	test/dsatest-bin-dsatest.o \
+	test/libtestutil.a libcrypto.a -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -I. -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/dtls_mtu_test-bin-dtls_mtu_test.d.tmp -c -o test/dtls_mtu_test-bin-dtls_mtu_test.o test/dtls_mtu_test.c
+gcc  -I. -Iinclude -I. -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/helpers/dtls_mtu_test-bin-ssltestlib.d.tmp -c -o test/helpers/dtls_mtu_test-bin-ssltestlib.o test/helpers/ssltestlib.c
+rm -f test/dtls_mtu_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/dtls_mtu_test \
+	test/dtls_mtu_test-bin-dtls_mtu_test.o \
+	test/helpers/dtls_mtu_test-bin-ssltestlib.o \
+	-lssl test/libtestutil.a -lcrypto -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/dtlstest-bin-dtlstest.d.tmp -c -o test/dtlstest-bin-dtlstest.o test/dtlstest.c
+gcc  -I. -Iinclude -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/helpers/dtlstest-bin-ssltestlib.d.tmp -c -o test/helpers/dtlstest-bin-ssltestlib.o test/helpers/ssltestlib.c
+rm -f test/dtlstest
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/dtlstest \
+	test/dtlstest-bin-dtlstest.o \
+	test/helpers/dtlstest-bin-ssltestlib.o \
+	-lssl test/libtestutil.a -lcrypto -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/dtlsv1listentest-bin-dtlsv1listentest.d.tmp -c -o test/dtlsv1listentest-bin-dtlsv1listentest.o test/dtlsv1listentest.c
+rm -f test/dtlsv1listentest
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/dtlsv1listentest \
+	test/dtlsv1listentest-bin-dtlsv1listentest.o \
+	-lssl test/libtestutil.a -lcrypto -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Icrypto/ec -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/ec_internal_test-bin-ec_internal_test.d.tmp -c -o test/ec_internal_test-bin-ec_internal_test.o test/ec_internal_test.c
+rm -f test/ec_internal_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3  -static \
+	-o test/ec_internal_test \
+	test/ec_internal_test-bin-ec_internal_test.o \
+	test/libtestutil.a libcrypto.a -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/ecdsatest-bin-ecdsatest.d.tmp -c -o test/ecdsatest-bin-ecdsatest.o test/ecdsatest.c
+rm -f test/ecdsatest
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3  -static \
+	-o test/ecdsatest \
+	test/ecdsatest-bin-ecdsatest.o \
+	test/libtestutil.a libcrypto.a -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/ecstresstest-bin-ecstresstest.d.tmp -c -o test/ecstresstest-bin-ecstresstest.o test/ecstresstest.c
+rm -f test/ecstresstest
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/ecstresstest \
+	test/ecstresstest-bin-ecstresstest.o \
+	test/libtestutil.a -lcrypto -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/ectest-bin-ectest.d.tmp -c -o test/ectest-bin-ectest.o test/ectest.c
+rm -f test/ectest
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3  -static \
+	-o test/ectest \
+	test/ectest-bin-ectest.o \
+	test/libtestutil.a libcrypto.a -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -I. -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/endecode_test-bin-endecode_test.d.tmp -c -o test/endecode_test-bin-endecode_test.o test/endecode_test.c
+gcc  -I. -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/helpers/endecode_test-bin-predefined_dhparams.d.tmp -c -o test/helpers/endecode_test-bin-predefined_dhparams.o test/helpers/predefined_dhparams.c
+rm -f test/endecode_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3  -static \
+	-o test/endecode_test \
+	test/endecode_test-bin-endecode_test.o \
+	test/helpers/endecode_test-bin-predefined_dhparams.o \
+	test/libtestutil.a libcrypto.a -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -I. -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/endecoder_legacy_test-bin-endecoder_legacy_test.d.tmp -c -o test/endecoder_legacy_test-bin-endecoder_legacy_test.o test/endecoder_legacy_test.c
+rm -f test/endecoder_legacy_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3  -static \
+	-o test/endecoder_legacy_test \
+	test/endecoder_legacy_test-bin-endecoder_legacy_test.o \
+	test/libtestutil.a libcrypto.a -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/enginetest-bin-enginetest.d.tmp -c -o test/enginetest-bin-enginetest.o test/enginetest.c
+rm -f test/enginetest
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/enginetest \
+	test/enginetest-bin-enginetest.o \
+	test/libtestutil.a -lcrypto -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/errtest-bin-errtest.d.tmp -c -o test/errtest-bin-errtest.o test/errtest.c
+rm -f test/errtest
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/errtest \
+	test/errtest-bin-errtest.o \
+	test/libtestutil.a -lcrypto -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/evp_byname_test-bin-evp_byname_test.d.tmp -c -o test/evp_byname_test-bin-evp_byname_test.o test/evp_byname_test.c
+rm -f test/evp_byname_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/evp_byname_test \
+	test/evp_byname_test-bin-evp_byname_test.o \
+	test/libtestutil.a -lcrypto -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/evp_extra_test-bin-evp_extra_test.d.tmp -c -o test/evp_extra_test-bin-evp_extra_test.o test/evp_extra_test.c
+rm -f test/evp_extra_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3  -static \
+	-o test/evp_extra_test \
+	test/evp_extra_test-bin-evp_extra_test.o \
+	test/libtestutil.a libcrypto.a -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/evp_extra_test2-bin-evp_extra_test2.d.tmp -c -o test/evp_extra_test2-bin-evp_extra_test2.o test/evp_extra_test2.c
+rm -f test/evp_extra_test2
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/evp_extra_test2 \
+	test/evp_extra_test2-bin-evp_extra_test2.o \
+	test/libtestutil.a -lcrypto -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/evp_fetch_prov_test-bin-evp_fetch_prov_test.d.tmp -c -o test/evp_fetch_prov_test-bin-evp_fetch_prov_test.o test/evp_fetch_prov_test.c
+rm -f test/evp_fetch_prov_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/evp_fetch_prov_test \
+	test/evp_fetch_prov_test-bin-evp_fetch_prov_test.o \
+	test/libtestutil.a -lcrypto -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/evp_kdf_test-bin-evp_kdf_test.d.tmp -c -o test/evp_kdf_test-bin-evp_kdf_test.o test/evp_kdf_test.c
+rm -f test/evp_kdf_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/evp_kdf_test \
+	test/evp_kdf_test-bin-evp_kdf_test.o \
+	test/libtestutil.a -lcrypto -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/evp_libctx_test-bin-evp_libctx_test.d.tmp -c -o test/evp_libctx_test-bin-evp_libctx_test.o test/evp_libctx_test.c
+rm -f test/evp_libctx_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3  -static \
+	-o test/evp_libctx_test \
+	test/evp_libctx_test-bin-evp_libctx_test.o \
+	test/libtestutil.a libcrypto.a -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/evp_pkey_ctx_new_from_name-bin-evp_pkey_ctx_new_from_name.d.tmp -c -o test/evp_pkey_ctx_new_from_name-bin-evp_pkey_ctx_new_from_name.o test/evp_pkey_ctx_new_from_name.c
+rm -f test/evp_pkey_ctx_new_from_name
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/evp_pkey_ctx_new_from_name \
+	test/evp_pkey_ctx_new_from_name-bin-evp_pkey_ctx_new_from_name.o \
+	-lcrypto -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/evp_pkey_dparams_test-bin-evp_pkey_dparams_test.d.tmp -c -o test/evp_pkey_dparams_test-bin-evp_pkey_dparams_test.o test/evp_pkey_dparams_test.c
+rm -f test/evp_pkey_dparams_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/evp_pkey_dparams_test \
+	test/evp_pkey_dparams_test-bin-evp_pkey_dparams_test.o \
+	test/libtestutil.a -lcrypto -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/evp_pkey_provided_test-bin-evp_pkey_provided_test.d.tmp -c -o test/evp_pkey_provided_test-bin-evp_pkey_provided_test.o test/evp_pkey_provided_test.c
+rm -f test/evp_pkey_provided_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3  -static \
+	-o test/evp_pkey_provided_test \
+	test/evp_pkey_provided_test-bin-evp_pkey_provided_test.o \
+	test/libtestutil.a libcrypto.a -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/evp_test-bin-evp_test.d.tmp -c -o test/evp_test-bin-evp_test.o test/evp_test.c
+rm -f test/evp_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/evp_test \
+	test/evp_test-bin-evp_test.o \
+	test/libtestutil.a -lcrypto -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/exdatatest-bin-exdatatest.d.tmp -c -o test/exdatatest-bin-exdatatest.o test/exdatatest.c
+rm -f test/exdatatest
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/exdatatest \
+	test/exdatatest-bin-exdatatest.o \
+	test/libtestutil.a -lcrypto -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/exptest-bin-exptest.d.tmp -c -o test/exptest-bin-exptest.o test/exptest.c
+rm -f test/exptest
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/exptest \
+	test/exptest-bin-exptest.o \
+	test/libtestutil.a -lcrypto -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -I. -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/ext_internal_test-bin-ext_internal_test.d.tmp -c -o test/ext_internal_test-bin-ext_internal_test.o test/ext_internal_test.c
+rm -f test/ext_internal_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3  -static \
+	-o test/ext_internal_test \
+	test/ext_internal_test-bin-ext_internal_test.o \
+	libssl.a test/libtestutil.a libcrypto.a -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/fatalerrtest-bin-fatalerrtest.d.tmp -c -o test/fatalerrtest-bin-fatalerrtest.o test/fatalerrtest.c
+gcc  -I. -Iinclude -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/helpers/fatalerrtest-bin-ssltestlib.d.tmp -c -o test/helpers/fatalerrtest-bin-ssltestlib.o test/helpers/ssltestlib.c
+rm -f test/fatalerrtest
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/fatalerrtest \
+	test/fatalerrtest-bin-fatalerrtest.o \
+	test/helpers/fatalerrtest-bin-ssltestlib.o \
+	-lssl test/libtestutil.a -lcrypto -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -I. -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/ffc_internal_test-bin-ffc_internal_test.d.tmp -c -o test/ffc_internal_test-bin-ffc_internal_test.o test/ffc_internal_test.c
+rm -f test/ffc_internal_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3  -static \
+	-o test/ffc_internal_test \
+	test/ffc_internal_test-bin-ffc_internal_test.o \
+	test/libtestutil.a libcrypto.a -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/fips_version_test-bin-fips_version_test.d.tmp -c -o test/fips_version_test-bin-fips_version_test.o test/fips_version_test.c
+rm -f test/fips_version_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/fips_version_test \
+	test/fips_version_test-bin-fips_version_test.o \
+	test/libtestutil.a -lcrypto -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/gmdifftest-bin-gmdifftest.d.tmp -c -o test/gmdifftest-bin-gmdifftest.o test/gmdifftest.c
+rm -f test/gmdifftest
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/gmdifftest \
+	test/gmdifftest-bin-gmdifftest.o \
+	test/libtestutil.a -lcrypto -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -I. -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/hexstr_test-bin-hexstr_test.d.tmp -c -o test/hexstr_test-bin-hexstr_test.o test/hexstr_test.c
+rm -f test/hexstr_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3  -static \
+	-o test/hexstr_test \
+	test/hexstr_test-bin-hexstr_test.o \
+	test/libtestutil.a libcrypto.a -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/hmactest-bin-hmactest.d.tmp -c -o test/hmactest-bin-hmactest.o test/hmactest.c
+rm -f test/hmactest
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3  -static \
+	-o test/hmactest \
+	test/hmactest-bin-hmactest.o \
+	test/libtestutil.a libcrypto.a -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/http_test-bin-http_test.d.tmp -c -o test/http_test-bin-http_test.o test/http_test.c
+rm -f test/http_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/http_test \
+	test/http_test-bin-http_test.o \
+	test/libtestutil.a -lcrypto -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/ideatest-bin-ideatest.d.tmp -c -o test/ideatest-bin-ideatest.o test/ideatest.c
+rm -f test/ideatest
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3  -static \
+	-o test/ideatest \
+	test/ideatest-bin-ideatest.o \
+	test/libtestutil.a libcrypto.a -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/igetest-bin-igetest.d.tmp -c -o test/igetest-bin-igetest.o test/igetest.c
+rm -f test/igetest
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/igetest \
+	test/igetest-bin-igetest.o \
+	test/libtestutil.a -lcrypto -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -I. -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/keymgmt_internal_test-bin-keymgmt_internal_test.d.tmp -c -o test/keymgmt_internal_test-bin-keymgmt_internal_test.o test/keymgmt_internal_test.c
+rm -f test/keymgmt_internal_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3  -static \
+	-o test/keymgmt_internal_test \
+	test/keymgmt_internal_test-bin-keymgmt_internal_test.o \
+	test/libtestutil.a libcrypto.a -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/lhash_test-bin-lhash_test.d.tmp -c -o test/lhash_test-bin-lhash_test.o test/lhash_test.c
+rm -f test/lhash_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/lhash_test \
+	test/lhash_test-bin-lhash_test.o \
+	test/libtestutil.a -lcrypto -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/localetest-bin-localetest.d.tmp -c -o test/localetest-bin-localetest.o test/localetest.c
+rm -f test/localetest
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/localetest \
+	test/localetest-bin-localetest.o \
+	test/libtestutil.a -lcrypto -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -I. -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/mdc2_internal_test-bin-mdc2_internal_test.d.tmp -c -o test/mdc2_internal_test-bin-mdc2_internal_test.o test/mdc2_internal_test.c
+rm -f test/mdc2_internal_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3  -static \
+	-o test/mdc2_internal_test \
+	test/mdc2_internal_test-bin-mdc2_internal_test.o \
+	test/libtestutil.a libcrypto.a -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/mdc2test-bin-mdc2test.d.tmp -c -o test/mdc2test-bin-mdc2test.o test/mdc2test.c
+rm -f test/mdc2test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/mdc2test \
+	test/mdc2test-bin-mdc2test.o \
+	test/libtestutil.a -lcrypto -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/memleaktest-bin-memleaktest.d.tmp -c -o test/memleaktest-bin-memleaktest.o test/memleaktest.c
+rm -f test/memleaktest
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/memleaktest \
+	test/memleaktest-bin-memleaktest.o \
+	test/libtestutil.a -lcrypto -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -I. -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/modes_internal_test-bin-modes_internal_test.d.tmp -c -o test/modes_internal_test-bin-modes_internal_test.o test/modes_internal_test.c
+rm -f test/modes_internal_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3  -static \
+	-o test/modes_internal_test \
+	test/modes_internal_test-bin-modes_internal_test.o \
+	test/libtestutil.a libcrypto.a -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -I. -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/namemap_internal_test-bin-namemap_internal_test.d.tmp -c -o test/namemap_internal_test-bin-namemap_internal_test.o test/namemap_internal_test.c
+rm -f test/namemap_internal_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3  -static \
+	-o test/namemap_internal_test \
+	test/namemap_internal_test-bin-namemap_internal_test.o \
+	test/libtestutil.a libcrypto.a -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/nodefltctxtest-bin-nodefltctxtest.d.tmp -c -o test/nodefltctxtest-bin-nodefltctxtest.o test/nodefltctxtest.c
+rm -f test/nodefltctxtest
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3  -static \
+	-o test/nodefltctxtest \
+	test/nodefltctxtest-bin-nodefltctxtest.o \
+	test/libtestutil.a libcrypto.a -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/ocspapitest-bin-ocspapitest.d.tmp -c -o test/ocspapitest-bin-ocspapitest.o test/ocspapitest.c
+rm -f test/ocspapitest
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/ocspapitest \
+	test/ocspapitest-bin-ocspapitest.o \
+	test/libtestutil.a -lcrypto -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/ossl_store_test-bin-ossl_store_test.d.tmp -c -o test/ossl_store_test-bin-ossl_store_test.o test/ossl_store_test.c
+rm -f test/ossl_store_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3  -static \
+	-o test/ossl_store_test \
+	test/ossl_store_test-bin-ossl_store_test.o \
+	test/libtestutil.a libcrypto.a -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/packettest-bin-packettest.d.tmp -c -o test/packettest-bin-packettest.o test/packettest.c
+rm -f test/packettest
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/packettest \
+	test/packettest-bin-packettest.o \
+	test/libtestutil.a -lcrypto -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/param_build_test-bin-param_build_test.d.tmp -c -o test/param_build_test-bin-param_build_test.o test/param_build_test.c
+rm -f test/param_build_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3  -static \
+	-o test/param_build_test \
+	test/param_build_test-bin-param_build_test.o \
+	test/libtestutil.a libcrypto.a -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/params_api_test-bin-params_api_test.d.tmp -c -o test/params_api_test-bin-params_api_test.o test/params_api_test.c
+rm -f test/params_api_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/params_api_test \
+	test/params_api_test-bin-params_api_test.o \
+	test/libtestutil.a -lcrypto -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/params_conversion_test-bin-params_conversion_test.d.tmp -c -o test/params_conversion_test-bin-params_conversion_test.o test/params_conversion_test.c
+rm -f test/params_conversion_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/params_conversion_test \
+	test/params_conversion_test-bin-params_conversion_test.o \
+	test/libtestutil.a -lcrypto -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -I. -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/params_test-bin-params_test.d.tmp -c -o test/params_test-bin-params_test.o test/params_test.c
+rm -f test/params_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3  -static \
+	-o test/params_test \
+	test/params_test-bin-params_test.o \
+	test/libtestutil.a libcrypto.a -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/pbelutest-bin-pbelutest.d.tmp -c -o test/pbelutest-bin-pbelutest.o test/pbelutest.c
+rm -f test/pbelutest
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/pbelutest \
+	test/pbelutest-bin-pbelutest.o \
+	test/libtestutil.a -lcrypto -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/pbetest-bin-pbetest.d.tmp -c -o test/pbetest-bin-pbetest.o test/pbetest.c
+rm -f test/pbetest
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/pbetest \
+	test/pbetest-bin-pbetest.o \
+	test/libtestutil.a -lcrypto -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/pem_read_depr_test-bin-pem_read_depr_test.d.tmp -c -o test/pem_read_depr_test-bin-pem_read_depr_test.o test/pem_read_depr_test.c
+rm -f test/pem_read_depr_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/pem_read_depr_test \
+	test/pem_read_depr_test-bin-pem_read_depr_test.o \
+	test/libtestutil.a -lcrypto -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/pemtest-bin-pemtest.d.tmp -c -o test/pemtest-bin-pemtest.o test/pemtest.c
+rm -f test/pemtest
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/pemtest \
+	test/pemtest-bin-pemtest.o \
+	test/libtestutil.a -lcrypto -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -I. -Iinclude -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/helpers/pkcs12_format_test-bin-pkcs12.d.tmp -c -o test/helpers/pkcs12_format_test-bin-pkcs12.o test/helpers/pkcs12.c
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/pkcs12_format_test-bin-pkcs12_format_test.d.tmp -c -o test/pkcs12_format_test-bin-pkcs12_format_test.o test/pkcs12_format_test.c
+rm -f test/pkcs12_format_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/pkcs12_format_test \
+	test/helpers/pkcs12_format_test-bin-pkcs12.o \
+	test/pkcs12_format_test-bin-pkcs12_format_test.o \
+	test/libtestutil.a -lcrypto -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/pkcs7_test-bin-pkcs7_test.d.tmp -c -o test/pkcs7_test-bin-pkcs7_test.o test/pkcs7_test.c
+rm -f test/pkcs7_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/pkcs7_test \
+	test/pkcs7_test-bin-pkcs7_test.o \
+	test/libtestutil.a -lcrypto -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/pkey_meth_kdf_test-bin-pkey_meth_kdf_test.d.tmp -c -o test/pkey_meth_kdf_test-bin-pkey_meth_kdf_test.o test/pkey_meth_kdf_test.c
+rm -f test/pkey_meth_kdf_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/pkey_meth_kdf_test \
+	test/pkey_meth_kdf_test-bin-pkey_meth_kdf_test.o \
+	test/libtestutil.a -lcrypto -ldl -pthread 
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
+dso_dlfcn.c:(.text+0x18): warning: Using 'dlopen' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_addr.o): in function `BIO_lookup_ex':
+bio_addr.c:(.text+0xd88): warning: Using 'getaddrinfo' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-bio_sock.o): in function `BIO_gethostbyname':
+bio_sock.c:(.text+0x2d5): warning: Using 'gethostbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+gcc  -Iinclude -Iapps/include  -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_BUILDING_OPENSSL -DNDEBUG  -MMD -MF test/pkey_meth_test-bin-pkey_meth_test.d.tmp -c -o test/pkey_meth_test-bin-pkey_meth_test.o test/pkey_meth_test.c
+rm -f test/pkey_meth_test
+${LDCMD:-gcc} -pthread -m64 -Wa,--noexecstack -Wall -O3 -L.  -static \
+	-o test/pkey_meth_test \
 	test/pkey_meth_test-bin-pkey_meth_test.o \
 	test/libtestutil.a -lcrypto -ldl -pthread 
 /usr/bin/x86_64-linux-gnu-ld.bfd: ./libcrypto.a(libcrypto-lib-dso_dlfcn.o): in function `dlfcn_globallookup':
@@ -793,7 +1993,7 @@ mkdir -p /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/hos
 touch /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/hostpkg/openssl-3.0.17/.built
 touch /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/hostpkg/stamp/.openssl_installed 
 make[3]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/package/libs/openssl'
-time: package/libs/openssl/host-compile#198.46#37.30#276.67
+time: package/libs/openssl/host-compile#190.12#36.25#270.74
 make[2]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt'
 make[1]: *** [package/Makefile:171: /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/stamp/.package_compile] Error 2
 make[1]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt'

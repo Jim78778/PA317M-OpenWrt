@@ -1,7 +1,7 @@
 KCFG=target/linux/mediatek/filogic/config-6.6 HNAT_MODE=kmod
 == disk ==
 Filesystem            Size  Used Avail Use% Mounted on
-/dev/mapper/cow-root  145G   29G  117G  20% /
+/dev/mapper/cow-root  145G   28G  117G  20% /
 == build_dir ==
 build_dir/target-aarch64_cortex-a53_musl
 == prepare kernel source ==
@@ -17,7 +17,7 @@ make[1]: Entering directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/ope
 make[2]: Entering directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux'
 make[2]: *** No rule to make target 'configure'.  Stop.
 make[2]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux'
-time: target/linux/configure#0.00#0.00#0.01
+time: target/linux/configure#0.00#0.01#0.07
     ERROR: target/linux failed to build.
 make[1]: *** [target/Makefile:32: target/linux/configure] Error 1
 make[1]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt'
