@@ -178,6 +178,12 @@ jobs:
             # host 包（如 openssl 测试程序静态链接）会刷大量 warning，把真正的 target
             # 包编译/链接错误挤出 tail。单独提取错误指纹前后上下文，避免根因丢失。
             grep -nE -B3 -A6 'error:|fatal error:|undefined reference|collect2:|\*\* \[[^]]*\] Error|failed to build|No such file|cannot find|relocation truncated|implicit declaration|Hunk FAILED|No file to patch|unknown type name|conflicting|multiple definition|No rule to make target' openwrt/build2410.log > logs/build-fail-2410-errors.log || true
+          # hostapd 编译期缺 mld/punct_bitmap 成员。remove_list.txt 已在 setup 阶段
+          # rm -rf hostapd/patches 清掉 trunk 旧补丁，残留叠加已排除；当前疑点是 feed 补丁集
+          # 与源码基线 4b8ac10c 错配，或个别定义 hunk 在 prepare 阶段 FAILED。
+          # 导出 hostapd/patches 清单复核 + 全量补丁应用/FAILED 记录（不 tail，prepare 段在早期）。
+          ls openwrt/package/network/services/hostapd/patches 2>/dev/null > logs/hostapd-patches.list || true
+          grep -nE "patches/[0-9A-Za-z_-]+\.patch|Hunk #|FAILED|Reversed|patch does not apply|No file to patch" openwrt/build2410.log > logs/patch-apply.log || true
           fi
           if [ -s setup2410.log ]; then
             tail -n 300 setup2410.log > logs/setup2410-fail.log
