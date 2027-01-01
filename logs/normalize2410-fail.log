@@ -1,7 +1,7 @@
 KCFG=target/linux/mediatek/filogic/config-6.6 HNAT_MODE=kmod
 == disk ==
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       145G   32G  113G  22% /
+Filesystem            Size  Used Avail Use% Mounted on
+/dev/mapper/cow-root  145G   28G  117G  20% /
 == build_dir ==
 build_dir/target-aarch64_cortex-a53_musl
 == prepare kernel source ==
