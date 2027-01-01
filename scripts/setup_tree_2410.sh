@@ -220,7 +220,9 @@ mkdir -p files/etc/uci-defaults
 cp -f "$REPO"/device/files/etc/uci-defaults/99-pa317m files/etc/uci-defaults/99-pa317m
 chmod +x files/etc/uci-defaults/99-pa317m
 
-# mtk feed 补丁新增的无 default 内核符号，显式给值避免 syncconfig 交互提问
+# mtk feed 补丁新增、基线 config-6.6 未记录的内核符号，显式给值避免 syncconfig 交互提问。
+# 无论无 default 还是带 default ARCH_MEDIATEK 的其他 SoC（MT7987/88）专用符号，只要基线
+# config-6.6 没列，olddefconfig 后到 Build 步 syncconfig 仍会冒 (NEW)，必须在这里预置。
 KCFG=$(ls target/linux/mediatek/filogic/config-6.* | head -1)
 echo "kernel config file: $KCFG"
 while IFS= read -r kv; do
@@ -239,6 +241,8 @@ CONFIG_MEDIATEK_NETSYS_V2=y
 # CONFIG_AIR_AN8811HB_PHY_DEBUGFS is not set
 # CONFIG_AIR_EN8811H_PHY_DEBUGFS is not set
 # CONFIG_MEDIATEK_2P5GE_PHY is not set
+# CONFIG_COMMON_CLK_MT7987 is not set
+# CONFIG_PINCTRL_MT7987 is not set
 # CONFIG_MT753X_GSW is not set
 # CONFIG_AN8855_GSW is not set
 # CONFIG_ZTS8032 is not set
@@ -246,7 +250,7 @@ CONFIG_MEDIATEK_NETSYS_V2=y
 # CONFIG_USB_XHCI_MTK_DEBUGFS is not set
 KCFG_LIST
 echo "kernel config additions:"
-grep -E "NETSYS|NF_FLOW_TABLE_NETLINK|MXL862|AN8801|AN8811HB|2P5GE_PHY|MT753X_GSW|AN8855_GSW|ZTS80|ZTS82|XHCI_MTK_DEBUGFS" "$KCFG" || true
+grep -E "NETSYS|NF_FLOW_TABLE_NETLINK|MXL862|AN8801|AN8811HB|2P5GE_PHY|MT7987|MT753X_GSW|AN8855_GSW|ZTS80|ZTS82|XHCI_MTK_DEBUGFS" "$KCFG" || true
 
 # ---------- 7. feeds ----------
 echo "===== [7/7] feeds update/install ====="
