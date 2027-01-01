@@ -110,7 +110,7 @@ echo "===== [4/7] remove_list ====="
 if [ -f "$MAC/remove_list.txt" ]; then
 	while IFS= read -r rel; do
 		[ -n "$rel" ] || continue
-		case "$rel" in \#*) continue ;;
+		case "$rel" in \#*) continue ;; esac
 		if [ -e "$rel" ]; then
 			echo "rm -rf $rel"
 			rm -rf "$rel"
