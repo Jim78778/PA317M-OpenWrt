@@ -239,7 +239,11 @@ CONFIG_NETFILTER=y
 CONFIG_NETFILTER_INGRESS=y
 CONFIG_NF_CONNTRACK=y
 CONFIG_NF_FLOW_TABLE=y
-CONFIG_NF_FLOW_TABLE_NETLINK=y
+# NF_FLOW_TABLE_NETLINK 不预置内置：它是 feed 模块包 kmod-nf-flow-netlink（FILES nf_flow_table_netlink.ko，
+# DEPENDS +kmod-nf-flow +kmod-nfnetlink）。若强制 =y 内置，nf_flow_table_netlink.o 会调用
+# nfnetlink_subsys_register/unregister，而 NETFILTER_NETLINK 留在 =m，内置对象链接 vmlinux 时
+# undefined reference（类似 __nf_ct_ext_find 的内置/模块边界问题）。官方 rules 未 enable 该符号，
+# 交由包选择编成 =m；模块间引用 nfnetlink.ko 导出符号正常。
 CONFIG_MEDIATEK_NETSYS_V2=y
 # CONFIG_MEDIATEK_NETSYS_V3 is not set
 # CONFIG_NET_DSA_TAG_MXL862 is not set
