@@ -181,6 +181,14 @@ rm -f target/linux/mediatek/patches-6.6/999-3018-netfilter-fix-memory-leak-issue
 # KEEP_DSCP / KEEP_ECN 仅被本补丁自身引用，HNAT 核心 2745 与其余保留补丁均不依赖；剔除安全。
 rm -f target/linux/mediatek/patches-6.6/999-3022-net-ethernet-mtk_ppe-add-keep-dscp-toggle.patch
 
+# 3026 nft_flow_offload macvlan 支持：在 nft_dev_path_info 的 switch 里加
+# case DEV_PATH_MACVLAN 分支，属 nft 侧流卸载附加增强，非 HNAT/WED/PHY 必需。
+# 补丁基于 vendor 内核 nft_flow_offload.c 结构编写，6.6.104 主线 switch 顺序/上下文
+# 不同，Hunk #1 at 212 FAILED。DEV_PATH_MACVLAN 枚举由 3020 在 netdevice.h 定义，
+# xt 侧 macvlan 卸载也由 3020 保留；剔除 3026 后 nft 遇 MACVLAN 走 default，无缺符号，
+# HNAT 核心 2745 不依赖。
+rm -f target/linux/mediatek/patches-6.6/999-3026-nft_flow_offload-add-macvlan-support.patch
+
 # ---------- 6. PA317M device integration ----------
 echo "===== [6/7] integrate PA317M ====="
 cp -f "$REPO"/device/dts/mt7981b-jcg-pa317m.dts target/linux/mediatek/dts/
