@@ -10,12 +10,11 @@
  		int poffset, ret;
  
  		fixup_end = memchr(value, '\0', len);
-
+ 
 --- a/fdtput.c
 +++ b/fdtput.c
-@@ -233,4 +233,4 @@
- 	char *p;
- 
--	p = strrchr(node_name, '/');
-+	p = (char *)strrchr(node_name, '/');
- 	if (!p) {
+@@ -229,3 +229,3 @@
+  */
+-static int create_node(char **blob, const char *node_name)
++static int create_node(char **blob, char *node_name)
+ {
