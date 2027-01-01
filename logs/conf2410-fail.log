@@ -5,7 +5,7 @@ make[1]: Entering directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/ope
 make[2]: Entering directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux'
 make[2]: *** No rule to make target 'configure'.  Stop.
 make[2]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux'
-time: target/linux/configure#0.00#0.00#0.01
+time: target/linux/configure#0.00#0.01#0.02
     ERROR: target/linux failed to build.
 make[1]: *** [target/Makefile:32: target/linux/configure] Error 1
 make[1]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt'

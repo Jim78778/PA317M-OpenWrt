@@ -1,25 +1,32 @@
-  CC      drivers/power/supply/power_supply_sysfs.o
-  CC      net/mptcp/mib.o
   CC      drivers/power/supply/power_supply_leds.o
-  CC      drivers/hwmon/hwmon.o
-  CC      drivers/net/ethernet/mediatek/mtk_wed_wo.o
+  CC      drivers/thermal/thermal_core.o
   AR      drivers/power/supply/built-in.a
   AR      drivers/power/built-in.a
-  CC      net/mptcp/pm_netlink.o
-  CC      drivers/net/ethernet/mediatek/mtk_wed_debugfs.o
-  AR      drivers/hwmon/built-in.a
-  AR      drivers/net/ethernet/natsemi/built-in.a
-  CC      net/mptcp/sockopt.o
-  CC      drivers/thermal/thermal_core.o
-  CC      drivers/net/ethernet/mediatek/mtk_wed_ops.o
-  AR      drivers/net/ethernet/mediatek/built-in.a
+  CC      drivers/net/ethernet/mediatek/mtk_wed_mcu.o
+  CC      net/mptcp/mib.o
   AR      drivers/net/ethernet/neterion/built-in.a
   CC      drivers/thermal/thermal_sysfs.o
+  CC      drivers/watchdog/watchdog_core.o
+  CC      drivers/net/ethernet/mediatek/mtk_wed_wo.o
+  CC      net/mptcp/pm_netlink.o
+  CC      drivers/thermal/thermal_trip.o
+  CC      drivers/watchdog/watchdog_dev.o
+  CC      drivers/net/ethernet/mediatek/mtk_wed_debugfs.o
+  CC      drivers/thermal/thermal_helpers.o
+  CC      drivers/thermal/thermal_hwmon.o
+  CC      drivers/watchdog/watchdog_pretimeout.o
+  CC      drivers/net/ethernet/mediatek/mtk_wed_ops.o
+  CC      drivers/thermal/thermal_of.o
+  CC      drivers/watchdog/pretimeout_panic.o
+  CC      net/mptcp/sockopt.o
+  AR      drivers/net/ethernet/mediatek/built-in.a
   AR      drivers/net/ethernet/netronome/built-in.a
   AR      drivers/net/ethernet/ni/built-in.a
   AR      drivers/net/ethernet/nvidia/built-in.a
   AR      drivers/net/ethernet/oki-semi/built-in.a
   AR      drivers/net/ethernet/packetengines/built-in.a
+  CC      drivers/thermal/gov_fair_share.o
+  CC      drivers/watchdog/mtk_wdt.o
   AR      drivers/net/ethernet/qlogic/built-in.a
   AR      drivers/net/ethernet/qualcomm/emac/built-in.a
   AR      drivers/net/ethernet/qualcomm/built-in.a
@@ -40,35 +47,21 @@
   AR      drivers/net/ethernet/ti/built-in.a
   AR      drivers/net/ethernet/via/built-in.a
   AR      drivers/net/ethernet/wiznet/built-in.a
-  CC      drivers/watchdog/watchdog_core.o
   AR      drivers/net/ethernet/xilinx/built-in.a
   AR      drivers/net/ethernet/synopsys/built-in.a
   AR      drivers/net/ethernet/pensando/built-in.a
   AR      drivers/net/ethernet/built-in.a
-  CC      net/mptcp/pm_userspace.o
-  CC      drivers/thermal/thermal_trip.o
+  CC      drivers/thermal/gov_bang_bang.o
   AR      drivers/net/built-in.a
-  CC      drivers/watchdog/watchdog_dev.o
-  CC      net/mptcp/fastopen.o
-  CC      drivers/thermal/thermal_helpers.o
-  CC      drivers/thermal/thermal_hwmon.o
-  CC      drivers/watchdog/watchdog_pretimeout.o
   AR      drivers/isdn/hardware/built-in.a
   AR      drivers/isdn/built-in.a
-  CC      drivers/thermal/thermal_of.o
-  CC      net/mptcp/sched.o
-  CC      drivers/watchdog/pretimeout_panic.o
-  CC      drivers/opp/core.o
-  CC      drivers/thermal/gov_fair_share.o
-  CC      drivers/watchdog/mtk_wdt.o
-  CC      drivers/thermal/gov_bang_bang.o
+  CC      net/mptcp/pm_userspace.o
   CC      drivers/watchdog/gpio_wdt.o
-  CC      net/mptcp/syncookies.o
   CC      drivers/thermal/gov_step_wise.o
   AR      drivers/watchdog/built-in.a
-  CC      drivers/cpufreq/cpufreq.o
+  CC      net/mptcp/fastopen.o
   CC      drivers/thermal/gov_user_space.o
-  CC      drivers/opp/cpu.o
+  CC      drivers/opp/core.o
   AR      drivers/thermal/broadcom/built-in.a
   AR      drivers/thermal/samsung/built-in.a
   AR      drivers/thermal/intel/built-in.a
@@ -76,31 +69,39 @@
   AR      drivers/thermal/qcom/built-in.a
   AR      drivers/thermal/tegra/built-in.a
   CC      drivers/thermal/mediatek/auxadc_thermal.o
-  CC      net/mptcp/bpf.o
-  CC      drivers/opp/of.o
+  CC      drivers/cpufreq/cpufreq.o
+  CC      net/mptcp/sched.o
   CC      drivers/thermal/mediatek/lvts_thermal.o
-  CC      drivers/opp/debugfs.o
-  AR      net/mptcp/built-in.a
-  AR      net/built-in.a
-  CC      drivers/cpufreq/freq_table.o
-  CC      drivers/mmc/core/core.o
+  CC      drivers/opp/cpu.o
+  CC      net/mptcp/syncookies.o
   AR      drivers/thermal/mediatek/built-in.a
   AR      drivers/thermal/built-in.a
-  CC      drivers/mmc/host/mtk-sd.o
-  AR      drivers/opp/built-in.a
-  AR      drivers/ufs/built-in.a
+  CC      net/mptcp/bpf.o
+  CC      drivers/cpufreq/freq_table.o
+  CC      drivers/opp/of.o
   CC      drivers/cpufreq/cpufreq_stats.o
-  CC      drivers/mmc/core/bus.o
+  AR      net/mptcp/built-in.a
+  AR      net/built-in.a
+  CC      drivers/mmc/core/core.o
+  CC      drivers/opp/debugfs.o
+  AR      drivers/ufs/built-in.a
   CC      drivers/cpufreq/cpufreq_performance.o
-  CC      drivers/mmc/host/cqhci-core.o
-  CC      drivers/mmc/core/host.o
+  CC      drivers/mmc/host/mtk-sd.o
   CC      drivers/cpufreq/cpufreq_powersave.o
+  AR      drivers/opp/built-in.a
+  CC      drivers/mmc/core/bus.o
   CC      drivers/cpufreq/cpufreq_userspace.o
   CC      drivers/leds/led-core.o
-  CC      drivers/mmc/core/mmc.o
+  CC      drivers/mmc/core/host.o
   CC      drivers/cpufreq/cpufreq_ondemand.o
-  AR      drivers/mmc/host/built-in.a
   CC      drivers/leds/led-class.o
+  CC      drivers/mmc/host/cqhci-core.o
+  CC      drivers/mmc/core/mmc.o
+  CC      drivers/cpufreq/cpufreq_conservative.o
+  CC      drivers/leds/led-class-multicolor.o
+  CC      drivers/cpufreq/cpufreq_governor.o
+  CC      drivers/leds/led-triggers.o
+  AR      drivers/mmc/host/built-in.a
   AR      drivers/firmware/arm_ffa/built-in.a
   AR      drivers/firmware/arm_scmi/built-in.a
   AR      drivers/firmware/broadcom/built-in.a
@@ -109,101 +110,97 @@
   AR      drivers/firmware/efi/built-in.a
   AR      drivers/firmware/imx/built-in.a
   CC      drivers/firmware/psci/psci.o
-  CC      drivers/cpufreq/cpufreq_conservative.o
-  CC      drivers/leds/led-class-multicolor.o
-  CC      drivers/leds/led-triggers.o
   CC      drivers/mmc/core/mmc_ops.o
-  CC      drivers/cpufreq/cpufreq_governor.o
+  CC      drivers/cpufreq/cpufreq_governor_attr_set.o
+  CC      drivers/leds/leds-pwm.o
+  CC      drivers/cpufreq/mediatek-cpufreq.o
   AR      drivers/firmware/psci/built-in.a
   CC      drivers/firmware/smccc/smccc.o
+  CC      drivers/leds/leds-smartrg-system.o
+  CC      drivers/mmc/core/sd.o
   CC      drivers/firmware/smccc/kvm_guest.o
-  CC      drivers/leds/leds-pwm.o
-  CC      drivers/cpufreq/cpufreq_governor_attr_set.o
   AR      drivers/firmware/smccc/built-in.a
   AR      drivers/firmware/tegra/built-in.a
   AR      drivers/firmware/xilinx/built-in.a
   AR      drivers/firmware/built-in.a
-  CC      drivers/mmc/core/sd.o
+  AR      drivers/leds/rgb/built-in.a
+  CC      drivers/mmc/core/sd_ops.o
+  AR      drivers/cpufreq/built-in.a
+  CC      drivers/mmc/core/sdio.o
+  CC      drivers/leds/trigger/ledtrig-timer.o
+  CC      drivers/leds/trigger/ledtrig-heartbeat.o
   AR      drivers/crypto/stm32/built-in.a
   AR      drivers/crypto/xilinx/built-in.a
+  AR      drivers/leds/blink/built-in.a
+  CC      drivers/leds/trigger/ledtrig-default-on.o
   AR      drivers/crypto/hisilicon/built-in.a
   AR      drivers/crypto/intel/keembay/built-in.a
   AR      drivers/crypto/intel/ixp4xx/built-in.a
   AR      drivers/crypto/intel/built-in.a
   AR      drivers/crypto/starfive/built-in.a
   CC [M]  drivers/crypto/inside-secure/safexcel.o
-  CC      drivers/leds/leds-smartrg-system.o
-  CC      drivers/cpufreq/mediatek-cpufreq.o
-  AR      drivers/leds/rgb/built-in.a
-  CC      drivers/leds/trigger/ledtrig-timer.o
-  AR      drivers/cpufreq/built-in.a
-  CC      drivers/mmc/core/sd_ops.o
-  AR      drivers/leds/blink/built-in.a
-  CC      drivers/mmc/core/sdio.o
-  CC      drivers/leds/trigger/ledtrig-heartbeat.o
-  CC [M]  drivers/crypto/inside-secure/safexcel_ring.o
-  CC      drivers/leds/trigger/ledtrig-default-on.o
-  AR      drivers/crypto/built-in.a
   CC      drivers/clocksource/timer-of.o
-  CC [M]  drivers/crypto/inside-secure/safexcel_cipher.o
   CC      drivers/mmc/core/sdio_ops.o
   CC      drivers/leds/trigger/ledtrig-netdev.o
   CC      drivers/clocksource/timer-probe.o
-  CC      drivers/clocksource/mmio.o
   CC      drivers/mmc/core/sdio_bus.o
-  CC      drivers/clocksource/timer-mediatek.o
+  CC      drivers/clocksource/mmio.o
   AR      drivers/leds/trigger/built-in.a
   AR      drivers/leds/simple/built-in.a
+  CC [M]  drivers/crypto/inside-secure/safexcel_ring.o
   CC [M]  drivers/leds/leds-gpio.o
-  CC [M]  drivers/crypto/inside-secure/safexcel_hash.o
-  CC      drivers/clocksource/timer-mediatek-cpux.o
+  CC      drivers/clocksource/timer-mediatek.o
   CC      drivers/mmc/core/sdio_cis.o
   AR      drivers/leds/built-in.a
-  CC      drivers/of/base.o
-  CC      drivers/clocksource/arm_arch_timer.o
+  AR      drivers/crypto/built-in.a
+  CC [M]  drivers/crypto/inside-secure/safexcel_cipher.o
+  CC      drivers/clocksource/timer-mediatek-cpux.o
   CC      drivers/mmc/core/sdio_io.o
-  CC      drivers/clocksource/dummy_timer.o
-  CC      drivers/of/cpu.o
+  CC      drivers/clocksource/arm_arch_timer.o
+  CC      drivers/of/base.o
   CC      drivers/mmc/core/sdio_irq.o
-  LD [M]  drivers/crypto/inside-secure/crypto_safexcel.o
-  CC      drivers/of/device.o
-  AR      drivers/clocksource/built-in.a
+  CC      drivers/clocksource/dummy_timer.o
+  CC [M]  drivers/crypto/inside-secure/safexcel_hash.o
   CC      drivers/mmc/core/slot-gpio.o
-  CC      drivers/of/module.o
+  CC      drivers/of/cpu.o
+  AR      drivers/clocksource/built-in.a
   AR      drivers/staging/media/built-in.a
   AR      drivers/staging/built-in.a
-  CC      drivers/of/platform.o
+  CC      drivers/of/device.o
   CC      drivers/mmc/core/regulator.o
   AR      drivers/platform/built-in.a
-  CC      drivers/mmc/core/pwrseq.o
-  CC      drivers/of/property.o
+  CC      drivers/of/module.o
   CC      drivers/ras/ras.o
-  CC      drivers/mmc/core/debugfs.o
-  AR      drivers/hwtracing/intel_th/built-in.a
+  CC      drivers/of/platform.o
+  CC      drivers/mmc/core/pwrseq.o
   CC      drivers/ras/debugfs.o
-  CC      drivers/mmc/core/pwrseq_simple.o
-  CC      drivers/of/kobj.o
+  LD [M]  drivers/crypto/inside-secure/crypto_safexcel.o
+  CC      drivers/of/property.o
   AR      drivers/ras/built-in.a
+  AR      drivers/hwtracing/intel_th/built-in.a
+  CC      drivers/mmc/core/debugfs.o
+  CC      drivers/of/kobj.o
+  CC      drivers/mmc/core/pwrseq_simple.o
+  AR      drivers/android/built-in.a
   CC      drivers/mmc/core/pwrseq_emmc.o
   CC      drivers/of/dynamic.o
-  AR      drivers/android/built-in.a
-  CC      drivers/mmc/core/block.o
-  CC      drivers/of/fdt.o
   CC      drivers/nvmem/core.o
-  CC      drivers/mmc/core/queue.o
-  CC      drivers/of/fdt_address.o
+  CC      drivers/of/fdt.o
+  CC      drivers/mmc/core/block.o
   CC      drivers/nvmem/layouts.o
-  CC      drivers/of/address.o
+  CC      drivers/of/fdt_address.o
+  CC      drivers/mmc/core/queue.o
   CC      drivers/nvmem/layouts/adtran.o
+  CC      drivers/of/address.o
+  CC      drivers/nvmem/an8855-efuse.o
   AR      drivers/mmc/core/built-in.a
   AR      drivers/mmc/built-in.a
-  CC      drivers/nvmem/an8855-efuse.o
   CC      drivers/of/irq.o
-  CC      drivers/of/of_reserved_mem.o
   AR      drivers/nvmem/layouts/built-in.a
+  CC      drivers/of/of_reserved_mem.o
   CC      drivers/nvmem/block.o
-  CC      drivers/of/resolver.o
   CC      drivers/nvmem/mtk-efuse.o
+  CC      drivers/of/resolver.o
   CC      drivers/of/overlay.o
   AR      drivers/nvmem/built-in.a
   AR      drivers/of/built-in.a
@@ -234,34 +231,34 @@
   CC [M]  lib/crypto/libdes.mod.o
   CC [M]  lib/crypto/libpoly1305.mod.o
   NM      .tmp_vmlinux.kallsyms1.syms
+  KSYMS   .tmp_vmlinux.kallsyms1.S
   CC [M]  lib/libcrc32c.mod.o
   CC [M]  drivers/net/phy/air_en8811h.mod.o
   CC [M]  drivers/net/phy/aquantia/aquantia.mod.o
-  KSYMS   .tmp_vmlinux.kallsyms1.S
   AS      .tmp_vmlinux.kallsyms1.o
   CC [M]  drivers/net/ppp/ppp_generic.mod.o
   CC [M]  drivers/net/ppp/ppp_async.mod.o
   CC [M]  drivers/net/ppp/pppox.mod.o
-  CC [M]  drivers/net/ppp/pppoe.mod.o
   LD      .tmp_vmlinux.kallsyms2
+  CC [M]  drivers/net/ppp/pppoe.mod.o
   CC [M]  drivers/net/slip/slhc.mod.o
   CC [M]  drivers/leds/leds-gpio.mod.o
   CC [M]  drivers/crypto/inside-secure/crypto_safexcel.mod.o
   CC [M]  net/netfilter/nfnetlink.mod.o
   CC [M]  net/netfilter/nf_log_syslog.mod.o
+  NM      .tmp_vmlinux.kallsyms2.syms
   CC [M]  net/netfilter/nf_nat.mod.o
   CC [M]  net/netfilter/nf_tables.mod.o
+  KSYMS   .tmp_vmlinux.kallsyms2.S
   CC [M]  net/netfilter/nft_numgen.mod.o
-  NM      .tmp_vmlinux.kallsyms2.syms
+  AS      .tmp_vmlinux.kallsyms2.o
   CC [M]  net/netfilter/nft_ct.mod.o
   CC [M]  net/netfilter/nft_flow_offload.mod.o
   CC [M]  net/netfilter/nft_limit.mod.o
-  KSYMS   .tmp_vmlinux.kallsyms2.S
-  AS      .tmp_vmlinux.kallsyms2.o
+  LD      vmlinux
   CC [M]  net/netfilter/nft_nat.mod.o
   CC [M]  net/netfilter/nft_quota.mod.o
   CC [M]  net/netfilter/nft_reject.mod.o
-  LD      vmlinux
   CC [M]  net/netfilter/nft_reject_inet.mod.o
   CC [M]  net/netfilter/nft_log.mod.o
   CC [M]  net/netfilter/nft_masq.mod.o
@@ -271,20 +268,21 @@
   CC [M]  net/netfilter/nft_fib_inet.mod.o
   CC [M]  net/netfilter/nft_chain_nat.mod.o
   CC [M]  net/netfilter/nf_flow_table_inet.mod.o
+  NM      System.map
   CC [M]  net/ipv4/netfilter/nf_reject_ipv4.mod.o
   CC [M]  net/ipv4/netfilter/nft_reject_ipv4.mod.o
+  SORTTAB vmlinux
+  OBJCOPY arch/arm64/boot/Image
   CC [M]  net/ipv4/netfilter/nft_fib_ipv4.mod.o
   CC [M]  net/ipv6/netfilter/nf_reject_ipv6.mod.o
   CC [M]  net/ipv6/netfilter/nft_reject_ipv6.mod.o
   CC [M]  net/ipv6/netfilter/nft_fib_ipv6.mod.o
-  NM      System.map
   LD [M]  arch/arm64/crypto/sha1-ce.ko
   LD [M]  arch/arm64/crypto/sha512-arm64.ko
   LD [M]  crypto/geniv.ko
   LD [M]  crypto/seqiv.ko
   LD [M]  crypto/md5.ko
   LD [M]  crypto/sha1_generic.ko
-  SORTTAB vmlinux
   LD [M]  crypto/chacha20poly1305.ko
   LD [M]  crypto/des_generic.ko
   LD [M]  crypto/chacha_generic.ko
@@ -298,7 +296,6 @@
   LD [M]  drivers/net/phy/air_en8811h.ko
   LD [M]  drivers/net/phy/aquantia/aquantia.ko
   LD [M]  drivers/net/ppp/ppp_generic.ko
-  OBJCOPY arch/arm64/boot/Image
   LD [M]  drivers/net/ppp/ppp_async.ko
   LD [M]  drivers/net/ppp/pppox.ko
   LD [M]  drivers/net/ppp/pppoe.ko
@@ -341,18 +338,18 @@ make[5]: Nothing to be done for 'compile'.
 make[5]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/image'
 make[4]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek'
 make[3]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux'
-time: target/linux/compile#931.39#140.62#277.92
+time: target/linux/compile#1758.87#220.36#511.72
 make[2]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt'
 export MAKEFLAGS= ;make -w -r buildinfo
 make[2]: Entering directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt'
 make[2]: Entering directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt'
+ make[3] diffconfig buildversion feedsversion
 make[3]: Entering directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/package/libs/libjson-c'
 make[3]: Entering directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/package/utils/dtc'
 make[3]: Entering directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/package/libs/toolchain'
- make[3] diffconfig buildversion feedsversion
-touch /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/.prepared_94347bea7768784c42ecbbab018af1c3_6664517399ebbbc92a37c5bb081b5c53_check
+touch /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/.prepared_40ba71b4e55f969a9ad47d7f93d3a16e_6664517399ebbbc92a37c5bb081b5c53_check
 mkdir -p /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain
-touch /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/.prepared_94347bea7768784c42ecbbab018af1c3_6664517399ebbbc92a37c5bb081b5c53
+touch /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/.prepared_40ba71b4e55f969a9ad47d7f93d3a16e_6664517399ebbbc92a37c5bb081b5c53
 rm -f /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/.configured_*
 rm -f /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/stamp/.toolchain_installed
 (cd /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/./; if [ -x ./configure ]; then find /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/ -name config.guess | xargs -r chmod u+w; find /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/ -name config.guess | xargs -r -n1 cp --remove-destination /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/scripts/config.guess; find /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/ -name config.sub | xargs -r chmod u+w; find /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/ -name config.sub | xargs -r -n1 cp --remove-destination /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/scripts/config.sub; AR="aarch64-openwrt-linux-musl-gcc-ar" AS="aarch64-openwrt-linux-musl-gcc -c -Os -pipe -mcpu=cortex-a53 -fno-caller-saves -fno-plt -fhonour-copts -fmacro-prefix-map=/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain=toolchain -Wformat -Werror=format-security -fstack-protector -D_FORTIFY_SOURCE=1 -Wl,-z,now -Wl,-z,relro" LD="aarch64-openwrt-linux-musl-ld.bfd" NM="aarch64-openwrt-linux-musl-gcc-nm" CC="aarch64-openwrt-linux-musl-gcc" GCC="aarch64-openwrt-linux-musl-gcc" CXX="aarch64-openwrt-linux-musl-g++" RANLIB="aarch64-openwrt-linux-musl-gcc-ranlib" STRIP=aarch64-openwrt-linux-musl-strip OBJCOPY=aarch64-openwrt-linux-musl-objcopy OBJDUMP=aarch64-openwrt-linux-musl-objdump SIZE=aarch64-openwrt-linux-musl-size CFLAGS="-Os -pipe -mcpu=cortex-a53 -fno-caller-saves -fno-plt -fhonour-copts -fmacro-prefix-map=/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain=toolchain -Wformat -Werror=format-security -fstack-protector -D_FORTIFY_SOURCE=1 -Wl,-z,now -Wl,-z,relro " CXXFLAGS="-Os -pipe -mcpu=cortex-a53 -fno-caller-saves -fno-plt -fhonour-copts -fmacro-prefix-map=/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain=toolchain -Wformat -Werror=format-security -fstack-protector -D_FORTIFY_SOURCE=1 -Wl,-z,now -Wl,-z,relro " CPPFLAGS="-I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/usr/include -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include/fortify " LDFLAGS="-L/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/usr/lib -L/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/lib -fuse-ld=bfd -znow -zrelro "   ./configure --target=aarch64-openwrt-linux --host=aarch64-openwrt-linux --build=x86_64-pc-linux-gnu --disable-dependency-tracking --program-prefix="" --program-suffix="" --prefix=/usr --exec-prefix=/usr --bindir=/usr/bin --sbindir=/usr/sbin --libexecdir=/usr/lib --sysconfdir=/etc --datadir=/usr/share --localstatedir=/var --mandir=/usr/man --infodir=/usr/info --disable-nls  ; fi; )
@@ -368,61 +365,63 @@ cp -fpR /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/tool
 cp -fpR /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/lib/libc.so* /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/.pkgdir/libc/lib/
 ln -sf ../../lib/libc.so /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/.pkgdir/libc/usr/bin/ldd
 cp -fpR /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/lib/libatomic.a /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/lib/libc.a /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/lib/libcrypt.a /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/lib/libdl.a /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/lib/libitm.a /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/lib/libm.a /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/lib/libpthread.a /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/lib/libresolv.a /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/lib/librt.a /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/lib/libssp_nonshared.a /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/lib/libstdc++.a /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/lib/libstdc++exp.a /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/lib/libstdc++fs.a /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/lib/libsupc++.a /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/lib/libutil.a /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/lib/libxnet.a /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/.pkgdir/libc/lib/
-mkdir -p /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/dl
 cp -fpR /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/lib/gcc/aarch64-openwrt-linux-musl/13.3.0/libgcc_pic.a /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/.pkgdir/libc/lib/libgcc_s_pic.a; cp -fpR /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/lib/gcc/aarch64-openwrt-linux-musl/13.3.0/libgcc.map /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/.pkgdir/libc/lib/libgcc_s_pic.map 
 touch /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/.pkgdir/libc.installed
-SHELL= flock /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/tmp/.dtc-1.7.1.tar.gz.flock -c '  	/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/scripts/download.pl "/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/dl" "dtc-1.7.1.tar.gz" "9532f10098455711a4da37816fd567dfc8523bb01f59ad6c44887a112e553d9e" "" "@KERNEL/software/utils/dtc"    '
 mkdir -p /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/root-mediatek/stamp
 SHELL= flock /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/.pkgdir/libc/. /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/root-mediatek/'
-. /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/include/shell.sh; /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/libdeflate-gzip -dc /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/dl/json-c-0.18-nodoc.tar.gz | tar -C /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/hostpkg/json-c-0.18/.. -xf -
+mkdir -p /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/dl
+SHELL= flock /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/tmp/.dtc-1.7.1.tar.gz.flock -c '  	/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/scripts/download.pl "/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/dl" "dtc-1.7.1.tar.gz" "9532f10098455711a4da37816fd567dfc8523bb01f59ad6c44887a112e553d9e" "" "@KERNEL/software/utils/dtc"    '
 touch /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/root-mediatek/stamp/.libc_installed
-[ ! -d ./src/ ] || cp -fpR ./src/* /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/hostpkg/json-c-0.18
+. /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/include/shell.sh; /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/libdeflate-gzip -dc /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/dl/json-c-0.18-nodoc.tar.gz | tar -C /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/hostpkg/json-c-0.18/.. -xf -
 rm -rf /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/ipkg-aarch64_cortex-a53/libgcc
 mkdir -p /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/bin/targets/mediatek/filogic/packages /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/ipkg-aarch64_cortex-a53/libgcc /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo
+[ ! -d ./src/ ] || cp -fpR ./src/* /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/hostpkg/json-c-0.18
+install -d -m0755 /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/ipkg-aarch64_cortex-a53/libgcc/lib
+cp -fpR /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/lib/libgcc_s.so.* /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/ipkg-aarch64_cortex-a53/libgcc/lib/
 
 Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/package/libs/libjson-c/patches/001-dont-build-docs.patch using plaintext: 
-patching file CMakeLists.txt
-install -d -m0755 /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/ipkg-aarch64_cortex-a53/libgcc/lib
-touch /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/hostpkg/json-c-0.18/.prepared42e62893191ff5cca1e87ae90604b376_6664517399ebbbc92a37c5bb081b5c53
-+ curl -f --connect-timeout 20 --retry 5 --location https://cdn.kernel.org/pub/software/utils/dtc/dtc-1.7.1.tar.gz
-cp -fpR /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/lib/libgcc_s.so.* /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/ipkg-aarch64_cortex-a53/libgcc/lib/
-mkdir -p "/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/hostpkg/json-c-0.18"
 find /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/ipkg-aarch64_cortex-a53/libgcc -name 'CVS' -o -name '.svn' -o -name '.#*' -o -name '*~'| xargs -r rm -rf
+patching file CMakeLists.txt
+touch /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/hostpkg/json-c-0.18/.prepareda5cb41b2d383d32b552c5d40b8801af1_6664517399ebbbc92a37c5bb081b5c53
+mkdir -p "/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/hostpkg/json-c-0.18"
+export CROSS="aarch64-openwrt-linux-musl-"  NO_RENAME=1 ; NM="aarch64-openwrt-linux-musl-nm" STRIP="/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/sstrip -z" STRIP_KMOD="/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/scripts/strip-kmod.sh" PATCHELF="/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/patchelf" /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/scripts/rstrip.sh /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/ipkg-aarch64_cortex-a53/libgcc
++ curl -f --connect-timeout 20 --retry 5 --location https://cdn.kernel.org/pub/software/utils/dtc/dtc-1.7.1.tar.gz
+(cd /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/hostpkg/json-c-0.18; CFLAGS="-O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/hostpkg/include -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/host/include" CXXFLAGS="-O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/hostpkg/include -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/host/include" LDFLAGS="-L/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/lib -L/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/hostpkg/lib -L/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/host/lib" cmake --no-warn-unused-cli -DCMAKE_BUILD_TYPE=Release -DCMAKE_C_COMPILER_LAUNCHER="" -DCMAKE_C_COMPILER="/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc" -DCMAKE_CXX_COMPILER_LAUNCHER="" -DCMAKE_CXX_COMPILER="/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/g++" -DCMAKE_ASM_COMPILER_LAUNCHER="" -DCMAKE_ASM_COMPILER="/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc" -DCMAKE_C_FLAGS_RELEASE="-DNDEBUG" -DCMAKE_CXX_FLAGS_RELEASE="-DNDEBUG" -DCMAKE_EXE_LINKER_FLAGS:STRING="-L/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/lib -L/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/hostpkg/lib -L/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/host/lib" -DCMAKE_MODULE_LINKER_FLAGS:STRING="-L/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/lib -L/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/hostpkg/lib -L/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/host/lib" -DCMAKE_SHARED_LINKER_FLAGS:STRING="-L/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/lib -L/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/hostpkg/lib -L/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/host/lib" -DCMAKE_FIND_ROOT_PATH="/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/host;/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/hostpkg;/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host" -DCMAKE_FIND_ROOT_PATH_MODE_PROGRAM=BOTH -DCMAKE_FIND_ROOT_PATH_MODE_LIBRARY=ONLY -DCMAKE_FIND_ROOT_PATH_MODE_INCLUDE=ONLY -DCMAKE_STRIP=: -DCMAKE_INSTALL_PREFIX=/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host -DCMAKE_PREFIX_PATH=/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host -DCMAKE_SKIP_RPATH=TRUE -DCMAKE_INSTALL_LIBDIR=lib -DCMAKE_EXPORT_PACKAGE_REGISTRY=FALSE -DCMAKE_EXPORT_NO_PACKAGE_REGISTRY=TRUE -DCMAKE_FIND_USE_PACKAGE_REGISTRY=FALSE -DCMAKE_FIND_PACKAGE_NO_PACKAGE_REGISTRY=TRUE -DCMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY=FALSE -DCMAKE_FIND_PACKAGE_NO_SYSTEM_PACKAGE_REGISTRY=TRUE -DBUILD_SHARED_LIBS=OFF -DCMAKE_GENERATOR="Ninja" -DDISABLE_EXTRA_LIBS=TRUE -DBUILD_SHARED_LIBS=FALSE /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/hostpkg/json-c-0.18 )
   % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
                                  Dload  Upload  Total   Spent   Left   Speed
-  0      0   0      0   0      0      0      0                              0(cd /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/hostpkg/json-c-0.18; CFLAGS="-O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/hostpkg/include -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/host/include" CXXFLAGS="-O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/hostpkg/include -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/host/include" LDFLAGS="-L/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/lib -L/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/hostpkg/lib -L/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/host/lib" cmake --no-warn-unused-cli -DCMAKE_BUILD_TYPE=Release -DCMAKE_C_COMPILER_LAUNCHER="" -DCMAKE_C_COMPILER="/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc" -DCMAKE_CXX_COMPILER_LAUNCHER="" -DCMAKE_CXX_COMPILER="/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/g++" -DCMAKE_ASM_COMPILER_LAUNCHER="" -DCMAKE_ASM_COMPILER="/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc" -DCMAKE_C_FLAGS_RELEASE="-DNDEBUG" -DCMAKE_CXX_FLAGS_RELEASE="-DNDEBUG" -DCMAKE_EXE_LINKER_FLAGS:STRING="-L/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/lib -L/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/hostpkg/lib -L/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/host/lib" -DCMAKE_MODULE_LINKER_FLAGS:STRING="-L/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/lib -L/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/hostpkg/lib -L/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/host/lib" -DCMAKE_SHARED_LINKER_FLAGS:STRING="-L/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/lib -L/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/hostpkg/lib -L/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/host/lib" -DCMAKE_FIND_ROOT_PATH="/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/host;/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/hostpkg;/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host" -DCMAKE_FIND_ROOT_PATH_MODE_PROGRAM=BOTH -DCMAKE_FIND_ROOT_PATH_MODE_LIBRARY=ONLY -DCMAKE_FIND_ROOT_PATH_MODE_INCLUDE=ONLY -DCMAKE_STRIP=: -DCMAKE_INSTALL_PREFIX=/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host -DCMAKE_PREFIX_PATH=/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host -DCMAKE_SKIP_RPATH=TRUE -DCMAKE_INSTALL_LIBDIR=lib -DCMAKE_EXPORT_PACKAGE_REGISTRY=FALSE -DCMAKE_EXPORT_NO_PACKAGE_REGISTRY=TRUE -DCMAKE_FIND_USE_PACKAGE_REGISTRY=FALSE -DCMAKE_FIND_PACKAGE_NO_PACKAGE_REGISTRY=TRUE -DCMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY=FALSE -DCMAKE_FIND_PACKAGE_NO_SYSTEM_PACKAGE_REGISTRY=TRUE -DBUILD_SHARED_LIBS=OFF -DCMAKE_GENERATOR="Ninja" -DDISABLE_EXTRA_LIBS=TRUE -DBUILD_SHARED_LIBS=FALSE /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/hostpkg/json-c-0.18 )
-export CROSS="aarch64-openwrt-linux-musl-"  NO_RENAME=1 ; NM="aarch64-openwrt-linux-musl-nm" STRIP="/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/sstrip -z" STRIP_KMOD="/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/scripts/strip-kmod.sh" PATCHELF="/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/patchelf" /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/scripts/rstrip.sh /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/ipkg-aarch64_cortex-a53/libgcc
-rstrip.sh: /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/ipkg-aarch64_cortex-a53/libgcc/lib/libgcc_s.so.1: shared object
+  0      0   0      0   0      0      0      0                              0rstrip.sh: /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/ipkg-aarch64_cortex-a53/libgcc/lib/libgcc_s.so.1: shared object
 install -d -m0755 /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/bin/targets/mediatek/filogic/packages/tmp
 mkdir -p /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/ipkg-aarch64_cortex-a53/libgcc/CONTROL
 (cd /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/ipkg-aarch64_cortex-a53/libgcc/CONTROL; ( echo "$CONTROL"; printf "Description: "; echo "$DESCRIPTION" | sed -e 's,^[[:space:]]*, ,g'; ) > control; chmod 644 control; ( echo "#!/bin/sh"; echo "[ \"\${IPKG_NO_SCRIPT}\" = \"1\" ] && exit 0"; echo "[ -s "\${IPKG_INSTROOT}/lib/functions.sh" ] || exit 0"; echo ". \${IPKG_INSTROOT}/lib/functions.sh"; echo "default_postinst \$0 \$@"; ) > postinst; ( echo "#!/bin/sh"; echo "[ -s "\${IPKG_INSTROOT}/lib/functions.sh" ] || exit 0"; echo ". \${IPKG_INSTROOT}/lib/functions.sh"; echo "default_prerm \$0 \$@"; ) > prerm; chmod 0755 postinst prerm;  )
 /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/fakeroot /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/bash /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/scripts/ipkg-build -m "" /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/ipkg-aarch64_cortex-a53/libgcc /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/bin/targets/mediatek/filogic/packages
 Not searching for unused variables given on the command line.
 -- The C compiler identification is GNU 15.2.0
+100 210.0k 100 210.0k   0      0  2.04M      0                              0100 210.0k 100 210.0k   0      0  2.04M      0                              0100 210.0k 100 210.0k   0      0  2.03M      0                              0
 -- Detecting C compiler ABI info
-100 210.0k 100 210.0k   0      0  1.83M      0                              0100 210.0k 100 210.0k   0      0  1.82M      0                              0100 210.0k 100 210.0k   0      0  1.82M      0                              0
+. /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/include/shell.sh; /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/libdeflate-gzip -dc /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/dl/dtc-1.7.1.tar.gz | tar -C /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/hostpkg/dtc-1.7.1/.. -xf -
 Packaged contents of /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/ipkg-aarch64_cortex-a53/libgcc into /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/bin/targets/mediatek/filogic/packages/libgcc1_13.3.0-r4_aarch64_cortex-a53.ipk
 rm -rf /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/ipkg-aarch64_cortex-a53/libc
-mkdir -p /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/bin/targets/mediatek/filogic/packages /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/ipkg-aarch64_cortex-a53/libc /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo
-. /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/include/shell.sh; /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/libdeflate-gzip -dc /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/dl/dtc-1.7.1.tar.gz | tar -C /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/hostpkg/dtc-1.7.1/.. -xf -
-install -d -m0755 /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/ipkg-aarch64_cortex-a53/libc/lib /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/ipkg-aarch64_cortex-a53/libc/usr/bin
-cp -fpR /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/lib/ld-musl-*.so* /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/ipkg-aarch64_cortex-a53/libc/lib/
-cp -fpR /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/lib/libc.so* /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/ipkg-aarch64_cortex-a53/libc/lib/
 [ ! -d ./src/ ] || cp -fpR ./src/* /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/hostpkg/dtc-1.7.1
--- Detecting C compiler ABI info - done
-ln -sf ../../lib/libc.so /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/ipkg-aarch64_cortex-a53/libc/usr/bin/ldd
-find /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/ipkg-aarch64_cortex-a53/libc -name 'CVS' -o -name '.svn' -o -name '.#*' -o -name '*~'| xargs -r rm -rf
+mkdir -p /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/bin/targets/mediatek/filogic/packages /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/ipkg-aarch64_cortex-a53/libc /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo
+install -d -m0755 /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/ipkg-aarch64_cortex-a53/libc/lib /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/ipkg-aarch64_cortex-a53/libc/usr/bin
 
 Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/package/utils/dtc/patches/000-dtc-fdt-overlay-const-qualifier.patch using plaintext: 
 patching file libfdt/fdt_overlay.c
+patching file fdtput.c
+Hunk #1 succeeded at 233 with fuzz 1.
+cp -fpR /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/lib/ld-musl-*.so* /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/ipkg-aarch64_cortex-a53/libc/lib/
+touch /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/hostpkg/dtc-1.7.1/.preparedb9edd66944eb13995b33cdf9965ca659_6664517399ebbbc92a37c5bb081b5c53
+cp -fpR /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/lib/libc.so* /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/ipkg-aarch64_cortex-a53/libc/lib/
+ln -sf ../../lib/libc.so /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/ipkg-aarch64_cortex-a53/libc/usr/bin/ldd
+/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/sed -e "s|@CC@|'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc',|" -e "s|@CXX@|'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/g++',|" -e "s|@PKGCONFIG@|/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/pkg-config|" -e "s|@CMAKE@|/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/cmake|" -e "s|@PYTHON@|/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/python3|" -e "s|@CFLAGS@|'-O2', '-I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include', '-I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/hostpkg/include', '-I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/host/include', '-I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include', '-I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/hostpkg/include', '-I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/host/include',|" -e "s|@CXXFLAGS@|'-O2', '-I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include', '-I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/hostpkg/include', '-I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/host/include', '-I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include', '-I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/hostpkg/include', '-I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/host/include',|" -e "s|@LDFLAGS@|'-L/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/lib', '-L/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/hostpkg/lib', '-L/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/host/lib', '-Wl,-rpath=/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/hostpkg/lib',|" -e "s|@PREFIX@|/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/hostpkg|" < /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/lib/meson/openwrt-native.txt.in > /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/hostpkg/dtc-1.7.1/openwrt-native.txt
+find /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/ipkg-aarch64_cortex-a53/libc -name 'CVS' -o -name '.svn' -o -name '.#*' -o -name '*~'| xargs -r rm -rf
+/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/python3 /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/meson.py  setup --native-file /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/hostpkg/dtc-1.7.1/openwrt-native.txt -Ddefault_library=static -Dtests=false -Dtools=true -Dyaml=disabled -Dvalgrind=disabled -Dpython=disabled -Dstatic-build=false /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/hostpkg/dtc-1.7.1/openwrt-build /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/hostpkg/dtc-1.7.1/openwrt-build/..
+-- Detecting C compiler ABI info - done
+export CROSS="aarch64-openwrt-linux-musl-"  NO_RENAME=1 ; NM="aarch64-openwrt-linux-musl-nm" STRIP="/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/sstrip -z" STRIP_KMOD="/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/scripts/strip-kmod.sh" PATCHELF="/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/patchelf" /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/scripts/rstrip.sh /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/ipkg-aarch64_cortex-a53/libc
 -- Check for working C compiler: /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc - skipped
 -- Detecting C compile features
 -- Detecting C compile features - done
-touch /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/hostpkg/dtc-1.7.1/.prepared6e0ab3131988040f31216877b05acce2_6664517399ebbbc92a37c5bb081b5c53
 -- Looking for fcntl.h
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/sed -e "s|@CC@|'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc',|" -e "s|@CXX@|'/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/g++',|" -e "s|@PKGCONFIG@|/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/pkg-config|" -e "s|@CMAKE@|/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/cmake|" -e "s|@PYTHON@|/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/python3|" -e "s|@CFLAGS@|'-O2', '-I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include', '-I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/hostpkg/include', '-I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/host/include', '-I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include', '-I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/hostpkg/include', '-I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/host/include',|" -e "s|@CXXFLAGS@|'-O2', '-I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include', '-I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/hostpkg/include', '-I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/host/include', '-I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include', '-I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/hostpkg/include', '-I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/host/include',|" -e "s|@LDFLAGS@|'-L/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/lib', '-L/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/hostpkg/lib', '-L/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/host/lib', '-Wl,-rpath=/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/hostpkg/lib',|" -e "s|@PREFIX@|/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/hostpkg|" < /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/lib/meson/openwrt-native.txt.in > /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/hostpkg/dtc-1.7.1/openwrt-native.txt
-export CROSS="aarch64-openwrt-linux-musl-"  NO_RENAME=1 ; NM="aarch64-openwrt-linux-musl-nm" STRIP="/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/sstrip -z" STRIP_KMOD="/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/scripts/strip-kmod.sh" PATCHELF="/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/patchelf" /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/scripts/rstrip.sh /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/ipkg-aarch64_cortex-a53/libc
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/python3 /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/meson.py  setup --native-file /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/hostpkg/dtc-1.7.1/openwrt-native.txt -Ddefault_library=static -Dtests=false -Dtools=true -Dyaml=disabled -Dvalgrind=disabled -Dpython=disabled -Dstatic-build=false /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/hostpkg/dtc-1.7.1/openwrt-build /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/hostpkg/dtc-1.7.1/openwrt-build/..
 rstrip.sh: /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/ipkg-aarch64_cortex-a53/libc/lib/libc.so: shared object
 install -d -m0755 /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/bin/targets/mediatek/filogic/packages/tmp
 mkdir -p /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/ipkg-aarch64_cortex-a53/libc/CONTROL
@@ -435,10 +434,10 @@ mkdir -p /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/targe
 Packaged contents of /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/ipkg-aarch64_cortex-a53/libc into /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/bin/targets/mediatek/filogic/packages/libc_1.2.5-r4_aarch64_cortex-a53.ipk
 rm -rf /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/ipkg-aarch64_cortex-a53/libpthread
 mkdir -p /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/bin/targets/mediatek/filogic/packages /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/ipkg-aarch64_cortex-a53/libpthread /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo
--- Looking for stdarg.h - found
--- Looking for strings.h
 install -d -m0755 /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/ipkg-aarch64_cortex-a53/libpthread/lib
 find /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/ipkg-aarch64_cortex-a53/libpthread -name 'CVS' -o -name '.svn' -o -name '.#*' -o -name '*~'| xargs -r rm -rf
+-- Looking for stdarg.h - found
+-- Looking for strings.h
 export CROSS="aarch64-openwrt-linux-musl-"  NO_RENAME=1 ; NM="aarch64-openwrt-linux-musl-nm" STRIP="/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/sstrip -z" STRIP_KMOD="/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/scripts/strip-kmod.sh" PATCHELF="/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/patchelf" /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/scripts/rstrip.sh /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/ipkg-aarch64_cortex-a53/libpthread
 install -d -m0755 /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/bin/targets/mediatek/filogic/packages/tmp
 mkdir -p /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/ipkg-aarch64_cortex-a53/libpthread/CONTROL
@@ -446,17 +445,15 @@ mkdir -p /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/targe
 /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/fakeroot /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/bash /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/scripts/ipkg-build -m "" /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/ipkg-aarch64_cortex-a53/libpthread /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/bin/targets/mediatek/filogic/packages
 -- Looking for strings.h - found
 -- Looking for string.h
--- Looking for string.h - found
--- Looking for syslog.h
 Packaged contents of /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/ipkg-aarch64_cortex-a53/libpthread into /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/bin/targets/mediatek/filogic/packages/libpthread_1.2.5-r4_aarch64_cortex-a53.ipk
 echo "libc" >> /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/toolchain.default.install
 rm -rf /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/.pkgdir/libgcc.installed /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/.pkgdir/libgcc
 mkdir -p /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/.pkgdir/libgcc
 install -d -m0755 /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/.pkgdir/libgcc/lib
--- Looking for syslog.h - found
--- Looking for 4 include files stdlib.h, ..., float.h
 cp -fpR /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/lib/libgcc_s.so.* /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/.pkgdir/libgcc/lib/
+-- Looking for string.h - found
 touch /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/.pkgdir/libgcc.installed
+-- Looking for syslog.h
 rm -rf /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/.pkgdir/libpthread.installed /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/.pkgdir/libpthread
 mkdir -p /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/.pkgdir/libpthread
 install -d -m0755 /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/.pkgdir/libpthread/lib
@@ -466,15 +463,17 @@ echo '1' | cmp -s - /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/stag
 SHELL= flock /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/.pkgdir/libgcc/. /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/root-mediatek/'
 touch /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/root-mediatek/stamp/.libgcc_installed
 echo "libgcc" >> /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/toolchain.default.install
--- Looking for 4 include files stdlib.h, ..., float.h - found
--- Looking for unistd.h
+-- Looking for syslog.h - found
+-- Looking for 4 include files stdlib.h, ..., float.h
 mkdir -p /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/root-mediatek/stamp
 SHELL= flock /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/toolchain/.pkgdir/libpthread/. /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/root-mediatek/'
 touch /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/root-mediatek/stamp/.libpthread_installed
 echo "libpthread" >> /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/toolchain.default.install
 make[3]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/package/libs/toolchain'
-time: package/libs/toolchain/compile#0.48#0.66#1.21
+time: package/libs/toolchain/compile#0.59#1.00#1.96
 make[3]: Entering directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/package/kernel/gpio-button-hotplug'
+-- Looking for 4 include files stdlib.h, ..., float.h - found
+-- Looking for unistd.h
 -- Looking for unistd.h - found
 -- Looking for sys/types.h
 -- Looking for sys/types.h - found
@@ -485,27 +484,26 @@ make[3]: Entering directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/ope
 -- Looking for endian.h
 -- Looking for endian.h - found
 -- Looking for limits.h
--- Looking for limits.h - found
--- Looking for locale.h
-touch /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/.prepared_226487de71ce329c19fa53310ef2fdfe_6664517399ebbbc92a37c5bb081b5c53_check
+touch /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/.prepared_0608d155258dfb664686dae542a969fc_6664517399ebbbc92a37c5bb081b5c53_check
 true
 [ ! -d ./src/ ] || cp -fpR ./src/. /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug
-touch /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/.prepared_226487de71ce329c19fa53310ef2fdfe_6664517399ebbbc92a37c5bb081b5c53
+touch /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/.prepared_0608d155258dfb664686dae542a969fc_6664517399ebbbc92a37c5bb081b5c53
 rm -f /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/.configured_*
 rm -f /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/stamp/.gpio-button-hotplug_installed
--- Looking for locale.h - found
--- Looking for memory.h
 (cd /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/./; if [ -x ./configure ]; then find /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/ -name config.guess | xargs -r chmod u+w; find /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/ -name config.guess | xargs -r -n1 cp --remove-destination /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/scripts/config.guess; find /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/ -name config.sub | xargs -r chmod u+w; find /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/ -name config.sub | xargs -r -n1 cp --remove-destination /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/scripts/config.sub; AR="aarch64-openwrt-linux-musl-gcc-ar" AS="aarch64-openwrt-linux-musl-gcc -c -Os -pipe -mcpu=cortex-a53 -fno-caller-saves -fno-plt -fhonour-copts -fmacro-prefix-map=/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug=gpio-button-hotplug -Wformat -Werror=format-security -fstack-protector -D_FORTIFY_SOURCE=1 -Wl,-z,now -Wl,-z,relro" LD="aarch64-openwrt-linux-musl-ld.bfd" NM="aarch64-openwrt-linux-musl-gcc-nm" CC="aarch64-openwrt-linux-musl-gcc" GCC="aarch64-openwrt-linux-musl-gcc" CXX="aarch64-openwrt-linux-musl-g++" RANLIB="aarch64-openwrt-linux-musl-gcc-ranlib" STRIP=aarch64-openwrt-linux-musl-strip OBJCOPY=aarch64-openwrt-linux-musl-objcopy OBJDUMP=aarch64-openwrt-linux-musl-objdump SIZE=aarch64-openwrt-linux-musl-size CFLAGS="-Os -pipe -mcpu=cortex-a53 -fno-caller-saves -fno-plt -fhonour-copts -fmacro-prefix-map=/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug=gpio-button-hotplug -Wformat -Werror=format-security -fstack-protector -D_FORTIFY_SOURCE=1 -Wl,-z,now -Wl,-z,relro " CXXFLAGS="-Os -pipe -mcpu=cortex-a53 -fno-caller-saves -fno-plt -fhonour-copts -fmacro-prefix-map=/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug=gpio-button-hotplug -Wformat -Werror=format-security -fstack-protector -D_FORTIFY_SOURCE=1 -Wl,-z,now -Wl,-z,relro " CPPFLAGS="-I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/usr/include -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include/fortify " LDFLAGS="-L/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/usr/lib -L/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/lib -fuse-ld=bfd -znow -zrelro "   ./configure --target=aarch64-openwrt-linux --host=aarch64-openwrt-linux --build=x86_64-pc-linux-gnu --disable-dependency-tracking --program-prefix="" --program-suffix="" --prefix=/usr --exec-prefix=/usr --bindir=/usr/bin --sbindir=/usr/sbin --libexecdir=/usr/lib --sysconfdir=/etc --datadir=/usr/share --localstatedir=/var --mandir=/usr/man --infodir=/usr/info --disable-nls  ; fi; )
 touch /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/.configured_68b329da9893e34099c7d8ad5cb9c940
 rm -f /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/.built
 touch /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/.built_check
+-- Looking for limits.h - found
+-- Looking for locale.h
 make -C /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.6.104 KCFLAGS="-fmacro-prefix-map=/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl=target-aarch64_cortex-a53_musl -fno-caller-saves " HOSTCFLAGS="-O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/hostpkg/include -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/host/include -Wall -Wmissing-prototypes -Wstrict-prototypes" CROSS_COMPILE="aarch64-openwrt-linux-musl-" ARCH="arm64" KBUILD_HAVE_NLS=no KBUILD_BUILD_USER="" KBUILD_BUILD_HOST="" KBUILD_BUILD_TIMESTAMP="Fri Sep 19 21:19:38 2025" KBUILD_BUILD_VERSION="0" KBUILD_HOSTLDFLAGS="-L/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/lib" CONFIG_SHELL="bash" V=''  cmd_syscalls= KBUILD_EXTRA_SYMBOLS="" CC="aarch64-openwrt-linux-musl-gcc" KERNELRELEASE=6.6.104 M="/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug" modules
 make[4]: Entering directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.6.104'
+-- Looking for locale.h - found
+-- Looking for memory.h
 -- Looking for memory.h - found
 -- Looking for stdint.h
 -- Looking for stdint.h - found
 -- Looking for stdlib.h
- make[4] scripts/config/conf
 -- Looking for stdlib.h - found
 -- Looking for sys/cdefs.h
 -- Looking for sys/cdefs.h - found
@@ -520,8 +518,10 @@ make[4]: Entering directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/ope
 -- Looking for _isnan
 -- Looking for _isnan - not found
 -- Looking for _finite
+ make[4] scripts/config/conf
 -- Looking for _finite - not found
 -- Looking for INFINITY
+  CC [M]  /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/gpio-button-hotplug.o
 The Meson build system
 Version: 1.5.1
 Source dir: /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/hostpkg/dtc-1.7.1
@@ -567,143 +567,143 @@ dtc 1.7.1
     yaml           : disabled
 
 Found ninja-1.12.1 at /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/ninja
+touch /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/hostpkg/dtc-1.7.1/.configured
+MAKEFLAGS="--jobserver-auth=fifo:/tmp/GMfifo73968" /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/ninja   -C /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/hostpkg/dtc-1.7.1/openwrt-build 
 -- Looking for INFINITY - found
 -- Looking for isinf
-  CC [M]  /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/gpio-button-hotplug.o
-touch /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/hostpkg/dtc-1.7.1/.configured
-MAKEFLAGS="--jobserver-auth=fifo:/tmp/GMfifo73707" /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/ninja   -C /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/hostpkg/dtc-1.7.1/openwrt-build 
 ninja: Entering directory `/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/hostpkg/dtc-1.7.1/openwrt-build'
+[1/45] Compiling C object libfdt/libfdt.so.1.7.1.p/fdt_empty_tree.c.o
+[2/45] Compiling C object libfdt/libfdt.so.1.7.1.p/fdt_addresses.c.o
+[3/45] Compiling C object libfdt/libfdt.so.1.7.1.p/fdt_check.c.o
+[4/45] Compiling C object libfdt/libfdt.so.1.7.1.p/fdt_strerror.c.o
 -- Looking for isinf - found
 -- Looking for isnan
-[1/45] Compiling C object libfdt/libfdt.so.1.7.1.p/fdt_empty_tree.c.o
-[2/45] Compiling C object libfdt/libfdt.so.1.7.1.p/fdt_check.c.o
-[3/45] Compiling C object libfdt/libfdt.so.1.7.1.p/fdt_addresses.c.o
-[4/45] Compiling C object libfdt/libfdt.so.1.7.1.p/fdt_strerror.c.o
-[5/45] Compiling C object libfdt/libfdt.so.1.7.1.p/fdt_rw.c.o
+[5/45] Compiling C object libfdt/libfdt.so.1.7.1.p/fdt_wip.c.o
+[6/45] Compiling C object libfdt/libfdt.so.1.7.1.p/fdt.c.o
+[7/45] Generating 'convert-dtsv0.p/convert-dtsv0-lexer.l.lex.c'
+[8/45] Compiling C object libfdt/libfdt.so.1.7.1.p/fdt_overlay.c.o
+[9/45] Generating 'dtc.p/dtc-lexer.l.lex.c'
+[10/45] Generating version_gen.h with a custom command
+fatal: not a git repository (or any of the parent directories): .git
 -- Looking for isnan - found
 -- Looking for nan
-[6/45] Compiling C object libfdt/libfdt.so.1.7.1.p/fdt.c.o
-[7/45] Compiling C object libfdt/libfdt.so.1.7.1.p/fdt_sw.c.o
-[8/45] Generating 'convert-dtsv0.p/convert-dtsv0-lexer.l.lex.c'
-[9/45] Generating 'dtc.p/dtc-lexer.l.lex.c'
-[10/45] Compiling C object libfdt/libfdt.so.1.7.1.p/fdt_wip.c.o
-[11/45] Generating version_gen.h with a custom command
-fatal: not a git repository (or any of the parent directories): .git
-[12/45] Generating from 'dtc-parser.y'
-[13/45] Compiling C object libfdt/libfdt.so.1.7.1.p/fdt_overlay.c.o
+[11/45] Generating from 'dtc-parser.y'
+[12/45] Compiling C object libfdt/libfdt.so.1.7.1.p/fdt_sw.c.o
+[13/45] Compiling C object libfdt/libfdt.so.1.7.1.p/fdt_ro.c.o
+[14/45] Compiling C object libfdt/libfdt.so.1.7.1.p/fdt_rw.c.o
 -- Looking for nan - found
 -- Looking for _doprnt
-[14/45] Compiling C object libfdt/libfdt.so.1.7.1.p/fdt_ro.c.o
+[15/45] Linking target libfdt/libfdt.so.1.7.1
 -- Looking for _doprnt - not found
 -- Looking for snprintf
-[15/45] Linking target libfdt/libfdt.so.1.7.1
-  MODPOST /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/Module.symvers
-[16/45] Compiling C object dtc.p/meson-generated_dtc-parser.tab.c.o
+[16/45] Compiling C object convert-dtsv0.p/srcpos.c.o
 -- Looking for snprintf - found
 -- Looking for vasprintf
-  CC [M]  /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/gpio-button-hotplug.mod.o
-[17/45] Compiling C object convert-dtsv0.p/srcpos.c.o
+[17/45] Generating symbol file libfdt/libfdt.so.1.7.1.p/libfdt.so.1.7.1.symbols
+[18/45] Compiling C object convert-dtsv0.p/util.c.o
+[19/45] Compiling C object convert-dtsv0.p/meson-generated_convert-dtsv0-lexer.l.lex.c.o
 -- Looking for vasprintf - found
 -- Looking for vsnprintf
-[18/45] Compiling C object convert-dtsv0.p/util.c.o
-[19/45] Compiling C object dtc.p/meson-generated_dtc-lexer.l.lex.c.o
-[20/45] Generating symbol file libfdt/libfdt.so.1.7.1.p/libfdt.so.1.7.1.symbols
-[21/45] Compiling C object convert-dtsv0.p/meson-generated_convert-dtsv0-lexer.l.lex.c.o
+[20/45] Compiling C object dtc.p/meson-generated_dtc-lexer.l.lex.c.o
+[21/45] Compiling C object dtc.p/dtc.c.o
 -- Looking for vsnprintf - found
 -- Looking for vprintf
-[22/45] Compiling C object dtc.p/dtc.c.o
-[23/45] Compiling C object dtc.p/fstree.c.o
-[24/45] Compiling C object dtc.p/data.c.o
+[22/45] Compiling C object dtc.p/fstree.c.o
+[23/45] Compiling C object dtc.p/data.c.o
+[24/45] Compiling C object dtc.p/meson-generated_dtc-parser.tab.c.o
+  MODPOST /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/Module.symvers
+  CC [M]  /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/gpio-button-hotplug.mod.o
 -- Looking for vprintf - found
 -- Looking for arc4random
+-- Looking for arc4random - found
+-- Looking for open
+[25/45] Compiling C object dtc.p/srcpos.c.o
+[26/45] Compiling C object dtc.p/util.c.o
+[27/45] Compiling C object dtc.p/flattree.c.o
+-- Looking for open - found
+-- Looking for realloc
+[28/45] Compiling C object dtc.p/livetree.c.o
+-- Looking for realloc - found
+-- Looking for setlocale
+[29/45] Compiling C object dtc.p/treesource.c.o
+-- Looking for setlocale - found
+-- Looking for uselocale
+[30/45] Compiling C object fdtdump.p/util.c.o
+[31/45] Compiling C object fdtdump.p/fdtdump.c.o
+-- Looking for uselocale - found
+-- Looking for strcasecmp
+[32/45] Compiling C object fdtget.p/fdtget.c.o
+[33/45] Compiling C object fdtget.p/util.c.o
+[34/45] Linking static target libfdt/libfdt.a
+[35/45] Compiling C object dtc.p/checks.c.o
+[36/45] Compiling C object fdtoverlay.p/fdtoverlay.c.o
+-- Looking for strcasecmp - found
+-- Looking for strncasecmp
+[37/45] Linking target convert-dtsv0
+[38/45] Linking target dtc
+[39/45] Linking target fdtdump
+[40/45] Compiling C object fdtput.p/util.c.o
+[41/45] Linking target fdtget
+-- Looking for strncasecmp - found
+-- Looking for strdup
+[42/45] Compiling C object fdtoverlay.p/util.c.o
+[43/45] Compiling C object fdtput.p/fdtput.c.o
+FAILED: fdtput.p/fdtput.c.o 
+/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -Ifdtput.p -I. -I.. -Ilibfdt -I../libfdt -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/hostpkg/include -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/host/include -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -Werror -O0 -g -Wpointer-arith -Wcast-qual -Wnested-externs -Wstrict-prototypes -Wmissing-prototypes -Wredundant-decls -Wshadow -Wsuggest-attribute=format -Wwrite-strings -DFDT_ASSUME_MASK=0 -DNO_YAML -DNO_VALGRIND -O2 -MD -MQ fdtput.p/fdtput.c.o -MF fdtput.p/fdtput.c.o.d -o fdtput.p/fdtput.c.o -c ../fdtput.c
+../fdtput.c: In function 'create_node':
+../fdtput.c:235:13: error: cast discards 'const' qualifier from pointer target type [-Werror=cast-qual]
+  235 |         p = (char *)strrchr(node_name, '/');
+      |             ^
+cc1: all warnings being treated as errors
+-- Looking for strdup - found
+-- Looking for strerror
+[44/45] Linking target fdtoverlay
+ninja: build stopped: subcommand failed.
+make[3]: *** [Makefile:114: /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/hostpkg/dtc-1.7.1/.built] Error 1
+make[3]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/package/utils/dtc'
+time: package/utils/dtc/host-compile#10.12#1.73#6.85
+    ERROR: package/utils/dtc [host] failed to build.
+make[2]: *** [package/Makefile:175: package/utils/dtc/host/compile] Error 1
+make[2]: *** Waiting for unfinished jobs....
   LD [M]  /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/gpio-button-hotplug.ko
 make[4]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.6.104'
 for subdir in .; do realdir=$(readlink -f /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug); grep -F /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/$subdir/Module.symvers >> /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/Module.symvers.tmp; [ "/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug" = "$realdir" ] || grep -F $realdir /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/$subdir/Module.symvers >> /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/Module.symvers.tmp; done; sort -u /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/Module.symvers.tmp > /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/Module.symvers; mkdir -p /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/symvers; mv /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/Module.symvers /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/symvers/gpio-button-hotplug.symvers
 touch /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/.built
--- Looking for arc4random - found
--- Looking for open
 rm -rf /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/.pkgdir/kmod-gpio-button-hotplug.installed /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/.pkgdir/kmod-gpio-button-hotplug
 mkdir -p /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/.pkgdir/kmod-gpio-button-hotplug
-[25/45] Compiling C object dtc.p/srcpos.c.o
+-- Looking for strerror - found
+-- Looking for vsyslog
 mkdir -p /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/.pkgdir/kmod-gpio-button-hotplug/etc/modules.d; ( echo "gpio-button-hotplug"; ) > /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/.pkgdir/kmod-gpio-button-hotplug/etc/modules.d/30-gpio-button-hotplug;  mkdir -p /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/.pkgdir/kmod-gpio-button-hotplug/etc/modules-boot.d; ln -sf ../modules.d/30-gpio-button-hotplug /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/.pkgdir/kmod-gpio-button-hotplug/etc/modules-boot.d/;
 touch /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/.pkgdir/kmod-gpio-button-hotplug.installed
-[26/45] Compiling C object dtc.p/util.c.o
 mkdir -p /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/root-mediatek/stamp
--- Looking for open - found
--- Looking for realloc
 SHELL= flock /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/.pkgdir/kmod-gpio-button-hotplug/. /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/root-mediatek/'
 touch /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/root-mediatek/stamp/.kmod-gpio-button-hotplug_installed
 rm -rf /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/ipkg-aarch64_cortex-a53/kmod-gpio-button-hotplug
 mkdir -p /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/bin/targets/mediatek/filogic/packages /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/ipkg-aarch64_cortex-a53/kmod-gpio-button-hotplug /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo
-[27/45] Compiling C object dtc.p/livetree.c.o
-mkdir -p /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/ipkg-aarch64_cortex-a53/kmod-gpio-button-hotplug/etc/modules.d; ( echo "gpio-button-hotplug"; ) > /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/ipkg-aarch64_cortex-a53/kmod-gpio-button-hotplug/etc/modules.d/30-gpio-button-hotplug;  mkdir -p /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/ipkg-aarch64_cortex-a53/kmod-gpio-button-hotplug/etc/modules-boot.d; ln -sf ../modules.d/30-gpio-button-hotplug /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/ipkg-aarch64_cortex-a53/kmod-gpio-button-hotplug/etc/modules-boot.d/;
--- Looking for realloc - found
--- Looking for setlocale
-find /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/ipkg-aarch64_cortex-a53/kmod-gpio-button-hotplug -name 'CVS' -o -name '.svn' -o -name '.#*' -o -name '*~'| xargs -r rm -rf
--- Looking for setlocale - found
--- Looking for uselocale
-[28/45] Compiling C object fdtget.p/fdtget.c.o
-[29/45] Compiling C object dtc.p/treesource.c.o
-[30/45] Compiling C object fdtdump.p/fdtdump.c.o
--- Looking for uselocale - found
--- Looking for strcasecmp
-export CROSS="aarch64-openwrt-linux-musl-"  NO_RENAME=1 ; NM="aarch64-openwrt-linux-musl-nm" STRIP="/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/sstrip -z" STRIP_KMOD="/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/scripts/strip-kmod.sh" PATCHELF="/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/patchelf" /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/scripts/rstrip.sh /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/ipkg-aarch64_cortex-a53/kmod-gpio-button-hotplug
-[31/45] Compiling C object fdtdump.p/util.c.o
-[32/45] Compiling C object dtc.p/flattree.c.o
-rstrip.sh: /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/ipkg-aarch64_cortex-a53/kmod-gpio-button-hotplug/lib/modules/6.6.104/gpio-button-hotplug.ko: relocatable
-install -d -m0755 /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/bin/targets/mediatek/filogic/packages/tmp
-mkdir -p /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/ipkg-aarch64_cortex-a53/kmod-gpio-button-hotplug/CONTROL
--- Looking for strcasecmp - found
--- Looking for strncasecmp
-(cd /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/ipkg-aarch64_cortex-a53/kmod-gpio-button-hotplug/CONTROL; ( echo "$CONTROL"; printf "Description: "; echo "$DESCRIPTION" | sed -e 's,^[[:space:]]*, ,g'; ) > control; chmod 644 control; ( echo "#!/bin/sh"; echo "[ \"\${IPKG_NO_SCRIPT}\" = \"1\" ] && exit 0"; echo "[ -s "\${IPKG_INSTROOT}/lib/functions.sh" ] || exit 0"; echo ". \${IPKG_INSTROOT}/lib/functions.sh"; echo "default_postinst \$0 \$@"; ) > postinst; ( echo "#!/bin/sh"; echo "[ -s "\${IPKG_INSTROOT}/lib/functions.sh" ] || exit 0"; echo ". \${IPKG_INSTROOT}/lib/functions.sh"; echo "default_prerm \$0 \$@"; ) > prerm; chmod 0755 postinst prerm;  )
-[33/45] Compiling C object fdtget.p/util.c.o
-[34/45] Linking static target libfdt/libfdt.a
-[35/45] Compiling C object dtc.p/checks.c.o
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/fakeroot /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/bash /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/scripts/ipkg-build -m "" /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/ipkg-aarch64_cortex-a53/kmod-gpio-button-hotplug /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/bin/targets/mediatek/filogic/packages
-[36/45] Linking target convert-dtsv0
-[37/45] Compiling C object fdtoverlay.p/fdtoverlay.c.o
--- Looking for strncasecmp - found
--- Looking for strdup
-[38/45] Linking target dtc
-[39/45] Compiling C object fdtput.p/fdtput.c.o
-FAILED: fdtput.p/fdtput.c.o 
-/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/gcc -Ifdtput.p -I. -I.. -Ilibfdt -I../libfdt -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/hostpkg/include -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/host/include -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -Werror -O0 -g -Wpointer-arith -Wcast-qual -Wnested-externs -Wstrict-prototypes -Wmissing-prototypes -Wredundant-decls -Wshadow -Wsuggest-attribute=format -Wwrite-strings -DFDT_ASSUME_MASK=0 -DNO_YAML -DNO_VALGRIND -O2 -MD -MQ fdtput.p/fdtput.c.o -MF fdtput.p/fdtput.c.o.d -o fdtput.p/fdtput.c.o -c ../fdtput.c
-../fdtput.c: In function 'create_node':
-../fdtput.c:235:11: error: assignment discards 'const' qualifier from pointer target type [-Werror=discarded-qualifiers]
-  235 |         p = strrchr(node_name, '/');
-      |           ^
-cc1: all warnings being treated as errors
-[40/45] Linking target fdtdump
-[41/45] Linking target fdtget
-[42/45] Compiling C object fdtput.p/util.c.o
-[43/45] Compiling C object fdtoverlay.p/util.c.o
-ninja: build stopped: subcommand failed.
-make[3]: *** [Makefile:114: /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/hostpkg/dtc-1.7.1/.built] Error 1
-make[3]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/package/utils/dtc'
-time: package/utils/dtc/host-compile#6.56#1.19#4.55
-    ERROR: package/utils/dtc [host] failed to build.
-make[2]: *** [package/Makefile:175: package/utils/dtc/host/compile] Error 1
-make[2]: *** Waiting for unfinished jobs....
-Packaged contents of /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/ipkg-aarch64_cortex-a53/kmod-gpio-button-hotplug into /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/bin/targets/mediatek/filogic/packages/kmod-gpio-button-hotplug_6.6.104-r5_aarch64_cortex-a53.ipk
--- Looking for strdup - found
--- Looking for strerror
-echo "kmod-gpio-button-hotplug" >> /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/gpio-button-hotplug.default.install
-make[3]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/package/kernel/gpio-button-hotplug'
-time: package/kernel/gpio-button-hotplug/compile#1.33#0.84#3.37
--- Looking for strerror - found
--- Looking for vsyslog
 -- Looking for vsyslog - found
 -- Looking for getrandom
+mkdir -p /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/ipkg-aarch64_cortex-a53/kmod-gpio-button-hotplug/etc/modules.d; ( echo "gpio-button-hotplug"; ) > /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/ipkg-aarch64_cortex-a53/kmod-gpio-button-hotplug/etc/modules.d/30-gpio-button-hotplug;  mkdir -p /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/ipkg-aarch64_cortex-a53/kmod-gpio-button-hotplug/etc/modules-boot.d; ln -sf ../modules.d/30-gpio-button-hotplug /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/ipkg-aarch64_cortex-a53/kmod-gpio-button-hotplug/etc/modules-boot.d/;
+find /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/ipkg-aarch64_cortex-a53/kmod-gpio-button-hotplug -name 'CVS' -o -name '.svn' -o -name '.#*' -o -name '*~'| xargs -r rm -rf
 -- Looking for getrandom - found
 -- Looking for getrusage
 -- Looking for getrusage - found
 -- Looking for strtoll
 -- Looking for strtoll - found
 -- Looking for strtoull
+export CROSS="aarch64-openwrt-linux-musl-"  NO_RENAME=1 ; NM="aarch64-openwrt-linux-musl-nm" STRIP="/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/sstrip -z" STRIP_KMOD="/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/scripts/strip-kmod.sh" PATCHELF="/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/patchelf" /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/scripts/rstrip.sh /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/ipkg-aarch64_cortex-a53/kmod-gpio-button-hotplug
+rstrip.sh: /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/ipkg-aarch64_cortex-a53/kmod-gpio-button-hotplug/lib/modules/6.6.104/gpio-button-hotplug.ko: relocatable
+install -d -m0755 /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/bin/targets/mediatek/filogic/packages/tmp
+mkdir -p /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/ipkg-aarch64_cortex-a53/kmod-gpio-button-hotplug/CONTROL
+(cd /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/ipkg-aarch64_cortex-a53/kmod-gpio-button-hotplug/CONTROL; ( echo "$CONTROL"; printf "Description: "; echo "$DESCRIPTION" | sed -e 's,^[[:space:]]*, ,g'; ) > control; chmod 644 control; ( echo "#!/bin/sh"; echo "[ \"\${IPKG_NO_SCRIPT}\" = \"1\" ] && exit 0"; echo "[ -s "\${IPKG_INSTROOT}/lib/functions.sh" ] || exit 0"; echo ". \${IPKG_INSTROOT}/lib/functions.sh"; echo "default_postinst \$0 \$@"; ) > postinst; ( echo "#!/bin/sh"; echo "[ -s "\${IPKG_INSTROOT}/lib/functions.sh" ] || exit 0"; echo ". \${IPKG_INSTROOT}/lib/functions.sh"; echo "default_prerm \$0 \$@"; ) > prerm; chmod 0755 postinst prerm;  )
 -- Looking for strtoull - found
 -- Looking for stddef.h
+/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/fakeroot /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/bash /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/scripts/ipkg-build -m "" /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/ipkg-aarch64_cortex-a53/kmod-gpio-button-hotplug /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/bin/targets/mediatek/filogic/packages
 -- Looking for stddef.h - found
 -- Check size of int
+Packaged contents of /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/gpio-button-hotplug/ipkg-aarch64_cortex-a53/kmod-gpio-button-hotplug into /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/bin/targets/mediatek/filogic/packages/kmod-gpio-button-hotplug_6.6.104-r5_aarch64_cortex-a53.ipk
+echo "kmod-gpio-button-hotplug" >> /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/gpio-button-hotplug.default.install
+make[3]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/package/kernel/gpio-button-hotplug'
+time: package/kernel/gpio-button-hotplug/compile#2.06#1.16#5.40
 -- Check size of int - done
 -- Check size of int64_t
 -- Check size of int64_t - done
@@ -738,31 +738,31 @@ CMake Deprecation Warning at apps/CMakeLists.txt:2 (cmake_minimum_required):
 
 
 -- Wrote /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/hostpkg/json-c-0.18/apps_config.h
--- Configuring done (4.9s)
+-- Configuring done (7.2s)
 -- Generating done (0.0s)
 -- Build files have been written to: /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/hostpkg/json-c-0.18
 touch /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/hostpkg/json-c-0.18/.configured
-MAKEFLAGS="--jobserver-auth=fifo:/tmp/GMfifo73707" /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/ninja   -C /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/hostpkg/json-c-0.18 
+MAKEFLAGS="--jobserver-auth=fifo:/tmp/GMfifo73968" /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/ninja   -C /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/hostpkg/json-c-0.18 
 ninja: Entering directory `/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/hostpkg/json-c-0.18'
 [1/17] Building C object CMakeFiles/json-c.dir/json_c_version.c.o
-[2/17] Building C object CMakeFiles/json-c.dir/json_object_iterator.c.o
-[3/17] Building C object CMakeFiles/json-c.dir/debug.c.o
+[2/17] Building C object CMakeFiles/json-c.dir/debug.c.o
+[3/17] Building C object CMakeFiles/json-c.dir/json_object_iterator.c.o
 [4/17] Building C object CMakeFiles/json-c.dir/arraylist.c.o
-[5/17] Building C object CMakeFiles/json-c.dir/json_visit.c.o
-[6/17] Building C object CMakeFiles/json-c.dir/json_util.c.o
-[7/17] Building C object CMakeFiles/json-c.dir/random_seed.c.o
-[8/17] Building C object CMakeFiles/json-c.dir/strerror_override.c.o
-[9/17] Building C object CMakeFiles/json-c.dir/printbuf.c.o
+[5/17] Building C object CMakeFiles/json-c.dir/json_util.c.o
+[6/17] Building C object CMakeFiles/json-c.dir/json_visit.c.o
+[7/17] Building C object CMakeFiles/json-c.dir/printbuf.c.o
+[8/17] Building C object CMakeFiles/json-c.dir/random_seed.c.o
+[9/17] Building C object CMakeFiles/json-c.dir/strerror_override.c.o
 [10/17] Building C object CMakeFiles/json-c.dir/linkhash.c.o
 [11/17] Building C object CMakeFiles/json-c.dir/json_pointer.c.o
 [12/17] Building C object CMakeFiles/json-c.dir/json_patch.c.o
 [13/17] Building C object apps/CMakeFiles/json_parse.dir/json_parse.c.o
-[14/17] Building C object CMakeFiles/json-c.dir/json_tokener.c.o
-[15/17] Building C object CMakeFiles/json-c.dir/json_object.c.o
+[14/17] Building C object CMakeFiles/json-c.dir/json_object.c.o
+[15/17] Building C object CMakeFiles/json-c.dir/json_tokener.c.o
 [16/17] Linking C static library libjson-c.a
 [17/17] Linking C executable apps/json_parse
 touch /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/hostpkg/json-c-0.18/.built
-MAKEFLAGS="--jobserver-auth=fifo:/tmp/GMfifo73707" /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/ninja   -C /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/hostpkg/json-c-0.18 install
+MAKEFLAGS="--jobserver-auth=fifo:/tmp/GMfifo73968" /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/ninja   -C /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/hostpkg/json-c-0.18 install
 ninja: Entering directory `/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/hostpkg/json-c-0.18'
 [0/1] Install the project...
 -- Install configuration: "Release"
@@ -791,7 +791,7 @@ mkdir -p /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/hos
 touch /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/hostpkg/json-c-0.18/.built
 touch /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/stamp/.json-c_installed 
 make[3]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/package/libs/libjson-c'
-time: package/libs/libjson-c/host-compile#3.45#2.21#6.06
+time: package/libs/libjson-c/host-compile#5.05#3.15#8.98
 make[2]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt'
 make[1]: *** [package/Makefile:171: /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/stamp/.package_compile] Error 2
 make[1]: *** Waiting for unfinished jobs....
