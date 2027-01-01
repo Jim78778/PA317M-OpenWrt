@@ -174,6 +174,13 @@ rm -f target/linux/mediatek/patches-6.6/999-3014-netfilter-add-bridging-support-
 rm -f target/linux/mediatek/patches-6.6/999-3016-netfilter-add-DSCP-learning-flow-to-nft_flow_offload.patch
 rm -f target/linux/mediatek/patches-6.6/999-3018-netfilter-fix-memory-leak-issue-for-the-nft_flow_offload.patch
 
+# 3022 PPE keep-DSCP toggle：给 foe entry 加保留 DSCP/ECN 位（MTK_FOE_UDF_KEEP_DSCP/ECN）
+# 并加 debugfs 开关，属 PPE/流表附加增强，非 HNAT/WED/PHY 必需。补丁在 mtk_eth_soc.h 的
+# struct mtk_eth 里假设 u8 qos_toggle; 紧邻 debug_level（qos_toggle 由 3003/3019 等补丁
+# 加入），6.6.104 主线顺序不同，Hunk #1 at 1708 FAILED。已全 feed 核对：dscp_toggle /
+# KEEP_DSCP / KEEP_ECN 仅被本补丁自身引用，HNAT 核心 2745 与其余保留补丁均不依赖；剔除安全。
+rm -f target/linux/mediatek/patches-6.6/999-3022-net-ethernet-mtk_ppe-add-keep-dscp-toggle.patch
+
 # ---------- 6. PA317M device integration ----------
 echo "===== [6/7] integrate PA317M ====="
 cp -f "$REPO"/device/dts/mt7981b-jcg-pa317m.dts target/linux/mediatek/dts/
