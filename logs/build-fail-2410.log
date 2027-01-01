@@ -1,797 +1,797 @@
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2605-net-pcs-mtk-lynxi-add-autoneg-off.patch using plaintext: 
-patching file drivers/net/pcs/pcs-mtk-lynxi.c
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2606-net-pcs-mtk-lynxi-correct-power-down-setting.patch using plaintext: 
-patching file drivers/net/pcs/pcs-mtk-lynxi.c
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2607-net-pcs-mtk-lynxi-add-individual-polarity-control.patch using plaintext: 
-patching file drivers/net/dsa/mt7530-mdio.c
-Hunk #1 succeeded at 114 (offset -1 lines).
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.c
-Hunk #1 succeeded at 5040 (offset -1726 lines).
-patching file drivers/net/pcs/pcs-mtk-lynxi.c
-patching file include/linux/pcs/pcs-mtk-lynxi.h
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2608-net-pcs-mtk-lynxi-add-phya-tx-rx-clock-path.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.c
-Hunk #1 succeeded at 5046 (offset -1726 lines).
-patching file drivers/net/pcs/pcs-mtk-lynxi.c
-patching file include/linux/pcs/pcs-mtk-lynxi.h
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2609-net-pcs-mtk-lynxi-add-link_poll-mechanism.patch using plaintext: 
-patching file drivers/net/pcs/pcs-mtk-lynxi.c
-patching file include/linux/pcs/pcs-mtk-lynxi.h
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2610-net-pcs-mtk_usxgmii-add-link_poll-mechanism.patch using plaintext: 
-patching file drivers/net/pcs/pcs-mtk-usxgmii.c
-patching file include/linux/pcs/pcs-mtk-usxgmii.h
-patching file include/linux/phy/phy-mtk-xfi-tphy.h
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2700-crypto-add-eip197-inside-secure-support-for-kernel-6.6.patch using plaintext: 
-patching file drivers/crypto/inside-secure/safexcel.c
-patching file drivers/crypto/inside-secure/safexcel.h
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2700-net-ethernet-mtk_eth_soc-add-mdio-reset-delay.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.c
-Hunk #1 succeeded at 473 (offset -11 lines).
-Hunk #2 succeeded at 1004 (offset -11 lines).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2701-crypto-add-aead-3des-md5.patch using plaintext: 
-patching file drivers/crypto/inside-secure/safexcel_cipher.c
-patching file drivers/crypto/inside-secure/safexcel.c
-patching file drivers/crypto/inside-secure/safexcel.h
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2701-net-ethernet-mtk_eth_soc-remove-pextp-reset.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.c
-Hunk #1 succeeded at 748 (offset -11 lines).
-Hunk #2 succeeded at 756 (offset -11 lines).
-Hunk #3 succeeded at 945 (offset -11 lines).
-Hunk #4 succeeded at 3561 (offset 1 line).
-Hunk #5 succeeded at 3711 (offset 1 line).
-Hunk #6 succeeded at 4805 (offset 12 lines).
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.h
-Hunk #1 succeeded at 1392 (offset -38 lines).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2702-crypto-avoid-rcu-stall.patch using plaintext: 
-patching file drivers/crypto/inside-secure/safexcel.c
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2702-net-ethernet-mtk_eth_soc-revise-xgmac-force-mode.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.c
-Hunk #1 succeeded at 748 (offset -11 lines).
-Hunk #2 succeeded at 801 (offset -11 lines).
-Hunk #3 succeeded at 919 (offset -11 lines).
-Hunk #4 succeeded at 929 (offset -11 lines).
-Hunk #5 succeeded at 965 (offset -11 lines).
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.h
-Hunk #1 succeeded at 432 (offset -35 lines).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2704-net-ethernet-mtk_eth_soc-revise-mdc-divider-configur.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.c
-Hunk #1 succeeded at 971 (offset -4 lines).
-Hunk #2 succeeded at 1023 (offset -4 lines).
-Hunk #3 succeeded at 4157 (offset -32 lines).
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.h
-Hunk #1 succeeded at 1340 (offset -40 lines).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2705-net-ethernet-mtk_eth_soc-support-proprietary-debugfs.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/Makefile
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.c
-Hunk #13 succeeded at 2620 (offset 4 lines).
-Hunk #14 succeeded at 3405 (offset 4 lines).
-Hunk #15 succeeded at 4373 (offset 4 lines).
-Hunk #16 succeeded at 4788 (offset 4 lines).
-Hunk #17 succeeded at 5377 (offset 4 lines).
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.h
-Hunk #11 succeeded at 1401 with fuzz 2.
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2706-net-ethernet-mtk_eth_soc-support-forced-reset-contro.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.c
-Hunk #1 succeeded at 3426 (offset 16 lines).
-Hunk #2 succeeded at 4115 (offset 16 lines).
-Hunk #3 succeeded at 5155 (offset 34 lines).
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.h
-Hunk #1 succeeded at 1432 (offset 21 lines).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2707-net-ethernet-mtk_eth_soc-add-hw-dump-for-forced-rese.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.c
-Hunk #1 succeeded at 68 (offset -6 lines).
-Hunk #2 succeeded at 139 (offset -13 lines).
-Hunk #3 succeeded at 195 (offset -24 lines).
-Hunk #4 succeeded at 3939 (offset -494 lines).
-Hunk #5 succeeded at 4076 (offset -494 lines).
-Hunk #6 succeeded at 4515 (offset -673 lines).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2708-net-ethernet-mtk_eth_soc-support-ethernet-passive-mu.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.c
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.h
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2709-net-ethernet-mtk_eth_soc-fix-panic-issue-with-napi_enable.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.c
-Hunk #2 succeeded at 5710 (offset 1 line).
-Hunk #3 succeeded at 5735 (offset 1 line).
-Hunk #4 succeeded at 5742 (offset 1 line).
-Hunk #5 succeeded at 5781 (offset 1 line).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2710-net-ethernet-mtk_eth_soc-add-rss-lro-reg.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.c
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.h
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2711-net-ethernet-mtk_eth_soc-add-rss-support.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.c
-Hunk #38 succeeded at 5568 (offset 1 line).
-Hunk #39 succeeded at 5827 (offset 1 line).
-Hunk #40 succeeded at 5906 (offset 1 line).
-Hunk #41 succeeded at 6002 (offset 1 line).
-Hunk #42 succeeded at 6023 (offset 1 line).
-Hunk #43 succeeded at 6087 (offset 1 line).
-Hunk #44 succeeded at 6097 (offset 1 line).
-Hunk #45 succeeded at 6115 (offset 1 line).
-Hunk #46 succeeded at 6125 (offset 1 line).
-Hunk #47 succeeded at 6145 (offset 1 line).
-Hunk #48 succeeded at 6155 (offset 1 line).
-Hunk #49 succeeded at 6174 (offset 1 line).
-Hunk #50 succeeded at 6184 (offset 1 line).
-Hunk #51 succeeded at 6200 (offset 1 line).
-Hunk #52 succeeded at 6210 (offset 1 line).
-Hunk #53 succeeded at 6230 (offset 1 line).
-Hunk #54 succeeded at 6240 (offset 1 line).
-Hunk #55 succeeded at 6260 (offset 1 line).
-Hunk #56 succeeded at 6290 (offset 1 line).
-Hunk #57 succeeded at 6314 (offset 1 line).
-Hunk #58 succeeded at 6323 (offset 1 line).
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.h
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2712-net-ethernet-mtk_eth_soc-add-lro-support.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.c
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.h
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2713-net-ethernet-mtk_eth_soc-refactor-SER-monitor.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.c
-Hunk #1 succeeded at 4416 (offset 3 lines).
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.h
-Hunk #1 succeeded at 385 (offset 1 line).
-Hunk #2 succeeded at 727 (offset 1 line).
-Hunk #3 succeeded at 971 (offset 1 line).
-Hunk #4 succeeded at 1525 (offset 1 line).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2714-net-ethernet-mtk_eth_soc-add-EEE-support-for-GMAC.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.c
-Hunk #3 succeeded at 5449 (offset 4 lines).
-Hunk #4 succeeded at 5526 (offset 4 lines).
-Hunk #5 succeeded at 5871 (offset 5 lines).
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.h
-Hunk #1 succeeded at 550 (offset 1 line).
-Hunk #2 succeeded at 560 (offset 1 line).
-Hunk #3 succeeded at 1576 (offset 1 line).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2715-net-fix-eee-struct-for-mtk-eth-soc-and-net-dsa-due-to-eee-backport.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.c
-Hunk #1 succeeded at 5449 (offset 4 lines).
-Hunk #2 succeeded at 5469 (offset 4 lines).
-patching file net/dsa/slave.c
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2716-net-ethernet-mtk_eth_soc-add-mt7987-support.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_eth_path.c
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.c
-Hunk #8 succeeded at 6755 (offset 5 lines).
-Hunk #9 succeeded at 6846 (offset 5 lines).
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.h
-Hunk #1 succeeded at 319 (offset 1 line).
-Hunk #2 succeeded at 627 (offset 1 line).
-Hunk #3 succeeded at 955 (offset 1 line).
-Hunk #4 succeeded at 1157 (offset 1 line).
-Hunk #5 succeeded at 1208 (offset 1 line).
-Hunk #6 succeeded at 1249 (offset 1 line).
-Hunk #7 succeeded at 1265 (offset 1 line).
-Hunk #8 succeeded at 1307 (offset 1 line).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2717-net-ethernet-mtk_eth_soc-convert-cap_bit-in-mtk_eth_.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_eth_path.c
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2718-net-ethernet-mtk_eth_soc-add-GLO_MEM-support-for-lro.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.c
-Hunk #3 succeeded at 3294 (offset 3 lines).
-Hunk #4 succeeded at 3315 (offset 3 lines).
-Hunk #5 succeeded at 3352 (offset 3 lines).
-Hunk #6 succeeded at 3392 (offset 3 lines).
-Hunk #7 succeeded at 3408 (offset 3 lines).
-Hunk #8 succeeded at 3435 (offset 3 lines).
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.h
-Hunk #3 succeeded at 1183 (offset 1 line).
-Hunk #4 succeeded at 1235 (offset 1 line).
-Hunk #5 succeeded at 1362 (offset 1 line).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2719-net-ethernet-mtk_eth_soc-change-napi-poll-weight.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.c
-Hunk #1 succeeded at 6588 (offset 5 lines).
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.h
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2720-net-ethernet-mtk_eth_soc-refactor-PSE-PPE-port-link-.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.c
-Hunk #1 succeeded at 5176 (offset 4 lines).
-Hunk #2 succeeded at 5200 (offset 4 lines).
-Hunk #3 succeeded at 5242 (offset 4 lines).
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.h
-Hunk #2 succeeded at 1054 (offset 1 line).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2721-net-ethernet-mtk_eth_soc-add-ETH-ports-link-down-flo.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.c
-Hunk #1 succeeded at 5170 (offset 4 lines).
-Hunk #2 succeeded at 5230 (offset 4 lines).
-Hunk #3 succeeded at 5294 (offset 4 lines).
-Hunk #4 succeeded at 6060 (offset 5 lines).
-Hunk #5 succeeded at 6695 (offset 5 lines).
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.h
-Hunk #1 succeeded at 772 (offset 1 line).
-Hunk #2 succeeded at 1564 (offset 1 line).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2722-net-ethernet-mtk_eth_soc-add-HQoS-configuration-restore.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.c
-Hunk #1 succeeded at 5209 (offset 4 lines).
-Hunk #2 succeeded at 5309 (offset 4 lines).
-Hunk #3 succeeded at 5353 (offset 4 lines).
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.h
-Hunk #1 succeeded at 1180 (offset 1 line).
-Hunk #2 succeeded at 1605 (offset 1 line).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2723-net-ethernet-mtk_eth_soc-revise-hardware-configuration-for-mt7987.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.c
-Hunk #1 succeeded at 5029 (offset 4 lines).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2724-net-ethernet-mtk_eth_soc-add-mtk_validate_sram_range.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.c
-Hunk #9 succeeded at 3853 (offset 3 lines).
-Hunk #10 succeeded at 3878 (offset 3 lines).
-Hunk #11 succeeded at 6410 (offset 4 lines).
-Hunk #12 succeeded at 6508 (offset 4 lines).
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.h
-Hunk #1 succeeded at 1157 (offset 1 line).
-Hunk #2 succeeded at 1397 (offset 1 line).
-Hunk #3 succeeded at 1578 (offset 1 line).
-Hunk #4 succeeded at 1591 (offset 1 line).
-Hunk #5 succeeded at 1614 (offset 1 line).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2725-net-ethernet-mtk_eth_soc-change-default-rx-buffer-length.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.c
-Hunk #5 succeeded at 4481 (offset 4 lines).
-Hunk #6 succeeded at 5012 (offset 5 lines).
-Hunk #7 succeeded at 6277 (offset 6 lines).
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.h
-Hunk #1 succeeded at 682 (offset 1 line).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2726-net-ethernet-mtk_eth_soc-add-9k-jumbo-frame-support.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.c
-Hunk #3 succeeded at 2487 (offset 1 line).
-Hunk #4 succeeded at 3067 (offset 1 line).
-Hunk #5 succeeded at 4217 (offset 4 lines).
-Hunk #6 succeeded at 6289 (offset 6 lines).
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.h
-Hunk #2 succeeded at 1238 (offset 1 line).
-Hunk #3 succeeded at 1291 (offset 1 line).
-Hunk #4 succeeded at 1414 (offset 1 line).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2727-net-ethernet-mtk_eth_soc-add-non-DSA-devices-handling.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.c
-Hunk #1 succeeded at 4102 (offset 4 lines).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2728-net-ethernet-mtk_eth_soc-add-2500Mbps-maximum-rate-limit.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.c
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2729-net-ethernet-mtk_eth_soc-record-both-the-GMAC-and-XGMAC.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.c
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2730-net-ethernet-mtk_eth_soc-record-PPPQ-status-in-the-mtk_qdma_shaper.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.c
-Hunk #3 succeeded at 6510 (offset 6 lines).
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.h
-Hunk #2 succeeded at 1214 (offset 1 line).
-Hunk #3 succeeded at 1642 (offset 2 lines).
-Hunk #4 succeeded at 1896 (offset 2 lines).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2730-net-pptp-bypass-seq-check.patch using plaintext: 
-patching file drivers/net/ppp/pptp.c
-Hunk #1 succeeded at 324 (offset 16 lines).
-patching file include/uapi/linux/ppp_defs.h
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2733-add-netlink-support-for-dsa.patch using plaintext: 
-patching file drivers/net/dsa/Makefile
-patching file drivers/net/dsa/mt7530-mdio.c
-patching file drivers/net/dsa/mt7530-mmio.c
-patching file drivers/net/dsa/mt7530.c
-patching file drivers/net/dsa/mt7530.h
-patching file drivers/net/dsa/mt7530_nl.c
-patching file drivers/net/dsa/mt7530_nl.h
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2735-netfilter-nf_flow_table-support-hw-offload-through-v.patch using plaintext: 
-patching file include/linux/netdevice.h
-Hunk #1 succeeded at 1078 (offset 70 lines).
-Hunk #2 succeeded at 1342 (offset 69 lines).
-Hunk #3 succeeded at 1633 (offset 64 lines).
-patching file include/net/netfilter/nf_flow_table.h
-Hunk #1 succeeded at 185 (offset -1 lines).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2736-net-8021q-support-hardware-flow-table-offload.patch using plaintext: 
-patching file net/8021q/vlan_dev.c
-Hunk #2 succeeded at 1039 (offset 33 lines).
-Hunk #3 succeeded at 1099 (offset 33 lines).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2737-net-bridge-support-hardware-flow-table-offload.patch using plaintext: 
-patching file net/bridge/br_device.c
-Hunk #2 succeeded at 454 (offset 16 lines).
-Hunk #3 succeeded at 509 with fuzz 1 (offset 14 lines).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2738-net-pppoe-support-hardware-flow-table-offload.patch using plaintext: 
-patching file drivers/net/ppp/ppp_generic.c
-Hunk #1 succeeded at 54 (offset 1 line).
-Hunk #2 succeeded at 1633 (offset 212 lines).
-Hunk #3 succeeded at 1662 with fuzz 1 (offset 212 lines).
-patching file drivers/net/ppp/pppoe.c
-Hunk #2 succeeded at 1000 (offset -2 lines).
-patching file include/linux/ppp_channel.h
-Hunk #1 succeeded at 33 (offset 2 lines).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2739-net-dsa-support-hardware-flow-table-offload.patch using plaintext: 
-patching file include/net/netfilter/nf_flow_table.h
-Hunk #1 succeeded at 194 (offset 5 lines).
-patching file net/dsa/slave.c
-Hunk #1 succeeded at 22 with fuzz 1 (offset 1 line).
-Hunk #2 succeeded at 2410 (offset 221 lines).
-Hunk #3 succeeded at 2467 with fuzz 2 (offset 220 lines).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2740-net-macvlan-support-hardware-flow-table-offload.patch using plaintext: 
-patching file drivers/net/macvlan.c
-Hunk #2 succeeded at 1177 with fuzz 1 (offset 10 lines).
-Hunk #3 succeeded at 1225 (offset 10 lines).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2741-mtkhnat-add-support-for-virtual-interface-acceleration.patch using plaintext: 
-patching file include/linux/netdevice.h
-Hunk #1 succeeded at 909 (offset 73 lines).
-patching file include/net/netfilter/nf_flow_table.h
-Hunk #1 succeeded at 187 (offset -1 lines).
-patching file net/8021q/vlan_dev.c
-Hunk #1 succeeded at 1051 (offset 33 lines).
-patching file net/ipv6/ip6_tunnel.c
-Hunk #1 succeeded at 57 with fuzz 2 (offset -1 lines).
-Hunk #2 succeeded at 1938 (offset -2 lines).
-Hunk #3 succeeded at 2015 (offset -2 lines).
-patching file net/ipv6/sit.c
-Hunk #1 succeeded at 52 with fuzz 2 (offset -1 lines).
-Hunk #2 succeeded at 1398 (offset -5 lines).
-Hunk #3 succeeded at 1422 with fuzz 1 (offset -4 lines).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2742-mtkhnat-tnl-interface-offload-check.patch.patch using plaintext: 
-patching file include/linux/netdevice.h
-Hunk #1 succeeded at 911 (offset 73 lines).
-patching file net/l2tp/l2tp_ppp.c
-Hunk #2 succeeded at 124 (offset 1 line).
-Hunk #3 succeeded at 334 (offset 16 lines).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2743-mtkhnat-ipv6-fix-pskb-expand-head-limitatio.patch using plaintext: 
-patching file net/core/skbuff.c
-Hunk #1 succeeded at 76 (offset 3 lines).
-Hunk #2 succeeded at 2128 (offset 256 lines).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2744-mtk-gso-skb-headroom-copy.patch using plaintext: 
-patching file include/linux/netdevice.h
-Hunk #1 succeeded at 5338 (offset 262 lines).
-patching file net/core/dev.c
-Hunk #1 succeeded at 200 (offset 2 lines).
-Hunk #2 succeeded at 3741 (offset 290 lines).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2745-mtkhnat-add-mtkhnat-driver-support.patch using plaintext: 
-patching file arch/arm64/boot/dts/mediatek/mt7988a-rfb.dts
-Hunk #1 succeeded at 187 (offset -41 lines).
-patching file arch/arm64/boot/dts/mediatek/mt7988a.dtsi
-Hunk #1 succeeded at 1601 (offset -4 lines).
-patching file drivers/net/ethernet/mediatek/Kconfig
-patching file drivers/net/ethernet/mediatek/Makefile
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.c
-Hunk #2 succeeded at 2615 (offset 1 line).
-Hunk #3 succeeded at 4249 (offset 4 lines).
-Hunk #4 succeeded at 4418 (offset 4 lines).
-Hunk #5 succeeded at 6799 (offset 6 lines).
-Hunk #6 succeeded at 6820 (offset 6 lines).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2746-mt7531-dsa-iphy-fine-tuning.patch using plaintext: 
-patching file drivers/net/phy/mediatek/mtk-ge-soc.c
-patching file drivers/net/phy/mediatek/mtk-ge.c
-patching file drivers/net/phy/mediatek/mtk-phy-lib.c
-patching file drivers/net/phy/mediatek/mtk.h
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2746-mtkhnat-add-support-ppe-flow-check-interrupt.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.h
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2747-crypto-eth-inline.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.h
-Hunk #1 succeeded at 817 (offset 92 lines).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2747-net-ethernet-mtk_eth_soc-add-SER-fast-mode.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.c
-Hunk #3 succeeded at 4225 (offset 4 lines).
-Hunk #4 succeeded at 4296 (offset 4 lines).
-Hunk #5 succeeded at 4303 (offset 4 lines).
-Hunk #6 succeeded at 4359 (offset 4 lines).
-Hunk #7 succeeded at 4446 (offset 4 lines).
-Hunk #8 succeeded at 4807 (offset 4 lines).
-Hunk #9 succeeded at 4819 (offset 4 lines).
-Hunk #10 succeeded at 5570 (offset 5 lines).
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.h
-Hunk #1 succeeded at 1748 (offset 2 lines).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2750-net-phy-aquantia-add-frmware-load-to-config_init.patch using plaintext: 
-patching file drivers/net/phy/aquantia/aquantia_main.c
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2751-net-phy-aquantia-add-mib-debugfs.patch using plaintext: 
-patching file drivers/net/phy/aquantia/Makefile
-patching file drivers/net/phy/aquantia/aquantia.h
-patching file drivers/net/phy/aquantia/aquantia_main.c
-patching file drivers/net/phy/aquantia/aquantia_mib.c
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2752-net-phy-aquantia-add-cux3410.patch using plaintext: 
-patching file drivers/net/phy/aquantia/aquantia.h
-patching file drivers/net/phy/aquantia/aquantia_leds.c
-patching file drivers/net/phy/aquantia/aquantia_main.c
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2753-net-phy-sfp-support-additional-RollBall-modules.patch using plaintext: 
-patching file drivers/net/phy/sfp.c
-Hunk #1 succeeded at 502 (offset -22 lines).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2754-net-phy-sfp-support-shared-mod-def0-gpio.patch using plaintext: 
-patching file drivers/net/phy/sfp.c
-Hunk #2 succeeded at 562 (offset 16 lines).
-Hunk #3 succeeded at 3063 (offset 21 lines).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2755-add-mt753x-gsw-support.patch using plaintext: 
-patching file drivers/net/phy/Kconfig
-patching file drivers/net/phy/Makefile
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2756-net-dsa-change-mt753x-agetime-setting-method.patch using plaintext: 
-patching file drivers/net/dsa/mt7530.c
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2757-net-dsa-add-an8855-v2p0p1-and-netlink-support.patch using plaintext: 
-patching file drivers/mfd/airoha-an8855.c
-patching file drivers/net/dsa/Makefile
-patching file drivers/net/dsa/an8855.c
-patching file drivers/net/dsa/an8855.h
-patching file drivers/net/mdio/mdio-an8855.c
-patching file drivers/net/phy/air_an8855.c
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2758-net-dsa-add-mxl862xx-special-tag-support.patch using plaintext: 
-patching file include/net/dsa.h
-patching file net/dsa/Kconfig
-patching file net/dsa/Makefile
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2759-net-dsa-add-mxl862xx-dsa-driver.patch using plaintext: 
-patching file drivers/net/dsa/Kconfig
-patching file drivers/net/dsa/Makefile
-Hunk #1 succeeded at 24 (offset 2 lines).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2760-net-phy-mediatek-add-i2p5g-support-for-mt7987.patch using plaintext: 
-patching file drivers/net/phy/mediatek/mtk-2p5ge.c
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2761-net-phy-check-an-complete-during-get-lpa-eee.patch using plaintext: 
-patching file drivers/net/phy/phy-c45.c
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2762-net-phy-sfp-add-debug-information.patch using plaintext: 
-patching file drivers/net/phy/phylink.c
-patching file drivers/net/phy/sfp-bus.c
-patching file drivers/net/phy/sfp.c
-Hunk #1 succeeded at 538 (offset -20 lines).
-Hunk #2 succeeded at 549 (offset -20 lines).
-Hunk #3 succeeded at 1676 (offset -20 lines).
-Hunk #4 succeeded at 1792 (offset -20 lines).
-Hunk #5 succeeded at 1814 (offset -20 lines).
-Hunk #6 succeeded at 1920 (offset -20 lines).
-Hunk #7 succeeded at 2389 (offset -32 lines).
-Hunk #8 succeeded at 2741 (offset -32 lines).
-Hunk #9 succeeded at 2751 (offset -32 lines).
-patching file include/linux/mdio/mdio-i2c.h
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2763-net-phy-marvell-add-features-callback-for-88E1111.patch using plaintext: 
-patching file drivers/net/phy/marvell.c
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2764-net-phy-sfp-add-some-FS-copper-SFP-fixes.patch using plaintext: 
-patching file drivers/net/phy/realtek/realtek_main.c
-Hunk #1 succeeded at 1038 (offset 198 lines).
-Hunk #2 succeeded at 1819 (offset 204 lines).
-patching file drivers/net/phy/sfp.c
-Hunk #1 succeeded at 467 (offset -22 lines).
-Hunk #2 succeeded at 2670 (offset -34 lines).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2765-net-phy-sfp-add-some-checksum-fail-SFP-war.patch using plaintext: 
-patching file drivers/net/phy/sfp.c
-Hunk #2 succeeded at 2243 (offset 3 lines).
-Hunk #3 succeeded at 2298 (offset 3 lines).
-Hunk #4 succeeded at 2323 (offset 3 lines).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2766-net-phy-airoha-add-an8801sb.patch using plaintext: 
-patching file drivers/net/phy/Kconfig
-patching file drivers/net/phy/Makefile
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2767-net-phy-air_en8811h-update-to-v2.0.4.patch using plaintext: 
-patching file drivers/clk/clk.c
-patching file drivers/net/phy/Kconfig
-Hunk #1 succeeded at 164 (offset -2 lines).
-patching file drivers/net/phy/air_en8811h.c
-patching file drivers/net/phy/air_en8811h.h
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2768-net-phy-add-an8855-gsw-support.patch using plaintext: 
-patching file drivers/net/phy/Kconfig
-patching file drivers/net/phy/Makefile
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2769-net-phy-aquantia-add-software-reset-to-aqr107_probe.patch using plaintext: 
-patching file drivers/net/phy/aquantia/aquantia_main.c
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2770-net-phy-add-mxl862xx-built-in-phy-support.patch using plaintext: 
-patching file drivers/net/phy/mxl-gpy.c
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2771-net-ethernet-mtk_eth_soc-add-unregister-notifier.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.c
-Hunk #1 succeeded at 6565 (offset 6 lines).
-Hunk #2 succeeded at 6969 (offset 6 lines).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2772-net-dsa-fix-vlan-del-to-override-fid.patch using plaintext: 
-patching file drivers/net/dsa/mt7530.c
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2774-net-ethernet-mtk_eth_soc-add-tx-ring-full-event-counter.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.c
-Hunk #1 succeeded at 2066 (offset -10 lines).
-Hunk #2 succeeded at 2107 (offset -10 lines).
-Hunk #3 succeeded at 2993 (offset -10 lines).
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.h
-Hunk #1 succeeded at 1167 (offset 1 line).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2775-net-ethernet-mtk_eth_soc-add-IEEE1588v2-support-for-NETSYSv3.1.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/Makefile
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.c
-Hunk #1 succeeded at 2588 (offset -10 lines).
-Hunk #2 succeeded at 2769 (offset -10 lines).
-Hunk #3 succeeded at 2814 (offset -10 lines).
-Hunk #4 succeeded at 4352 (offset -7 lines).
-Hunk #6 succeeded at 5396 (offset -15 lines).
-Hunk #7 succeeded at 5967 (offset -15 lines).
-Hunk #8 succeeded at 6066 (offset -15 lines).
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.h
-Hunk #2 succeeded at 696 (offset 1 line).
-Hunk #3 succeeded at 1342 (offset 1 line).
-Hunk #4 succeeded at 1396 (offset 1 line).
-Hunk #5 succeeded at 1525 (offset 1 line).
-Hunk #6 succeeded at 1755 (offset 2 lines).
-Hunk #7 succeeded at 1835 (offset 1 line).
-Hunk #8 succeeded at 2006 (offset 1 line).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2776-net-phy-mediatek-2p5ge-add-sysfs-support-and-fix-led.patch using plaintext: 
-patching file drivers/net/phy/mediatek/mtk-2p5ge.c
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2777-net-ethernet-mtk_eth_soc-change-xgmac-counter-statistics-method.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.c
-Hunk #1 succeeded at 1383 (offset -11 lines).
-Hunk #2 succeeded at 1398 (offset -11 lines).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2778-net-ethernet-mtk_eth_soc-add-skb-mark-support-for-qos.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.c
-Hunk #1 succeeded at 6074 (offset -15 lines).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2780-net-ethernet-mtk_eth_soc-change-qdma-txq-num-to-32.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.c
-Hunk #1 succeeded at 1048 (offset -11 lines).
-Hunk #2 succeeded at 3065 (offset -10 lines).
-Hunk #3 succeeded at 3084 (offset -10 lines).
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.h
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2781-net-ethernet-mtk_eth_soc-support-multiple-dsa-switch-PPPQ.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_eth_dbg.c
-Hunk #1 succeeded at 11 (offset -11 lines).
-Hunk #2 succeeded at 20 (offset -11 lines).
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.c
-Hunk #1 succeeded at 4236 (offset -7 lines).
-Hunk #2 succeeded at 4291 (offset -7 lines).
-Hunk #3 succeeded at 4316 (offset -7 lines).
-Hunk #4 succeeded at 6128 (offset -15 lines).
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.h
-Hunk #1 succeeded at 1710 (offset 1 line).
-Hunk #2 succeeded at 1732 (offset 2 lines).
-Hunk #3 succeeded at 1814 (offset 1 line).
-Hunk #4 succeeded at 1842 (offset 1 line).
-Hunk #5 succeeded at 2028 (offset 1 line).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2783-net-phy-sfp-add-tplink-2500basex-disable-autoneg.patch using plaintext: 
-patching file drivers/net/phy/sfp.c
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-2800-trng-driver-porting.patch using plaintext: 
-patching file drivers/char/hw_random/mtk-rng.c
-Hunk #6 succeeded at 189 (offset -50 lines).
-Hunk #7 succeeded at 223 (offset 2 lines).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-3000-netfilter-add-bridging-support-to-xt_FLOWOFFLOAD.patch using plaintext: 
-patching file include/linux/netdevice.h
-patching file net/bridge/br_fdb.c
-patching file net/core/dev.c
-patching file net/netfilter/xt_FLOWOFFLOAD.c
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-3001-net-ethernet-mtk_ppe-change-to-internal-ppe-debugfs.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.c
-Hunk #1 succeeded at 7063 (offset -16 lines).
-patching file drivers/net/ethernet/mediatek/mtk_ppe.c
-patching file drivers/net/ethernet/mediatek/mtk_ppe.h
-patching file drivers/net/ethernet/mediatek/mtk_ppe_debugfs.c
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-3002-net-ethernet-mtk_ppe-keep-sp-in-the-info1.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.h
-Hunk #1 succeeded at 1976 (offset 1 line).
-patching file drivers/net/ethernet/mediatek/mtk_ppe.c
-patching file drivers/net/ethernet/mediatek/mtk_ppe.h
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-3003-net-ethernet-mtk_ppe-change-to-internal-QoS-mode.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.h
-Hunk #1 succeeded at 1781 (offset 74 lines).
-Hunk #2 succeeded at 1993 (offset 85 lines).
-patching file drivers/net/ethernet/mediatek/mtk_ppe_debugfs.c
-patching file drivers/net/ethernet/mediatek/mtk_ppe_offload.c
-Hunk #2 succeeded at 191 (offset 2 lines).
-Hunk #3 succeeded at 225 (offset 2 lines).
-Hunk #4 succeeded at 489 (offset 2 lines).
-patching file include/net/flow_offload.h
-Hunk #1 succeeded at 658 (offset 55 lines).
-patching file net/netfilter/nf_flow_table_offload.c
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-3004-netfilter-add-DSCP-learning-flow-to-xt_FLOWOFFLOAD.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_ppe.c
-patching file drivers/net/ethernet/mediatek/mtk_ppe.h
-patching file drivers/net/ethernet/mediatek/mtk_ppe_offload.c
-Hunk #1 succeeded at 193 (offset 2 lines).
-Hunk #2 succeeded at 272 (offset 2 lines).
-Hunk #3 succeeded at 291 (offset 2 lines).
-Hunk #4 succeeded at 335 (offset 2 lines).
-Hunk #5 succeeded at 499 (offset 2 lines).
-patching file include/net/netfilter/nf_conntrack_extend.h
-patching file include/net/netfilter/nf_conntrack_qos.h
-patching file include/net/netfilter/nf_flow_table.h
-patching file include/net/netns/conntrack.h
-patching file net/netfilter/Makefile
-patching file net/netfilter/nf_conntrack_core.c
-Hunk #2 succeeded at 1753 (offset 14 lines).
-Hunk #3 succeeded at 2816 (offset 14 lines).
-patching file net/netfilter/nf_conntrack_extend.c
-patching file net/netfilter/nf_conntrack_netlink.c
-Hunk #2 succeeded at 2300 (offset 2 lines).
-patching file net/netfilter/nf_conntrack_qos.c
-patching file net/netfilter/nf_conntrack_standalone.c
-patching file net/netfilter/nf_flow_table_core.c
-patching file net/netfilter/nf_flow_table_ip.c
-patching file net/netfilter/nf_flow_table_offload.c
-patching file net/netfilter/xt_FLOWOFFLOAD.c
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-3005-netfilter-add-DEV_PATH_MTK_WDMA-path-to-xt_FLOWOFFLO.patch using plaintext: 
-patching file net/netfilter/xt_FLOWOFFLOAD.c
-Hunk #1 succeeded at 396 (offset 5 lines).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-3006-netfilter-add-ftnetlink-support.patch using plaintext: 
-patching file include/net/netfilter/nf_flow_table.h
-Hunk #1 succeeded at 307 (offset 13 lines).
-patching file include/uapi/linux/netfilter/nfnetlink.h
-patching file net/netfilter/Kconfig
-patching file net/netfilter/Makefile
-patching file net/netfilter/nf_flow_table_core.c
-Hunk #1 succeeded at 349 (offset 2 lines).
-patching file net/netfilter/nf_flow_table_netlink.c
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-3008-net-ethernet-mtk_ppe-enable-CS0_PIPE-and-SRH_CACHE_F.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_ppe.c
-Hunk #1 succeeded at 1079 (offset -22 lines).
-patching file drivers/net/ethernet/mediatek/mtk_ppe_regs.h
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-3009-net-ethernet-mtk_ppe-fix-typo-for-enabling-MIB-cache.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_ppe.c
-Hunk #1 succeeded at 1099 (offset -18 lines).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-3010-net-ethernet-mtk_ppe-dispatch-short-packets-a-high-p.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_ppe.c
-Hunk #1 succeeded at 504 (offset -1 lines).
-Hunk #2 succeeded at 524 (offset -1 lines).
-patching file drivers/net/ethernet/mediatek/mtk_ppe.h
-Hunk #1 succeeded at 408 (offset -2 lines).
-patching file drivers/net/ethernet/mediatek/mtk_ppe_debugfs.c
-patching file drivers/net/ethernet/mediatek/mtk_ppe_offload.c
-Hunk #1 succeeded at 189 (offset 2 lines).
-Hunk #2 succeeded at 334 (offset 2 lines).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-3011-net-ethernet-mtk_ppe-change-TCP-UDP-aging-out-time.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_ppe.c
-Hunk #1 succeeded at 1063 (offset -49 lines).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-3012-net-ethernet-mtk_ppe-delete-ib2-mcast-bit-from-ppe-e.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_ppe.c
-Hunk #1 succeeded at 252 (offset -1 lines).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-3013-net-ethernet-mtk_ppe-add-PPE-cache-preserved-line-lo.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_ppe.c
-Hunk #1 succeeded at 75 (offset -1 lines).
-Hunk #2 succeeded at 153 (offset -1 lines).
-Hunk #3 succeeded at 682 (offset -48 lines).
-Hunk #4 succeeded at 696 (offset -48 lines).
-Hunk #5 succeeded at 861 (offset -48 lines).
-Hunk #6 succeeded at 1111 (offset -52 lines).
-Hunk #7 succeeded at 1188 (offset -52 lines).
-Hunk #8 succeeded at 1239 (offset -52 lines).
-patching file drivers/net/ethernet/mediatek/mtk_ppe.h
-Hunk #1 succeeded at 344 (offset -1 lines).
-Hunk #2 succeeded at 357 (offset -3 lines).
-patching file drivers/net/ethernet/mediatek/mtk_ppe_regs.h
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-3015-netfilter-add-DEV_PATH_MTK_WDMA-path-to-nft_flow_offload.patch using plaintext: 
-patching file net/netfilter/nft_flow_offload.c
-Hunk #1 succeeded at 152 with fuzz 2 (offset -26 lines).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-3017-netfilter-fix-memory-leak-issue-for-the-xt_FLOWOFFLOAD.patch using plaintext: 
-patching file net/netfilter/xt_FLOWOFFLOAD.c
-Hunk #1 succeeded at 563 (offset 43 lines).
-Hunk #2 succeeded at 759 (offset 32 lines).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-3019-net-ethernet-mtk_ppe-add-adaptive-PPPQ-mode.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.h
-Hunk #1 succeeded at 2002 (offset 80 lines).
-patching file drivers/net/ethernet/mediatek/mtk_ppe.c
-Hunk #1 succeeded at 695 (offset -23 lines).
-Hunk #2 succeeded at 838 (offset -23 lines).
-Hunk #3 succeeded at 856 (offset -23 lines).
-patching file drivers/net/ethernet/mediatek/mtk_ppe.h
-Hunk #1 succeeded at 377 (offset -2 lines).
-patching file drivers/net/ethernet/mediatek/mtk_ppe_debugfs.c
-patching file drivers/net/ethernet/mediatek/mtk_ppe_offload.c
-Hunk #1 succeeded at 334 (offset 2 lines).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-3020-flow-offload-add-mtkhnat-macvlan-support.patch using plaintext: 
-patching file drivers/net/macvlan.c
-Hunk #1 succeeded at 1177 (offset 35 lines).
-Hunk #2 succeeded at 1235 (offset 35 lines).
-patching file include/linux/netdevice.h
-Hunk #1 succeeded at 912 (offset 63 lines).
-patching file net/netfilter/xt_FLOWOFFLOAD.c
-Hunk #1 succeeded at 352 (offset 27 lines).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-3021-net-ethernet-mtk_ppe-add-tport_idx-for-QoS-on-MT7988.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_ppe.c
-Hunk #1 succeeded at 645 (offset -2 lines).
-patching file drivers/net/ethernet/mediatek/mtk_ppe.h
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-3023-flow-offload-add-mxl862-switch-dsa-tag-8021q-support.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_ppe.c
-Hunk #1 succeeded at 526 (offset -12 lines).
-patching file drivers/net/ethernet/mediatek/mtk_ppe.h
-Hunk #1 succeeded at 396 (offset -5 lines).
-patching file drivers/net/ethernet/mediatek/mtk_ppe_offload.c
-Hunk #3 succeeded at 286 with fuzz 2.
-Hunk #4 succeeded at 312 (offset -2 lines).
-Hunk #5 succeeded at 327 (offset -2 lines).
-Hunk #6 succeeded at 398 (offset -2 lines).
-Hunk #7 succeeded at 584 (offset -2 lines).
-Hunk #8 succeeded at 601 (offset -2 lines).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-3024-net-ethernet-mtk_ppe-support-multiple-dsa-switch-PPPQ.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_ppe_offload.c
-Hunk #1 succeeded at 328 (offset -2 lines).
-Hunk #2 succeeded at 344 (offset -2 lines).
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-3025-net-ethernet-mtk_eth_soc-fix-mtk_eth_offload_init-memory-leak.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.c
-Hunk #1 succeeded at 7058 (offset -25 lines).
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.h
-Hunk #1 succeeded at 2043 (offset -6 lines).
-patching file drivers/net/ethernet/mediatek/mtk_ppe.c
-Hunk #1 succeeded at 1175 (offset -40 lines).
-patching file drivers/net/ethernet/mediatek/mtk_ppe_offload.c
-
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-3026-nft_flow_offload-add-macvlan-support.patch using plaintext: 
-patching file net/netfilter/nft_flow_offload.c
-Hunk #1 FAILED at 212.
-1 out of 1 hunk FAILED -- saving rejects to file net/netfilter/nft_flow_offload.c.rej
-Patch failed!  Please fix /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-3026-nft_flow_offload-add-macvlan-support.patch!
-make[4]: *** [Makefile:27: /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.6.104/.prepared_16f48080eb1eb280d4037e86e59b97c0] Error 1
+  HDRINST usr/include/linux/perf_event.h
+  HDRINST usr/include/linux/uhid.h
+  HDRINST usr/include/linux/shm.h
+  HDRINST usr/include/linux/efs_fs_sb.h
+  HDRINST usr/include/linux/wireguard.h
+  HDRINST usr/include/linux/rpl_iptunnel.h
+  HDRINST usr/include/linux/nsfs.h
+  HDRINST usr/include/linux/netfilter_arp.h
+  HDRINST usr/include/linux/mii.h
+  HDRINST usr/include/linux/target_core_user.h
+  HDRINST usr/include/linux/lp.h
+  HDRINST usr/include/linux/psci.h
+  HDRINST usr/include/linux/if_tunnel.h
+  HDRINST usr/include/linux/wireless.h
+  HDRINST usr/include/linux/virtio_types.h
+  HDRINST usr/include/linux/hidraw.h
+  HDRINST usr/include/linux/netfilter/xt_nfacct.h
+  HDRINST usr/include/linux/netfilter/x_tables.h
+  HDRINST usr/include/linux/netfilter/xt_comment.h
+  HDRINST usr/include/linux/netfilter/xt_limit.h
+  HDRINST usr/include/linux/netfilter/xt_NFLOG.h
+  HDRINST usr/include/linux/netfilter/xt_CHECKSUM.h
+  HDRINST usr/include/linux/netfilter/xt_hashlimit.h
+  HDRINST usr/include/linux/netfilter/xt_NFQUEUE.h
+  HDRINST usr/include/linux/netfilter/nfnetlink_acct.h
+  HDRINST usr/include/linux/netfilter/xt_realm.h
+  HDRINST usr/include/linux/netfilter/xt_state.h
+  HDRINST usr/include/linux/netfilter/xt_mark.h
+  HDRINST usr/include/linux/netfilter/xt_connbytes.h
+  HDRINST usr/include/linux/netfilter/nf_log.h
+  HDRINST usr/include/linux/netfilter/xt_length.h
+  HDRINST usr/include/linux/netfilter/xt_ipcomp.h
+  HDRINST usr/include/linux/netfilter/xt_helper.h
+  HDRINST usr/include/linux/netfilter/xt_MARK.h
+  HDRINST usr/include/linux/netfilter/xt_recent.h
+  HDRINST usr/include/linux/netfilter/nfnetlink_hook.h
+  HDRINST usr/include/linux/netfilter/xt_SYNPROXY.h
+  HDRINST usr/include/linux/netfilter/nfnetlink_osf.h
+  HDRINST usr/include/linux/netfilter/xt_FLOWOFFLOAD.h
+  HDRINST usr/include/linux/netfilter/xt_rpfilter.h
+  HDRINST usr/include/linux/netfilter/xt_dccp.h
+  HDRINST usr/include/linux/netfilter/xt_cluster.h
+  HDRINST usr/include/linux/netfilter/xt_TCPOPTSTRIP.h
+  HDRINST usr/include/linux/netfilter/xt_SECMARK.h
+  HDRINST usr/include/linux/netfilter/nf_synproxy.h
+  HDRINST usr/include/linux/netfilter/nfnetlink_compat.h
+  HDRINST usr/include/linux/netfilter/nf_conntrack_tuple_common.h
+  HDRINST usr/include/linux/netfilter/xt_ipvs.h
+  HDRINST usr/include/linux/netfilter/xt_physdev.h
+  HDRINST usr/include/linux/netfilter/nf_conntrack_sctp.h
+  HDRINST usr/include/linux/netfilter/xt_cpu.h
+  HDRINST usr/include/linux/netfilter/xt_HMARK.h
+  HDRINST usr/include/linux/netfilter/xt_string.h
+  HDRINST usr/include/linux/netfilter/xt_socket.h
+  HDRINST usr/include/linux/netfilter/xt_LOG.h
+  HDRINST usr/include/linux/netfilter/xt_CONNMARK.h
+  HDRINST usr/include/linux/netfilter/nfnetlink.h
+  HDRINST usr/include/linux/netfilter/xt_pkttype.h
+  HDRINST usr/include/linux/netfilter/xt_iprange.h
+  HDRINST usr/include/linux/netfilter/xt_osf.h
+  HDRINST usr/include/linux/netfilter/xt_bpf.h
+  HDRINST usr/include/linux/netfilter/xt_ecn.h
+  HDRINST usr/include/linux/netfilter/xt_DSCP.h
+  HDRINST usr/include/linux/netfilter/xt_u32.h
+  HDRINST usr/include/linux/netfilter/xt_sctp.h
+  HDRINST usr/include/linux/netfilter/nf_tables.h
+  HDRINST usr/include/linux/netfilter/nf_conntrack_ftp.h
+  HDRINST usr/include/linux/netfilter/xt_statistic.h
+  HDRINST usr/include/linux/netfilter/xt_connlabel.h
+  HDRINST usr/include/linux/netfilter/xt_AUDIT.h
+  HDRINST usr/include/linux/netfilter/nfnetlink_queue.h
+  HDRINST usr/include/linux/netfilter/ipset/ip_set.h
+  HDRINST usr/include/linux/netfilter/ipset/ip_set_hash.h
+  HDRINST usr/include/linux/netfilter/ipset/ip_set_list.h
+  HDRINST usr/include/linux/netfilter/ipset/ip_set_bitmap.h
+  HDRINST usr/include/linux/netfilter/xt_TCPMSS.h
+  HDRINST usr/include/linux/netfilter/xt_mac.h
+  HDRINST usr/include/linux/netfilter/xt_LED.h
+  HDRINST usr/include/linux/netfilter/xt_policy.h
+  HDRINST usr/include/linux/netfilter/xt_connlimit.h
+  HDRINST usr/include/linux/netfilter/xt_tcpudp.h
+  HDRINST usr/include/linux/netfilter/nfnetlink_cthelper.h
+  HDRINST usr/include/linux/netfilter/xt_multiport.h
+  HDRINST usr/include/linux/netfilter/xt_TPROXY.h
+  HDRINST usr/include/linux/netfilter/nf_nat.h
+  HDRINST usr/include/linux/netfilter/xt_CLASSIFY.h
+  HDRINST usr/include/linux/netfilter/nfnetlink_cttimeout.h
+  HDRINST usr/include/linux/netfilter/xt_tcpmss.h
+  HDRINST usr/include/linux/netfilter/xt_set.h
+  HDRINST usr/include/linux/netfilter/nf_tables_compat.h
+  HDRINST usr/include/linux/netfilter/xt_conntrack.h
+  HDRINST usr/include/linux/netfilter/xt_rateest.h
+  HDRINST usr/include/linux/netfilter/xt_connmark.h
+  HDRINST usr/include/linux/netfilter/nf_conntrack_common.h
+  HDRINST usr/include/linux/netfilter/xt_devgroup.h
+  HDRINST usr/include/linux/netfilter/xt_RATEEST.h
+  HDRINST usr/include/linux/netfilter/xt_cgroup.h
+  HDRINST usr/include/linux/netfilter/xt_quota.h
+  HDRINST usr/include/linux/netfilter/nf_conntrack_tcp.h
+  HDRINST usr/include/linux/netfilter/xt_CONNSECMARK.h
+  HDRINST usr/include/linux/netfilter/xt_esp.h
+  HDRINST usr/include/linux/netfilter/xt_IDLETIMER.h
+  HDRINST usr/include/linux/netfilter/xt_TEE.h
+  HDRINST usr/include/linux/netfilter/nfnetlink_log.h
+  HDRINST usr/include/linux/netfilter/nfnetlink_conntrack.h
+  HDRINST usr/include/linux/netfilter/xt_CT.h
+  HDRINST usr/include/linux/netfilter/xt_dscp.h
+  HDRINST usr/include/linux/netfilter/xt_time.h
+  HDRINST usr/include/linux/netfilter/xt_l2tp.h
+  HDRINST usr/include/linux/netfilter/xt_owner.h
+  HDRINST usr/include/linux/netfilter/xt_addrtype.h
+  HDRINST usr/include/linux/neighbour.h
+  HDRINST usr/include/linux/media.h
+  HDRINST usr/include/linux/ethtool_netlink.h
+  HDRINST usr/include/linux/reiserfs_xattr.h
+  HDRINST usr/include/linux/netfilter_ipv6.h
+  HDRINST usr/include/linux/virtio_rng.h
+  HDRINST usr/include/linux/ip_vs.h
+  HDRINST usr/include/linux/switchtec_ioctl.h
+  HDRINST usr/include/linux/nfs_idmap.h
+  HDRINST usr/include/linux/seccomp.h
+  HDRINST usr/include/linux/vhost.h
+  HDRINST usr/include/linux/ila.h
+  HDRINST usr/include/linux/elf-em.h
+  HDRINST usr/include/linux/atmppp.h
+  HDRINST usr/include/linux/net_dropmon.h
+  HDRINST usr/include/linux/rtc.h
+  HDRINST usr/include/linux/socket.h
+  HDRINST usr/include/linux/icmp.h
+  HDRINST usr/include/linux/gtp.h
+  HDRINST usr/include/linux/pfkeyv2.h
+  HDRINST usr/include/linux/psample.h
+  HDRINST usr/include/linux/ioctl.h
+  HDRINST usr/include/linux/sock_diag.h
+  HDRINST usr/include/linux/kvm_para.h
+  HDRINST usr/include/linux/fou.h
+  HDRINST usr/include/linux/fcntl.h
+  HDRINST usr/include/linux/mei_uuid.h
+  HDRINST usr/include/linux/hdlcdrv.h
+  HDRINST usr/include/linux/personality.h
+  HDRINST usr/include/linux/btrfs_tree.h
+  HDRINST usr/include/linux/i2o-dev.h
+  HDRINST usr/include/linux/qnx4_fs.h
+  HDRINST usr/include/linux/vtpm_proxy.h
+  HDRINST usr/include/linux/dqblk_xfs.h
+  HDRINST usr/include/linux/fitblk.h
+  HDRINST usr/include/linux/ioprio.h
+  HDRINST usr/include/linux/ndctl.h
+  HDRINST usr/include/linux/lwtunnel.h
+  HDRINST usr/include/linux/vduse.h
+  HDRINST usr/include/linux/param.h
+  HDRINST usr/include/linux/bpqether.h
+  HDRINST usr/include/linux/time.h
+  HDRINST usr/include/linux/jffs2.h
+  HDRINST usr/include/linux/netdevice.h
+  HDRINST usr/include/linux/virtio_blk.h
+  HDRINST usr/include/linux/android/binderfs.h
+  HDRINST usr/include/linux/android/binder.h
+  HDRINST usr/include/linux/nfc.h
+  HDRINST usr/include/linux/virtio_scsi.h
+  HDRINST usr/include/linux/virtio_mem.h
+  HDRINST usr/include/linux/arcfb.h
+  HDRINST usr/include/linux/dccp.h
+  HDRINST usr/include/linux/mqueue.h
+  HDRINST usr/include/linux/if_ltalk.h
+  HDRINST usr/include/linux/pci.h
+  HDRINST usr/include/linux/atmlec.h
+  HDRINST usr/include/linux/nilfs2_ondisk.h
+  HDRINST usr/include/linux/netfilter.h
+  HDRINST usr/include/linux/netrom.h
+  HDRINST usr/include/linux/sync_file.h
+  HDRINST usr/include/linux/tiocl.h
+  HDRINST usr/include/linux/virtio_mmio.h
+  HDRINST usr/include/linux/dvb/ca.h
+  HDRINST usr/include/linux/dvb/dmx.h
+  HDRINST usr/include/linux/dvb/version.h
+  HDRINST usr/include/linux/dvb/net.h
+  HDRINST usr/include/linux/dvb/audio.h
+  HDRINST usr/include/linux/dvb/video.h
+  HDRINST usr/include/linux/dvb/osd.h
+  HDRINST usr/include/linux/dvb/frontend.h
+  HDRINST usr/include/linux/mroute6.h
+  HDRINST usr/include/linux/ppp_defs.h
+  HDRINST usr/include/linux/rds.h
+  HDRINST usr/include/linux/zorro_ids.h
+  HDRINST usr/include/linux/udmabuf.h
+  HDRINST usr/include/linux/atmapi.h
+  HDRINST usr/include/linux/firewire-constants.h
+  HDRINST usr/include/linux/qnxtypes.h
+  HDRINST usr/include/linux/vmcore.h
+  HDRINST usr/include/linux/pktcdvd.h
+  HDRINST usr/include/linux/cifs/cifs_mount.h
+  HDRINST usr/include/linux/cifs/cifs_netlink.h
+  HDRINST usr/include/linux/bsg.h
+  HDRINST usr/include/linux/psp-sev.h
+  HDRINST usr/include/linux/suspend_ioctls.h
+  HDRINST usr/include/linux/edd.h
+  HDRINST usr/include/linux/sound.h
+  HDRINST usr/include/linux/msg.h
+  HDRINST usr/include/linux/virtio_crypto.h
+  HDRINST usr/include/linux/capability.h
+  HDRINST usr/include/linux/qrtr.h
+  HDRINST usr/include/linux/rose.h
+  HDRINST usr/include/linux/watch_queue.h
+  HDRINST usr/include/linux/utsname.h
+  HDRINST usr/include/linux/pr.h
+  HDRINST usr/include/linux/arm_sdei.h
+  HDRINST usr/include/linux/fsl_hypervisor.h
+  HDRINST usr/include/linux/if_fc.h
+  HDRINST usr/include/linux/llc.h
+  HDRINST usr/include/linux/major.h
+  HDRINST usr/include/linux/mctp.h
+  HDRINST usr/include/linux/posix_types.h
+  HDRINST usr/include/linux/usbdevice_fs.h
+  HDRINST usr/include/linux/irqnr.h
+  HDRINST usr/include/linux/usbip.h
+  HDRINST usr/include/linux/atm_zatm.h
+  HDRINST usr/include/linux/if_ether.h
+  HDRINST usr/include/linux/kfd_sysfs.h
+  HDRINST usr/include/linux/nfsd/export.h
+  HDRINST usr/include/linux/nfsd/stats.h
+  HDRINST usr/include/linux/nfsd/cld.h
+  HDRINST usr/include/linux/nfsd/debug.h
+  HDRINST usr/include/linux/rio_mport_cdev.h
+  HDRINST usr/include/linux/atm_idt77105.h
+  HDRINST usr/include/linux/virtio_balloon.h
+  HDRINST usr/include/linux/fsverity.h
+  HDRINST usr/include/linux/synclink.h
+  HDRINST usr/include/linux/if_bonding.h
+  HDRINST usr/include/linux/seg6_hmac.h
+  HDRINST usr/include/linux/nvme_ioctl.h
+  HDRINST usr/include/linux/smc_diag.h
+  HDRINST usr/include/linux/if_addrlabel.h
+  HDRINST usr/include/linux/if_arcnet.h
+  HDRINST usr/include/linux/mman.h
+  HDRINST usr/include/linux/thermal.h
+  HDRINST usr/include/linux/aspeed-video.h
+  HDRINST usr/include/linux/bpf_common.h
+  HDRINST usr/include/linux/veth.h
+  HDRINST usr/include/linux/icmpv6.h
+  HDRINST usr/include/linux/map_to_7segment.h
+  HDRINST usr/include/linux/v4l2-dv-timings.h
+  HDRINST usr/include/linux/v4l2-common.h
+  HDRINST usr/include/linux/hyperv.h
+  HDRINST usr/include/linux/io_uring.h
+  HDRINST usr/include/linux/affs_hardblocks.h
+  HDRINST usr/include/linux/hdlc.h
+  HDRINST usr/include/linux/gpio.h
+  HDRINST usr/include/linux/caif/if_caif.h
+  HDRINST usr/include/linux/caif/caif_socket.h
+  HDRINST usr/include/linux/netfilter_bridge/ebt_limit.h
+  HDRINST usr/include/linux/netfilter_bridge/ebt_stp.h
+  HDRINST usr/include/linux/netfilter_bridge/ebt_redirect.h
+  HDRINST usr/include/linux/netfilter_bridge/ebt_mark_m.h
+  HDRINST usr/include/linux/netfilter_bridge/ebt_mark_t.h
+  HDRINST usr/include/linux/netfilter_bridge/ebtables.h
+  HDRINST usr/include/linux/netfilter_bridge/ebt_ip.h
+  HDRINST usr/include/linux/netfilter_bridge/ebt_vlan.h
+  HDRINST usr/include/linux/netfilter_bridge/ebt_nflog.h
+  HDRINST usr/include/linux/netfilter_bridge/ebt_802_3.h
+  HDRINST usr/include/linux/netfilter_bridge/ebt_arpreply.h
+  HDRINST usr/include/linux/netfilter_bridge/ebt_among.h
+  HDRINST usr/include/linux/netfilter_bridge/ebt_pkttype.h
+  HDRINST usr/include/linux/netfilter_bridge/ebt_ip6.h
+  HDRINST usr/include/linux/netfilter_bridge/ebt_arp.h
+  HDRINST usr/include/linux/netfilter_bridge/ebt_log.h
+  HDRINST usr/include/linux/netfilter_bridge/ebt_nat.h
+  HDRINST usr/include/linux/uuid.h
+  HDRINST usr/include/linux/if_link.h
+  HDRINST usr/include/linux/atm.h
+  HDRINST usr/include/linux/surface_aggregator/cdev.h
+  HDRINST usr/include/linux/surface_aggregator/dtx.h
+  HDRINST usr/include/linux/utime.h
+  HDRINST usr/include/linux/btrfs.h
+  HDRINST usr/include/linux/pkt_cls.h
+  HDRINST usr/include/linux/ncsi.h
+  HDRINST usr/include/linux/kexec.h
+  HDRINST usr/include/linux/hsi/cs-protocol.h
+  HDRINST usr/include/linux/hsi/hsi_char.h
+  HDRINST usr/include/linux/remoteproc_cdev.h
+  HDRINST usr/include/linux/random.h
+  HDRINST usr/include/linux/max2175.h
+  HDRINST usr/include/linux/minix_fs.h
+  HDRINST usr/include/linux/stddef.h
+  HDRINST usr/include/linux/tcp_metrics.h
+  HDRINST usr/include/linux/virtio_pci.h
+  HDRINST usr/include/linux/hid.h
+  HDRINST usr/include/linux/un.h
+  HDRINST usr/include/linux/dcbnl.h
+  HDRINST usr/include/linux/netfilter_arp/arp_tables.h
+  HDRINST usr/include/linux/netfilter_arp/arpt_mangle.h
+  HDRINST usr/include/linux/pg.h
+  HDRINST usr/include/linux/i2c-dev.h
+  HDRINST usr/include/linux/sonet.h
+  HDRINST usr/include/linux/adb.h
+  HDRINST usr/include/linux/nitro_enclaves.h
+  HDRINST usr/include/linux/udf_fs_i.h
+  HDRINST usr/include/linux/videodev2.h
+  HDRINST usr/include/linux/ccs.h
+  HDRINST usr/include/linux/atm_he.h
+  HDRINST usr/include/linux/landlock.h
+  HDRINST usr/include/linux/pkt_sched.h
+  HDRINST usr/include/linux/virtio_iommu.h
+  HDRINST usr/include/linux/xilinx-v4l2-controls.h
+  HDRINST usr/include/linux/i8k.h
+  HDRINST usr/include/linux/xattr.h
+  HDRINST usr/include/linux/prctl.h
+  HDRINST usr/include/linux/hiddev.h
+  HDRINST usr/include/linux/atm_eni.h
+  HDRINST usr/include/linux/vsockmon.h
+  HDRINST usr/include/linux/agpgart.h
+  HDRINST usr/include/linux/netconf.h
+  HDRINST usr/include/linux/ife.h
+  HDRINST usr/include/linux/netfilter_bridge.h
+  HDRINST usr/include/linux/pmu.h
+  HDRINST usr/include/linux/auto_fs.h
+  HDRINST usr/include/linux/poll.h
+  HDRINST usr/include/linux/timerfd.h
+  HDRINST usr/include/linux/nfs_fs.h
+  HDRINST usr/include/linux/netdev.h
+  HDRINST usr/include/linux/patchkey.h
+  HDRINST usr/include/linux/types.h
+  HDRINST usr/include/linux/rpmsg.h
+  HDRINST usr/include/linux/matroxfb.h
+  HDRINST usr/include/linux/vdpa.h
+  HDRINST usr/include/linux/net.h
+  HDRINST usr/include/linux/falloc.h
+  HDRINST usr/include/linux/pfrut.h
+  HDRINST usr/include/linux/inotify.h
+  HDRINST usr/include/linux/vfio.h
+  HDRINST usr/include/linux/sonypi.h
+  HDRINST usr/include/linux/ethtool.h
+  HDRINST usr/include/linux/erspan.h
+  HDRINST usr/include/linux/ext4.h
+  HDRINST usr/include/linux/ipv6.h
+  HDRINST usr/include/linux/wwan.h
+  HDRINST usr/include/linux/mpls.h
+  HDRINST usr/include/linux/um_timetravel.h
+  HDRINST usr/include/linux/gen_stats.h
+  HDRINST usr/include/linux/cgroupstats.h
+  HDRINST usr/include/linux/soundcard.h
+  HDRINST usr/include/linux/reboot.h
+  HDRINST usr/include/linux/in.h
+  HDRINST usr/include/linux/fsmap.h
+  HDRINST usr/include/linux/psp-dbc.h
+  HDRINST usr/include/linux/dw100.h
+  HDRINST usr/include/linux/firewire-cdev.h
+  HDRINST usr/include/linux/fb.h
+  HDRINST usr/include/linux/joystick.h
+  HDRINST usr/include/linux/uvcvideo.h
+  HDRINST usr/include/linux/cec.h
+  HDRINST usr/include/linux/dlm.h
+  HDRINST usr/include/linux/x25.h
+  HDRINST usr/include/linux/iso_fs.h
+  HDRINST usr/include/linux/packet_diag.h
+  HDRINST usr/include/linux/stm.h
+  HDRINST usr/include/linux/qemu_fw_cfg.h
+  HDRINST usr/include/linux/f2fs.h
+  HDRINST usr/include/linux/bfs_fs.h
+  HDRINST usr/include/linux/in_route.h
+  HDRINST usr/include/linux/virtio_ids.h
+  HDRINST usr/include/linux/mpls_iptunnel.h
+  HDRINST usr/include/linux/signal.h
+  HDRINST usr/include/linux/mempolicy.h
+  HDRINST usr/include/linux/if_macsec.h
+  HDRINST usr/include/linux/coresight-stm.h
+  HDRINST usr/include/linux/fadvise.h
+  HDRINST usr/include/linux/rio_cm_cdev.h
+  HDRINST usr/include/linux/scc.h
+  HDRINST usr/include/linux/timex.h
+  HDRINST usr/include/linux/batman_adv.h
+  HDRINST usr/include/linux/posix_acl_xattr.h
+  HDRINST usr/include/linux/rpmsg_types.h
+  HDRINST usr/include/linux/limits.h
+  HDRINST usr/include/linux/nfs3.h
+  HDRINST usr/include/linux/dm-log-userspace.h
+  HDRINST usr/include/linux/uinput.h
+  HDRINST usr/include/linux/tps6594_pfsm.h
+  HDRINST usr/include/linux/nl80211.h
+  HDRINST usr/include/linux/auto_fs4.h
+  HDRINST usr/include/linux/keyboard.h
+  HDRINST usr/include/linux/fdreg.h
+  HDRINST usr/include/linux/fsl_mc.h
+  HDRINST usr/include/linux/aio_abi.h
+  HDRINST usr/include/linux/virtio_gpu.h
+  HDRINST usr/include/linux/udp.h
+  HDRINST usr/include/linux/virtio_i2c.h
+  HDRINST usr/include/linux/am437x-vpfe.h
+  HDRINST usr/include/linux/atm_tcp.h
+  HDRINST usr/include/linux/vm_sockets.h
+  HDRINST usr/include/linux/ioam6.h
+  HDRINST usr/include/linux/securebits.h
+  HDRINST usr/include/linux/nvram.h
+  HDRINST usr/include/linux/mrp_bridge.h
+  HDRINST usr/include/linux/ultrasound.h
+  HDRINST usr/include/linux/dns_resolver.h
+  HDRINST usr/include/linux/iio/events.h
+  HDRINST usr/include/linux/iio/types.h
+  HDRINST usr/include/linux/iio/buffer.h
+  HDRINST usr/include/linux/netfilter_ipv4/ipt_REJECT.h
+  HDRINST usr/include/linux/netfilter_ipv4/ip_tables.h
+  HDRINST usr/include/linux/netfilter_ipv4/ipt_TTL.h
+  HDRINST usr/include/linux/netfilter_ipv4/ipt_ecn.h
+  HDRINST usr/include/linux/netfilter_ipv4/ipt_ah.h
+  HDRINST usr/include/linux/netfilter_ipv4/ipt_LOG.h
+  HDRINST usr/include/linux/netfilter_ipv4/ipt_ECN.h
+  HDRINST usr/include/linux/netfilter_ipv4/ipt_CLUSTERIP.h
+  HDRINST usr/include/linux/netfilter_ipv4/ipt_ttl.h
+  HDRINST usr/include/linux/baycom.h
+  HDRINST usr/include/linux/seg6_local.h
+  HDRINST usr/include/linux/mount.h
+  HDRINST usr/include/linux/virtio_console.h
+  HDRINST usr/include/linux/ppp-ioctl.h
+  HDRINST usr/include/linux/if_hippi.h
+  HDRINST usr/include/linux/cuda.h
+  HDRINST usr/include/linux/sev-guest.h
+  HDRINST usr/include/linux/toshiba.h
+  HDRINST usr/include/linux/mmtimer.h
+  HDRINST usr/include/linux/pcitest.h
+  HDRINST usr/include/linux/nfs.h
+  HDRINST usr/include/linux/fpga-dfl.h
+  HDRINST usr/include/linux/atmsvc.h
+  HDRINST usr/include/linux/bcm933xx_hcs.h
+  HDRINST usr/include/linux/sockios.h
+  HDRINST usr/include/linux/errno.h
+  HDRINST usr/include/linux/rtnetlink.h
+  HDRINST usr/include/linux/memfd.h
+  HDRINST usr/include/linux/if_packet.h
+  HDRINST usr/include/linux/cxl_mem.h
+  HDRINST usr/include/linux/nl80211-vnd-intel.h
+  HDRINST usr/include/linux/atm_nicstar.h
+  HDRINST usr/include/linux/romfs_fs.h
+  HDRINST usr/include/linux/ipmi_ssif_bmc.h
+  HDRINST usr/include/linux/kcm.h
+  HDRINST usr/include/linux/termios.h
+  HDRINST usr/include/linux/if_team.h
+  HDRINST usr/include/linux/can.h
+  HDRINST usr/include/linux/virtio_ring.h
+  HDRINST usr/include/linux/blkpg.h
+  HDRINST usr/include/linux/vfio_ccw.h
+  HDRINST usr/include/linux/userfaultfd.h
+  HDRINST usr/include/linux/vboxguest.h
+  HDRINST usr/include/linux/rxrpc.h
+  HDRINST usr/include/linux/loadpin.h
+  HDRINST usr/include/linux/omap3isp.h
+  HDRINST usr/include/linux/tdx-guest.h
+  HDRINST usr/include/linux/coda.h
+  HDRINST usr/include/linux/ppdev.h
+  HDRINST usr/include/linux/gsmmux.h
+  HDRINST usr/include/linux/cycx_cfm.h
+  HDRINST usr/include/linux/ioam6_genl.h
+  HDRINST usr/include/linux/libc-compat.h
+  HDRINST usr/include/linux/phantom.h
+  HDRINST usr/include/linux/aspeed-p2a-ctrl.h
+  HDRINST usr/include/linux/phonet.h
+  HDRINST usr/include/linux/fuse.h
+  HDRINST usr/include/linux/lirc.h
+  HDRINST usr/include/linux/ip6_tunnel.h
+  HDRINST usr/include/linux/idxd.h
+  HDRINST usr/include/linux/mei.h
+  HDRINST usr/include/linux/errqueue.h
+  HDRINST usr/include/linux/uleds.h
+  HDRINST usr/include/linux/cdrom.h
+  HDRINST usr/include/linux/wait.h
+  HDRINST usr/include/linux/gfs2_ondisk.h
+  HDRINST usr/include/linux/hdreg.h
+  HDRINST usr/include/linux/swab.h
+  HDRINST usr/include/linux/cramfs_fs.h
+  HDRINST usr/include/linux/bpf_perf_event.h
+  HDRINST usr/include/linux/hsr_netlink.h
+  HDRINST usr/include/linux/ptp_clock.h
+  HDRINST usr/include/linux/sysinfo.h
+  HDRINST usr/include/linux/tipc.h
+  HDRINST usr/include/linux/nfs2.h
+  HDRINST usr/include/linux/dma-buf.h
+  HDRINST usr/include/linux/route.h
+  HDRINST usr/include/linux/fd.h
+  HDRINST usr/include/linux/rfkill.h
+  HDRINST usr/include/linux/atmioc.h
+  HDRINST usr/include/linux/nfs4.h
+  HDRINST usr/include/linux/genetlink.h
+  HDRINST usr/include/linux/user_events.h
+  HDRINST usr/include/linux/audit.h
+  HDRINST usr/include/linux/magic.h
+  HDRINST usr/include/linux/binfmts.h
+  HDRINST usr/include/linux/mroute.h
+  HDRINST usr/include/linux/unix_diag.h
+  HDRINST usr/include/linux/module.h
+  HDRINST usr/include/linux/tipc_netlink.h
+  HDRINST usr/include/linux/usb/gadgetfs.h
+  HDRINST usr/include/linux/usb/tmc.h
+  HDRINST usr/include/linux/usb/charger.h
+  HDRINST usr/include/linux/usb/g_uvc.h
+  HDRINST usr/include/linux/usb/cdc.h
+  HDRINST usr/include/linux/usb/ch11.h
+  HDRINST usr/include/linux/usb/cdc-wdm.h
+  HDRINST usr/include/linux/usb/g_printer.h
+  HDRINST usr/include/linux/usb/ch9.h
+  HDRINST usr/include/linux/usb/audio.h
+  HDRINST usr/include/linux/usb/raw_gadget.h
+  HDRINST usr/include/linux/usb/midi.h
+  HDRINST usr/include/linux/usb/video.h
+  HDRINST usr/include/linux/usb/functionfs.h
+  HDRINST usr/include/linux/genwqe/genwqe_card.h
+  HDRINST usr/include/linux/ax25.h
+  HDRINST usr/include/linux/userio.h
+  HDRINST usr/include/linux/misc/bcm_vk.h
+  HDRINST usr/include/linux/vt.h
+  HDRINST usr/include/linux/eventpoll.h
+  HDRINST usr/include/linux/acrn.h
+  HDRINST usr/include/linux/sched/types.h
+  HDRINST usr/include/linux/rkisp1-config.h
+  HDRINST usr/include/linux/cachefiles.h
+  HDRINST usr/include/linux/dlmconstants.h
+  HDRINST usr/include/linux/if_plip.h
+  HDRINST usr/include/linux/aspeed-lpc-ctrl.h
+  HDRINST usr/include/linux/byteorder/big_endian.h
+  HDRINST usr/include/linux/byteorder/little_endian.h
+  HDRINST usr/include/linux/isst_if.h
+  HDRINST usr/include/linux/tipc_config.h
+  HDRINST usr/include/linux/input-event-codes.h
+  HDRINST usr/include/linux/vm_sockets_diag.h
+  HDRINST usr/include/linux/chio.h
+  HDRINST usr/include/linux/uio.h
+  HDRINST usr/include/linux/ipmi_msgdefs.h
+  HDRINST usr/include/linux/sem.h
+  HDRINST usr/include/linux/fiemap.h
+  HDRINST usr/include/linux/if_infiniband.h
+  HDRINST usr/include/linux/keyctl.h
+  HDRINST usr/include/linux/kernelcapi.h
+  HDRINST usr/include/linux/atalk.h
+  HDRINST usr/include/linux/time_types.h
+  HDRINST usr/include/linux/tipc_sockets_diag.h
+  HDRINST usr/include/linux/v4l2-controls.h
+  HDRINST usr/include/linux/reiserfs_fs.h
+  HDRINST usr/include/linux/if_bridge.h
+  HDRINST usr/include/linux/cfm_bridge.h
+  HDRINST usr/include/linux/selinux_netlink.h
+  HDRINST usr/include/linux/v4l2-mediabus.h
+  HDRINST usr/include/linux/kd.h
+  HDRINST usr/include/linux/hpet.h
+  HDRINST usr/include/linux/unistd.h
+  HDRINST usr/include/linux/counter.h
+  HDRINST usr/include/linux/ioam6_iptunnel.h
+  HDRINST usr/include/linux/igmp.h
+  HDRINST usr/include/linux/handshake.h
+  HDRINST usr/include/linux/fib_rules.h
+  HDRINST usr/include/linux/cciss_ioctl.h
+  HDRINST usr/include/linux/hw_breakpoint.h
+  HDRINST usr/include/linux/atmmpc.h
+  HDRINST usr/include/linux/hdlc/ioctl.h
+  HDRINST usr/include/linux/quota.h
+  HDRINST usr/include/linux/cciss_defs.h
+  HDRINST usr/include/linux/kfd_ioctl.h
+  HDRINST usr/include/linux/seg6_iptunnel.h
+  HDRINST usr/include/linux/sed-opal.h
+  HDRINST usr/include/linux/serial_core.h
+  HDRINST usr/include/linux/xfrm.h
+  HDRINST usr/include/linux/ivtvfb.h
+  HDRINST usr/include/linux/isdn/capicmd.h
+  HDRINST usr/include/linux/raid/md_u.h
+  HDRINST usr/include/linux/raid/md_p.h
+  HDRINST usr/include/linux/nexthop.h
+  HDRINST usr/include/linux/blkzoned.h
+  HDRINST usr/include/linux/screen_info.h
+  HDRINST usr/include/linux/close_range.h
+  HDRINST usr/include/linux/atmdev.h
+  HDRINST usr/include/linux/auto_dev-ioctl.h
+  HDRINST usr/include/linux/mptcp.h
+  HDRINST usr/include/linux/ipmi.h
+  HDRINST usr/include/linux/ipsec.h
+  HDRINST usr/include/linux/omapfb.h
+  HDRINST usr/include/linux/tc_act/tc_ife.h
+  HDRINST usr/include/linux/tc_act/tc_ctinfo.h
+  HDRINST usr/include/linux/tc_act/tc_pedit.h
+  HDRINST usr/include/linux/tc_act/tc_sample.h
+  HDRINST usr/include/linux/tc_act/tc_mirred.h
+  HDRINST usr/include/linux/tc_act/tc_ct.h
+  HDRINST usr/include/linux/tc_act/tc_ipt.h
+  HDRINST usr/include/linux/tc_act/tc_defact.h
+  HDRINST usr/include/linux/tc_act/tc_gact.h
+  HDRINST usr/include/linux/tc_act/tc_csum.h
+  HDRINST usr/include/linux/tc_act/tc_skbedit.h
+  HDRINST usr/include/linux/tc_act/tc_mpls.h
+  HDRINST usr/include/linux/tc_act/tc_skbmod.h
+  HDRINST usr/include/linux/tc_act/tc_nat.h
+  HDRINST usr/include/linux/tc_act/tc_tunnel_key.h
+  HDRINST usr/include/linux/tc_act/tc_connmark.h
+  HDRINST usr/include/linux/tc_act/tc_gate.h
+  HDRINST usr/include/linux/tc_act/tc_bpf.h
+  HDRINST usr/include/linux/tc_act/tc_vlan.h
+  HDRINST usr/include/linux/if_vlan.h
+  HDRINST usr/include/linux/virtio_fs.h
+  HDRINST usr/include/linux/if.h
+  HDRINST usr/include/linux/cyclades.h
+  HDRINST usr/include/linux/signalfd.h
+  HDRINST usr/include/linux/vbox_vmmdev_types.h
+  HDRINST usr/include/linux/connector.h
+  HDRINST usr/include/linux/loop.h
+  HDRINST usr/include/linux/elf.h
+  HDRINST usr/include/linux/acct.h
+  HDRINST usr/include/linux/posix_acl.h
+  HDRINST usr/include/linux/cn_proc.h
+  HDRINST usr/include/linux/mmc/ioctl.h
+  HDRINST usr/include/linux/ipv6_route.h
+  HDRINST usr/include/linux/sysctl.h
+  HDRINST usr/include/linux/tls.h
+  HDRINST usr/include/linux/devlink.h
+  HDRINST usr/include/linux/seg6_genl.h
+  HDRINST usr/include/linux/switch.h
+  HDRINST usr/include/linux/atmarp.h
+  HDRINST usr/include/linux/tc_ematch/tc_em_text.h
+  HDRINST usr/include/linux/tc_ematch/tc_em_ipt.h
+  HDRINST usr/include/linux/tc_ematch/tc_em_nbyte.h
+  HDRINST usr/include/linux/tc_ematch/tc_em_cmp.h
+  HDRINST usr/include/linux/tc_ematch/tc_em_meta.h
+  HDRINST usr/include/misc/ocxl.h
+  HDRINST usr/include/misc/cxl.h
+  HDRINST usr/include/misc/fastrpc.h
+  HDRINST usr/include/misc/xilinx_sdfec.h
+  HDRINST usr/include/misc/pvpanic.h
+  HDRINST usr/include/misc/uacce/hisi_qm.h
+  HDRINST usr/include/misc/uacce/uacce.h
+  HDRINST usr/include/mtd/ubi-user.h
+  HDRINST usr/include/mtd/nftl-user.h
+  HDRINST usr/include/mtd/inftl-user.h
+  HDRINST usr/include/mtd/mtd-user.h
+  HDRINST usr/include/mtd/mtd-abi.h
+  HDRINST usr/include/rdma/cxgb4-abi.h
+  HDRINST usr/include/rdma/mlx5-abi.h
+  HDRINST usr/include/rdma/erdma-abi.h
+  HDRINST usr/include/rdma/efa-abi.h
+  HDRINST usr/include/rdma/ib_user_verbs.h
+  HDRINST usr/include/rdma/mlx4-abi.h
+  HDRINST usr/include/rdma/ib_user_ioctl_verbs.h
+  HDRINST usr/include/rdma/ib_user_sa.h
+  HDRINST usr/include/rdma/mana-abi.h
+  HDRINST usr/include/rdma/mlx5_user_ioctl_verbs.h
+  HDRINST usr/include/rdma/vmw_pvrdma-abi.h
+  HDRINST usr/include/rdma/ib_user_mad.h
+  HDRINST usr/include/rdma/ib_user_ioctl_cmds.h
+  HDRINST usr/include/rdma/mlx5_user_ioctl_cmds.h
+  HDRINST usr/include/rdma/hfi/hfi1_user.h
+  HDRINST usr/include/rdma/hfi/hfi1_ioctl.h
+  HDRINST usr/include/rdma/rdma_user_rxe.h
+  HDRINST usr/include/rdma/rdma_netlink.h
+  HDRINST usr/include/rdma/bnxt_re-abi.h
+  HDRINST usr/include/rdma/rdma_user_ioctl.h
+  HDRINST usr/include/rdma/rdma_user_ioctl_cmds.h
+  HDRINST usr/include/rdma/irdma-abi.h
+  HDRINST usr/include/rdma/hns-abi.h
+  HDRINST usr/include/rdma/rvt-abi.h
+  HDRINST usr/include/rdma/ocrdma-abi.h
+  HDRINST usr/include/rdma/qedr-abi.h
+  HDRINST usr/include/rdma/rdma_user_cm.h
+  HDRINST usr/include/rdma/siw-abi.h
+  HDRINST usr/include/rdma/mthca-abi.h
+  HDRINST usr/include/scsi/fc/fc_fs.h
+  HDRINST usr/include/scsi/fc/fc_ns.h
+  HDRINST usr/include/scsi/fc/fc_els.h
+  HDRINST usr/include/scsi/fc/fc_gs.h
+  HDRINST usr/include/scsi/scsi_netlink_fc.h
+  HDRINST usr/include/scsi/scsi_bsg_fc.h
+  HDRINST usr/include/scsi/scsi_netlink.h
+  HDRINST usr/include/scsi/cxlflash_ioctl.h
+  HDRINST usr/include/scsi/scsi_bsg_mpi3mr.h
+  HDRINST usr/include/scsi/scsi_bsg_ufs.h
+  HDRINST usr/include/sound/sb16_csp.h
+  HDRINST usr/include/sound/skl-tplg-interface.h
+  HDRINST usr/include/sound/intel/avs/tokens.h
+  HDRINST usr/include/sound/sfnt_info.h
+  HDRINST usr/include/sound/asound_fm.h
+  HDRINST usr/include/sound/usb_stream.h
+  HDRINST usr/include/sound/snd_sst_tokens.h
+  HDRINST usr/include/sound/hdsp.h
+  HDRINST usr/include/sound/compress_params.h
+  HDRINST usr/include/sound/snd_ar_tokens.h
+  HDRINST usr/include/sound/asound.h
+  HDRINST usr/include/sound/asoc.h
+  HDRINST usr/include/sound/compress_offload.h
+  HDRINST usr/include/sound/firewire.h
+  HDRINST usr/include/sound/tlv.h
+  HDRINST usr/include/sound/sof/abi.h
+  HDRINST usr/include/sound/sof/header.h
+  HDRINST usr/include/sound/sof/tokens.h
+  HDRINST usr/include/sound/sof/fw.h
+  HDRINST usr/include/sound/emu10k1.h
+  HDRINST usr/include/sound/hdspm.h
+  HDRINST usr/include/sound/asequencer.h
+  HDRINST usr/include/video/uvesafb.h
+  HDRINST usr/include/video/edid.h
+  HDRINST usr/include/video/sisfb.h
+  HDRINST usr/include/xen/gntdev.h
+  HDRINST usr/include/xen/evtchn.h
+  HDRINST usr/include/xen/privcmd.h
+  HDRINST usr/include/xen/gntalloc.h
+  HDRINST usr/include/linux/version.h
+  HDRINST usr/include/asm/auxvec.h
+  HDRINST usr/include/asm/sigcontext.h
+  HDRINST usr/include/asm/kvm.h
+  HDRINST usr/include/asm/ptrace.h
+  HDRINST usr/include/asm/fcntl.h
+  HDRINST usr/include/asm/byteorder.h
+  HDRINST usr/include/asm/param.h
+  HDRINST usr/include/asm/statfs.h
+  HDRINST usr/include/asm/sve_context.h
+  HDRINST usr/include/asm/bitsperlong.h
+  HDRINST usr/include/asm/posix_types.h
+  HDRINST usr/include/asm/perf_regs.h
+  HDRINST usr/include/asm/mman.h
+  HDRINST usr/include/asm/ucontext.h
+  HDRINST usr/include/asm/hwcap.h
+  HDRINST usr/include/asm/setup.h
+  HDRINST usr/include/asm/signal.h
+  HDRINST usr/include/asm/bpf_perf_event.h
+  HDRINST usr/include/asm/unistd.h
+  HDRINST usr/include/asm/resource.h
+  HDRINST usr/include/asm/stat.h
+  HDRINST usr/include/asm/ioctls.h
+  HDRINST usr/include/asm/socket.h
+  HDRINST usr/include/asm/ioctl.h
+  HDRINST usr/include/asm/kvm_para.h
+  HDRINST usr/include/asm/siginfo.h
+  HDRINST usr/include/asm/ipcbuf.h
+  HDRINST usr/include/asm/shmbuf.h
+  HDRINST usr/include/asm/poll.h
+  HDRINST usr/include/asm/types.h
+  HDRINST usr/include/asm/msgbuf.h
+  HDRINST usr/include/asm/termbits.h
+  HDRINST usr/include/asm/sockios.h
+  HDRINST usr/include/asm/errno.h
+  HDRINST usr/include/asm/termios.h
+  HDRINST usr/include/asm/swab.h
+  HDRINST usr/include/asm/sembuf.h
+  INSTALL /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.6.104/user_headers/include
+make[5]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.6.104'
+grep '=[ym]' /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.6.104/.config.set | LC_ALL=C sort | /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/bin/mkhash md5 > /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.6.104/.vermagic
+touch /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.6.104/.configured
+rm -f /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.6.104/vmlinux /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.6.104/System.map
+make -C /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.6.104 KCFLAGS="-fmacro-prefix-map=/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl=target-aarch64_cortex-a53_musl -fno-caller-saves " HOSTCFLAGS="-O2 -I/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/include  -Wall -Wmissing-prototypes -Wstrict-prototypes" CROSS_COMPILE="aarch64-openwrt-linux-musl-" ARCH="arm64" KBUILD_HAVE_NLS=no KBUILD_BUILD_USER="" KBUILD_BUILD_HOST="" KBUILD_BUILD_TIMESTAMP="Fri Sep 19 21:19:38 2025" KBUILD_BUILD_VERSION="0" KBUILD_HOSTLDFLAGS="-L/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/staging_dir/host/lib" CONFIG_SHELL="bash" V=''  cmd_syscalls=  CC="aarch64-openwrt-linux-musl-gcc" KERNELRELEASE=6.6.104 Image dtbs modules
+make[5]: Entering directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.6.104'
+  SYNC    include/config/auto.conf
+  HOSTCC  scripts/kconfig/conf.o
+  HOSTCC  scripts/kconfig/confdata.o
+  HOSTCC  scripts/kconfig/expr.o
+  LEX     scripts/kconfig/lexer.lex.c
+  YACC    scripts/kconfig/parser.tab.[ch]
+  HOSTCC  scripts/kconfig/menu.o
+  HOSTCC  scripts/kconfig/parser.tab.o
+  HOSTCC  scripts/kconfig/preprocess.o
+  HOSTCC  scripts/kconfig/symbol.o
+  HOSTCC  scripts/kconfig/util.o
+  HOSTCC  scripts/kconfig/lexer.lex.o
+  HOSTLD  scripts/kconfig/conf
+*
+* Restart config...
+*
+*
+* PHY Device support and infrastructure
+*
+PHY Device support and infrastructure (PHYLIB) [Y/?] y
+  Support LED triggers for tracking link state (LED_TRIGGER_PHY) [N/y/?] n
+  MDIO Bus/PHY emulation with fixed speed/link PHYs (FIXED_PHY) [Y/?] y
+  SFP cage support (SFP) [N/m/y/?] n
+  *
+  * Switch configuration API + drivers
+  *
+  Switch configuration API (SWCONFIG) [N/m/y/?] n
+  Driver for ADM6996 switches (ADM6996_PHY) [N/m/y/?] n
+  Driver for Atheros AR8216/8327 switches (AR8216_PHY) [N/m/y/?] n
+  Driver for IC+ IP17xx switches (IP17XX_PHY) [N/m/y/?] n
+  Lantiq XWAY Tantos (PSB6970) Ethernet switch (PSB6970_PHY) [N/m/y/?] n
+  Driver for Realtek RTL8306S switches (RTL8306_PHY) [N/m/y/?] n
+  Driver for the RTL8366 SMI interface (RTL8366_SMI) [N/m/y/?] n
+  Driver for the MediaTek MT753x switch (MT753X_GSW) [N/m/y/?] n
+  Driver for the Airoha AN8855 switch (AN8855_GSW) [N/m/y/?] n
+  *
+  * MII PHY device drivers
+  *
+  Drivers for Airoha AN8801 Gigabit PHYs (AIROHA_AN8801_PHY) [N/m/y/?] n
+  Airoha EN8801SC Gigabit PHY (AIROHA_EN8801SC_PHY) [Y/n/m/?] y
+  Airoha AN8855 Internal Gigabit PHY (AIR_AN8855_PHY) [Y/n/m/?] y
+  Airoha EN8811H 2.5 Gigabit PHY (AIR_EN8811H_PHY) [M/n/y/?] m
+    EN8811H debugfs support (AIR_EN8811H_PHY_DEBUGFS) [N/y/?] (NEW) make[8]: *** [scripts/kconfig/Makefile:77: syncconfig] Error 1
+make[7]: *** [Makefile:697: syncconfig] Error 2
+/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.6.104/Makefile:775: include/config/auto.conf.cmd: No such file or directory
+make[6]: *** [/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.6.104/Makefile:798: include/config/auto.conf] Error 2
+make[5]: *** [Makefile:234: __sub-make] Error 2
+make[5]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.6.104'
+make[4]: *** [Makefile:18: /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.6.104/.modules] Error 2
 make[4]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek'
 make[3]: *** [Makefile:12: compile] Error 2
 make[3]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux'
-time: target/linux/compile#6.90#7.52#19.83
+time: target/linux/compile#5.50#4.47#8.51
     ERROR: target/linux failed to build.
 make[2]: *** [target/Makefile:32: target/linux/compile] Error 1
 make[2]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt'

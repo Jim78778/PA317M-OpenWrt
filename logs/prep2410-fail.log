@@ -1,120 +1,120 @@
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-3008-net-ethernet-mtk_ppe-enable-CS0_PIPE-and-SRH_CACHE_F.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_ppe.c
-Hunk #1 succeeded at 1079 (offset -22 lines).
-patching file drivers/net/ethernet/mediatek/mtk_ppe_regs.h
 
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-3009-net-ethernet-mtk_ppe-fix-typo-for-enabling-MIB-cache.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_ppe.c
-Hunk #1 succeeded at 1099 (offset -18 lines).
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-pcie-01-pcie-mediatek-gen3-Add-PCIe-max-link-width-adjustment.patch using plaintext: 
+patching file drivers/pci/controller/pcie-mediatek-gen3.c
 
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-3010-net-ethernet-mtk_ppe-dispatch-short-packets-a-high-p.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_ppe.c
-Hunk #1 succeeded at 504 (offset -1 lines).
-Hunk #2 succeeded at 524 (offset -1 lines).
-patching file drivers/net/ethernet/mediatek/mtk_ppe.h
-Hunk #1 succeeded at 408 (offset -2 lines).
-patching file drivers/net/ethernet/mediatek/mtk_ppe_debugfs.c
-patching file drivers/net/ethernet/mediatek/mtk_ppe_offload.c
-Hunk #1 succeeded at 189 (offset 2 lines).
-Hunk #2 succeeded at 334 (offset 2 lines).
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-pcie-02-pcie-mediatek-gen3-Add-PCIe-IRQ-affinity-support.patch using plaintext: 
+patching file drivers/pci/controller/pcie-mediatek-gen3.c
 
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-3011-net-ethernet-mtk_ppe-change-TCP-UDP-aging-out-time.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_ppe.c
-Hunk #1 succeeded at 1063 (offset -49 lines).
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-pcie-03-pcie-mediatek-gen3-Add-WIFI-HW-reset-flow.patch using plaintext: 
+patching file drivers/pci/controller/pcie-mediatek-gen3.c
 
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-3012-net-ethernet-mtk_ppe-delete-ib2-mcast-bit-from-ppe-e.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_ppe.c
-Hunk #1 succeeded at 252 (offset -1 lines).
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-pcie-04-pcie-mediatek-gen3-adjust-WIFI-HW-reset-flow.patch using plaintext: 
+patching file drivers/pci/controller/pcie-mediatek-gen3.c
 
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-3013-net-ethernet-mtk_ppe-add-PPE-cache-preserved-line-lo.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_ppe.c
-Hunk #1 succeeded at 75 (offset -1 lines).
-Hunk #2 succeeded at 153 (offset -1 lines).
-Hunk #3 succeeded at 682 (offset -48 lines).
-Hunk #4 succeeded at 696 (offset -48 lines).
-Hunk #5 succeeded at 861 (offset -48 lines).
-Hunk #6 succeeded at 1111 (offset -52 lines).
-Hunk #7 succeeded at 1188 (offset -52 lines).
-Hunk #8 succeeded at 1239 (offset -52 lines).
-patching file drivers/net/ethernet/mediatek/mtk_ppe.h
-Hunk #1 succeeded at 344 (offset -1 lines).
-Hunk #2 succeeded at 357 (offset -3 lines).
-patching file drivers/net/ethernet/mediatek/mtk_ppe_regs.h
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-pcie-05-pcie-mediatek-gen3-Add-deassert-delay-for-WIFI-HW-re.patch using plaintext: 
+patching file drivers/pci/controller/pcie-mediatek-gen3.c
 
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-3015-netfilter-add-DEV_PATH_MTK_WDMA-path-to-nft_flow_offload.patch using plaintext: 
-patching file net/netfilter/nft_flow_offload.c
-Hunk #1 succeeded at 152 with fuzz 2 (offset -26 lines).
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-pcie-06-pcie-mediatek-gen3-Add-soft-off-and-soft-on-API.patch using plaintext: 
+patching file drivers/pci/controller/pcie-mediatek-gen3.c
 
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-3017-netfilter-fix-memory-leak-issue-for-the-xt_FLOWOFFLOAD.patch using plaintext: 
-patching file net/netfilter/xt_FLOWOFFLOAD.c
-Hunk #1 succeeded at 563 (offset 43 lines).
-Hunk #2 succeeded at 759 (offset 32 lines).
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-pinctrl-01-pinctrl-mediatek-add-mt7987-pinctrl-support.patch using plaintext: 
+patching file drivers/pinctrl/mediatek/Kconfig
+patching file drivers/pinctrl/mediatek/Makefile
 
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-3019-net-ethernet-mtk_ppe-add-adaptive-PPPQ-mode.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.h
-Hunk #1 succeeded at 2002 (offset 80 lines).
-patching file drivers/net/ethernet/mediatek/mtk_ppe.c
-Hunk #1 succeeded at 695 (offset -23 lines).
-Hunk #2 succeeded at 838 (offset -23 lines).
-Hunk #3 succeeded at 856 (offset -23 lines).
-patching file drivers/net/ethernet/mediatek/mtk_ppe.h
-Hunk #1 succeeded at 377 (offset -2 lines).
-patching file drivers/net/ethernet/mediatek/mtk_ppe_debugfs.c
-patching file drivers/net/ethernet/mediatek/mtk_ppe_offload.c
-Hunk #1 succeeded at 334 (offset 2 lines).
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-spi-01-fix-calibration-message.patch using plaintext: 
+patching file drivers/mtd/nand/spi/core.c
+Hunk #1 succeeded at 1289 (offset 4 lines).
+patching file drivers/spi/spi.c
 
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-3020-flow-offload-add-mtkhnat-macvlan-support.patch using plaintext: 
-patching file drivers/net/macvlan.c
-Hunk #1 succeeded at 1177 (offset 35 lines).
-Hunk #2 succeeded at 1235 (offset 35 lines).
-patching file include/linux/netdevice.h
-Hunk #1 succeeded at 912 (offset 63 lines).
-patching file net/netfilter/xt_FLOWOFFLOAD.c
-Hunk #1 succeeded at 352 (offset 27 lines).
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-spi-mt65xx-01-fix-dual-quad-mode-of-transfer-one-op.patch using plaintext: 
+patching file drivers/spi/spi-mt65xx.c
 
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-3021-net-ethernet-mtk_ppe-add-tport_idx-for-QoS-on-MT7988.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_ppe.c
-Hunk #1 succeeded at 645 (offset -2 lines).
-patching file drivers/net/ethernet/mediatek/mtk_ppe.h
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-spi-nand-01-integrate-ONFI-and-CASN-manipulation.patch using plaintext: 
+patching file drivers/mtd/nand/raw/nand_onfi.c
+patching file drivers/mtd/nand/param.c
+patching file include/linux/mtd/param.h
+patching file drivers/mtd/nand/Makefile
 
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-3023-flow-offload-add-mxl862-switch-dsa-tag-8021q-support.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_ppe.c
-Hunk #1 succeeded at 526 (offset -12 lines).
-patching file drivers/net/ethernet/mediatek/mtk_ppe.h
-Hunk #1 succeeded at 396 (offset -5 lines).
-patching file drivers/net/ethernet/mediatek/mtk_ppe_offload.c
-Hunk #3 succeeded at 286 with fuzz 2.
-Hunk #4 succeeded at 312 (offset -2 lines).
-Hunk #5 succeeded at 327 (offset -2 lines).
-Hunk #6 succeeded at 398 (offset -2 lines).
-Hunk #7 succeeded at 584 (offset -2 lines).
-Hunk #8 succeeded at 601 (offset -2 lines).
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-spi-nand-02-Add-CASN-support.patch using plaintext: 
+patching file drivers/mtd/nand/spi/core.c
+Hunk #5 succeeded at 1101 (offset 4 lines).
+Hunk #6 succeeded at 1368 (offset 4 lines).
+Hunk #7 succeeded at 1377 (offset 4 lines).
+Hunk #8 succeeded at 1480 (offset 4 lines).
+patching file include/linux/mtd/spinand.h
+Hunk #2 succeeded at 368 (offset 1 line).
+Hunk #3 succeeded at 461 (offset 1 line).
+Hunk #4 succeeded at 534 (offset 1 line).
+Hunk #5 succeeded at 621 (offset 1 line).
+patching file include/linux/mtd/casn.h
 
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-3024-net-ethernet-mtk_ppe-support-multiple-dsa-switch-PPPQ.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_ppe_offload.c
-Hunk #1 succeeded at 328 (offset -2 lines).
-Hunk #2 succeeded at 344 (offset -2 lines).
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-spi-nand-03-Fix-CASN-page-field-spanning-issues.patch using plaintext: 
+patching file drivers/mtd/nand/spi/core.c
+Hunk #1 succeeded at 1711 (offset -218 lines).
 
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-3025-net-ethernet-mtk_eth_soc-fix-mtk_eth_offload_init-memory-leak.patch using plaintext: 
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.c
-Hunk #1 succeeded at 7058 (offset -25 lines).
-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.h
-Hunk #1 succeeded at 2043 (offset -6 lines).
-patching file drivers/net/ethernet/mediatek/mtk_ppe.c
-Hunk #1 succeeded at 1175 (offset -40 lines).
-patching file drivers/net/ethernet/mediatek/mtk_ppe_offload.c
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-spi-nor-01-fix-3B-4B-calibration.patch using plaintext: 
+patching file drivers/mtd/spi-nor/core.c
 
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-3026-nft_flow_offload-add-macvlan-support.patch using plaintext: 
-patching file net/netfilter/nft_flow_offload.c
-Hunk #1 FAILED at 212.
-1 out of 1 hunk FAILED -- saving rejects to file net/netfilter/nft_flow_offload.c.rej
-Patch failed!  Please fix /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-3026-nft_flow_offload-add-macvlan-support.patch!
-make[3]: *** [Makefile:27: /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.6.104/.prepared_16f48080eb1eb280d4037e86e59b97c0] Error 1
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-spi-nor-02-fix-en25qh256-attribute.patch using plaintext: 
+patching file drivers/mtd/spi-nor/eon.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-spi-nor-03-add-new-devices.patch using plaintext: 
+patching file drivers/mtd/spi-nor/macronix.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-tphy-01-phy-mtk-tphy-Add-PCIe-2-lane-efuse-support.patch using plaintext: 
+patching file drivers/phy/mediatek/phy-mtk-tphy.c
+Hunk #1 succeeded at 46 (offset 2 lines).
+Hunk #2 succeeded at 285 (offset 5 lines).
+Hunk #3 succeeded at 335 (offset 5 lines).
+Hunk #4 succeeded at 1138 (offset 10 lines).
+Hunk #5 succeeded at 1359 (offset 10 lines).
+Hunk #6 succeeded at 1419 (offset 10 lines).
+Hunk #7 succeeded at 1445 (offset 10 lines).
+Hunk #8 succeeded at 1609 (offset 10 lines).
+Hunk #9 succeeded at 1664 (offset 10 lines).
+Hunk #10 succeeded at 1678 (offset 10 lines).
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-tphy-02-phy-mtk-tphy-add-auto-load-valid-check-mechanism.patch using plaintext: 
+patching file drivers/phy/mediatek/phy-mtk-tphy.c
+Hunk #1 succeeded at 332 (offset 5 lines).
+Hunk #2 succeeded at 1302 (offset 10 lines).
+Hunk #3 succeeded at 1317 (offset 10 lines).
+Hunk #4 succeeded at 1344 (offset 10 lines).
+Hunk #5 succeeded at 1390 (offset 10 lines).
+Hunk #6 succeeded at 1437 (offset 10 lines).
+Hunk #7 succeeded at 1460 (offset 10 lines).
+Hunk #8 succeeded at 1488 (offset 10 lines).
+Hunk #9 succeeded at 1508 (offset 10 lines).
+Hunk #10 succeeded at 1531 (offset 10 lines).
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-tphy-03-phy-mtk-tphy-one-setting-of-TTSSC-Freq-Dev-for-all-IC-cases.patch using plaintext: 
+patching file drivers/phy/mediatek/phy-mtk-tphy.c
+Hunk #1 succeeded at 202 (offset 2 lines).
+Hunk #2 succeeded at 355 (offset 5 lines).
+Hunk #3 succeeded at 821 (offset 6 lines).
+Hunk #4 succeeded at 1191 (offset 10 lines).
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-wdt-01-add-clamp-to-set-timeout.patch using plaintext: 
+patching file drivers/watchdog/mtk_wdt.c
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-xHCI-01-change-compliance-mode-de-emphasis-default-as-g.patch using plaintext: 
+patching file drivers/usb/host/xhci-mtk.c
+patching file drivers/usb/host/xhci-mtk.h
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-xHCI-02-xhci-mtk-mt79xx-USB-2.0-USBIF-compliance-toolkit.patch using plaintext: 
+patching file drivers/usb/host/Kconfig
+patching file drivers/usb/host/Makefile
+patching file drivers/usb/host/xhci-mtk.c
+patching file drivers/usb/host/xhci-mtk.h
+
+Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-xHCI-03-usb-add-embedded-Host-feature-support.patch using plaintext: 
+patching file drivers/usb/core/hub.c
+Hunk #1 succeeded at 2519 (offset 39 lines).
+Hunk #2 succeeded at 5027 (offset 40 lines).
+patching file drivers/usb/core/otg_productlist.h
+patching file drivers/usb/host/xhci-mtk.c
+touch /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.6.104/.prepared_3772faa4a216b2842e9f6f413ec615a0
 make[3]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek'
-make[2]: *** [Makefile:12: prepare] Error 2
 make[2]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux'
-time: target/linux/prepare#5.73#6.03#7.05
-    ERROR: target/linux failed to build.
-make[1]: *** [target/Makefile:32: target/linux/prepare] Error 1
+time: target/linux/prepare#5.83#6.42#8.36
 make[1]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt'
-make: *** [/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/include/toplevel.mk:233: target/linux/prepare] Error 2
