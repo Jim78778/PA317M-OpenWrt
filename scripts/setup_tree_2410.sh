@@ -102,12 +102,23 @@ STRIP_PATCH_PY
 # ---------- 3. mac80211 patches-base ----------
 echo "===== [3/7] apply mac80211 patches-base ====="
 MAC="$MTK"/autobuild/unified/filogic/mac80211/$BR
+
+# 剥离 feed 0003 hostapd Makefile 升级补丁：它把上游 hostapd 从主干 2024-09-15
+# 5ace39b 升到 2025-05-23 4b8ac10c，配套 245 个 feed 私有补丁（0001 上游 06-19 bundle
+# + MTK 私有 MLD/PP/EPCS 扩展）与该源码基线在结构定义上整体错配——编译期报
+# bss_config 无 mld_ap、hostapd_data 无 mld/mld_link_id/eht_mld_bss_param_change、
+# hapd_interfaces 无 mld_count/mld、struct hostapd_mld 未定义、punct_bitmap 缺成员。
+# 本地核对 245 补丁：这些成员声明 hunk 不在补丁集（仅使用侧引用），源码又无可达镜像
+# 不能 dry-run 修补。回退主干官方 hostapd（5ace39b + 主干官方补丁），mt76 标准栈
+# （kmod-mt7915e + kmod-mt7981-firmware）不依赖 feed hostapd 私有扩展。
+rm -f "$MAC/patches-base/0003-hostapd-package-makefile-ucode-files.patch"
+
 for p in "$MAC"/patches-base/*.patch; do
 	if patch -p1 -N --batch --no-backup-if-mismatch < "$p" >/dev/null 2>&1; then
 		echo "ok   $(basename "$p")"
 	else
 		echo "WARN: $(basename "$p") failed"
-		find . -name '*.rej' -delete
+		find . -name "*.rej" -delete
 	fi
 done
 # 默认 wpad 改为 openssl 完整版
@@ -129,6 +140,18 @@ fi
 # ---------- 5. mac80211 files ----------
 echo "===== [5/7] copy mac80211 $BR/files ====="
 cp -avfL "$MAC"/files/. "$OWRT"/
+
+# 回退主干官方 hostapd：上面 cp 带入的 245 个 feed 私有补丁（hostapd/patches/）与上游
+# 4b8ac10c 源码结构定义整体错配，编译期缺 MLD/PP 成员（见 0003 剥离注释）。remove_list
+# 已先删掉主干 patches，这里从 clone 的 git HEAD 恢复主干 hostapd 包（Makefile/patches/
+# files），清掉 feed 覆盖的补丁与 .uc。git checkout 失败则退化为只删 feed 补丁目录，
+# 保留已剥离 0003 后的主干 Makefile。
+rm -rf package/network/services/hostapd
+if git -C "$OWRT" checkout HEAD -- package/network/services/hostapd 2>/dev/null; then
+	echo "restored trunk hostapd package from git HEAD"
+else
+	echo "WARN: git checkout hostapd failed, feed patches removed"
+fi
 
 # 若存在改动 mt7988d-rfb.dts 的补丁（6.6 树没有该 DTS 时会 No file to patch），移除
 rm -f target/linux/mediatek/patches-6.6/999-wed-06-dts-88d-option-type-2-support.patch
