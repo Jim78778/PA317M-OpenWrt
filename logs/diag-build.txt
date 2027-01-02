@@ -1,10 +1,10 @@
---- 2027-01-02T07:45:23Z df ---
-Filesystem            Size  Used Avail Use% Mounted on
-/dev/mapper/cow-root  145G   23G  122G  16% /
-/dev/mapper/cow-root  145G   23G  122G  16% /
+--- 2027-01-02T09:09:01Z df ---
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       145G   22G  123G  15% /
+/dev/root       145G   22G  123G  15% /
 --- du ---
 344K	staging_dir
-1.5G	build_dir
+56K	build_dir
 858M	dl
 16K	bin
 2.6M	tools

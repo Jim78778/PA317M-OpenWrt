@@ -1,24 +1,9 @@
 KCFG=target/linux/mediatek/filogic/config-6.6 HNAT_MODE=kmod
-== disk ==
-Filesystem            Size  Used Avail Use% Mounted on
-/dev/mapper/cow-root  145G   21G  124G  15% /
-== build_dir ==
-build_dir/target-aarch64_cortex-a53_musl
-== prepare kernel source ==
-prepare rc=0
-LINUX_DIR=build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.6.104
-== generate .config.set ==
-configure rc=2
-FATAL: .config.set missing
-make[2]: Entering directory '/builder/openwrt/scripts/config'
-make[2]: 'conf' is up to date.
-make[2]: Leaving directory '/builder/openwrt/scripts/config'
-make[1]: Entering directory '/builder/openwrt'
-make[2]: Entering directory '/builder/openwrt/target/linux'
-make[2]: *** No rule to make target 'configure'.  Stop.
-make[2]: Leaving directory '/builder/openwrt/target/linux'
-time: target/linux/configure#0.00#0.00#0.01
-    ERROR: target/linux failed to build.
-make[1]: *** [target/Makefile:32: target/linux/configure] Error 1
-make[1]: Leaving directory '/builder/openwrt'
-make: *** [/builder/openwrt/include/toplevel.mk:233: target/linux/configure] Error 2
+keep MEDIATEK_NETSYS_V3
+keep MEDIATEK_NETSYS_V2
+== key symbols in target/linux/mediatek/filogic/config-6.6 ==
+CONFIG_AIROHA_EN8801SC_PHY=y
+CONFIG_MEDIATEK_NETSYS_V2=y
+# CONFIG_MEDIATEK_NETSYS_V3 is not set
+# CONFIG_MEDIATEK_2P5GE_PHY is not set
+normalize done
