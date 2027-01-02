@@ -1,0 +1,35 @@
+=== expand diag mount_type=lvm-loop ===
+pwd=/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt builder=/builder
+Filesystem                 Size  Used Avail Use% Mounted on
+/dev/root                  145G   20G  126G  14% /
+/dev/root                  145G   20G  126G  14% /
+/dev/mapper/github-runner  132G  2.6G  130G   2% /builder
+Filesystem                  Inodes  IUsed    IFree IUse% Mounted on
+/dev/root                 18690560 229080 18461480    2% /
+/dev/root                 18690560 229080 18461480    2% /
+/dev/mapper/github-runner 69201920      3 69201917    1% /builder
+NAME              SIZE TYPE FSTYPE      MOUNTPOINT
+loop6             128G loop LVM2_member 
+└─github-runner   132G lvm  xfs         /builder
+loop7               4G loop LVM2_member 
+└─github-runner   132G lvm  xfs         /builder
+sda               150G disk             
+├─sda1          148.9G part ext4        /
+├─sda13          1023M part ext4        /boot
+├─sda14             4M part             
+└─sda15           106M part vfat        /boot/efi
+=== top-level dirs on / ===
+20G	/
+13G	/usr
+1.8G	/home
+1.4G	/opt
+830M	/etc
+628M	/var
+67M	/mnt
+13M	/root
+808K	/imagegeneration
+56K	/tmp
+16K	/lost+found
+8.0K	/snap
+4.0K	/srv
+4.0K	/media

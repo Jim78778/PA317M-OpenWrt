@@ -1,30 +1,1170 @@
---- 2027-01-02T14:48:30Z df ---
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       145G   24G  121G  17% /
-/dev/root       145G   24G  121G  17% /
+--- 2027-01-02T17:49:00Z df ---
+Filesystem                 Size  Used Avail Use% Mounted on
+/dev/root                  145G   22G  123G  15% /
+/dev/mapper/github-runner  132G  4.0G  128G   3% /builder
+--- inodes ---
+Filesystem                  Inodes  IUsed    IFree IUse% Mounted on
+/dev/root                 18690560 234436 18456124    2% /
+/dev/mapper/github-runner 69201920  39399 69162521    1% /builder
 --- free ---
                total        used        free      shared  buff/cache   available
-Mem:            15Gi       1.0Gi       9.3Gi        47Mi       5.7Gi        14Gi
+Mem:            15Gi       1.1Gi       8.0Gi        48Mi       6.9Gi        14Gi
 Swap:          2.0Gi          0B       2.0Gi
 --- du ---
-344K	staging_dir
-56K	build_dir
+256K	staging_dir
+32K	build_dir
 858M	dl
-16K	bin
-2.6M	tools
+0	bin
+2.1M	tools
 4.0K	build2410.log
---- 2027-01-02T14:48:47Z df ---
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       145G   24G  121G  17% /
-/dev/root       145G   24G  121G  17% /
+--- top-level dirs on / ---
+22G	/
+14G	/usr
+1.8G	/home
+1.5G	/mnt
+1.4G	/opt
+830M	/etc
+728M	/var
+13M	/root
+808K	/imagegeneration
+56K	/tmp
+--- 2027-01-02T17:51:01Z df ---
+Filesystem                 Size  Used Avail Use% Mounted on
+/dev/root                  145G   22G  123G  15% /
+/dev/mapper/github-runner  132G  4.1G  128G   4% /builder
+--- inodes ---
+Filesystem                  Inodes  IUsed    IFree IUse% Mounted on
+/dev/root                 18690560 234431 18456129    2% /
+/dev/mapper/github-runner 69201920  43552 69158368    1% /builder
 --- free ---
                total        used        free      shared  buff/cache   available
-Mem:            15Gi       1.1Gi       9.2Gi        47Mi       5.7Gi        14Gi
+Mem:            15Gi       1.1Gi       7.8Gi        48Mi       7.1Gi        14Gi
 Swap:          2.0Gi          0B       2.0Gi
 --- du ---
-344K	staging_dir
-56K	build_dir
+2.7M	staging_dir
+68M	build_dir
 858M	dl
-16K	bin
-2.6M	tools
+0	bin
+2.1M	tools
 8.0K	build2410.log
+--- top-level dirs on / ---
+22G	/
+14G	/usr
+1.8G	/home
+1.5G	/mnt
+1.4G	/opt
+830M	/etc
+728M	/var
+13M	/root
+808K	/imagegeneration
+56K	/tmp
+--- 2027-01-02T17:53:02Z df ---
+Filesystem                 Size  Used Avail Use% Mounted on
+/dev/root                  145G   22G  123G  16% /
+/dev/mapper/github-runner  132G  4.6G  128G   4% /builder
+--- inodes ---
+Filesystem                  Inodes  IUsed    IFree IUse% Mounted on
+/dev/root                 18690560 234433 18456127    2% /
+/dev/mapper/github-runner 69201920  86196 69115724    1% /builder
+--- free ---
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       1.3Gi       6.9Gi        49Mi       7.8Gi        14Gi
+Swap:          2.0Gi          0B       2.0Gi
+--- du ---
+112M	staging_dir
+367M	build_dir
+858M	dl
+0	bin
+2.1M	tools
+12K	build2410.log
+--- top-level dirs on / ---
+22G	/
+14G	/usr
+1.8G	/mnt
+1.8G	/home
+1.4G	/opt
+830M	/etc
+728M	/var
+13M	/root
+808K	/imagegeneration
+56K	/tmp
+--- 2027-01-02T17:55:04Z df ---
+Filesystem                 Size  Used Avail Use% Mounted on
+/dev/root                  145G   22G  123G  16% /
+/dev/mapper/github-runner  132G  4.5G  128G   4% /builder
+--- inodes ---
+Filesystem                  Inodes  IUsed    IFree IUse% Mounted on
+/dev/root                 18690560 234433 18456127    2% /
+/dev/mapper/github-runner 69201920  93034 69108886    1% /builder
+--- free ---
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       1.2Gi       6.6Gi        49Mi       8.1Gi        14Gi
+Swap:          2.0Gi          0B       2.0Gi
+--- du ---
+139M	staging_dir
+444M	build_dir
+858M	dl
+0	bin
+2.1M	tools
+12K	build2410.log
+--- top-level dirs on / ---
+22G	/
+14G	/usr
+2.0G	/mnt
+1.8G	/home
+1.4G	/opt
+830M	/etc
+728M	/var
+13M	/root
+808K	/imagegeneration
+56K	/tmp
+--- 2027-01-02T17:57:06Z df ---
+Filesystem                 Size  Used Avail Use% Mounted on
+/dev/root                  145G   23G  123G  16% /
+/dev/mapper/github-runner  132G  4.6G  128G   4% /builder
+--- inodes ---
+Filesystem                  Inodes  IUsed    IFree IUse% Mounted on
+/dev/root                 18690560 234433 18456127    2% /
+/dev/mapper/github-runner 69201920  99184 69102736    1% /builder
+--- free ---
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       1.3Gi       6.4Gi        49Mi       8.3Gi        14Gi
+Swap:          2.0Gi          0B       2.0Gi
+--- du ---
+148M	staging_dir
+537M	build_dir
+858M	dl
+0	bin
+2.1M	tools
+12K	build2410.log
+--- top-level dirs on / ---
+22G	/
+14G	/usr
+2.0G	/mnt
+1.8G	/home
+1.4G	/opt
+830M	/etc
+728M	/var
+13M	/root
+808K	/imagegeneration
+56K	/tmp
+--- 2027-01-02T17:59:07Z df ---
+Filesystem                 Size  Used Avail Use% Mounted on
+/dev/root                  145G   23G  123G  16% /
+/dev/mapper/github-runner  132G  4.8G  128G   4% /builder
+--- inodes ---
+Filesystem                  Inodes  IUsed    IFree IUse% Mounted on
+/dev/root                 18690560 234433 18456127    2% /
+/dev/mapper/github-runner 69201920 128517 69073403    1% /builder
+--- free ---
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       2.8Gi       4.5Gi        49Mi       8.7Gi        12Gi
+Swap:          2.0Gi          0B       2.0Gi
+--- du ---
+150M	staging_dir
+714M	build_dir
+858M	dl
+0	bin
+2.1M	tools
+12K	build2410.log
+--- top-level dirs on / ---
+23G	/
+14G	/usr
+2.2G	/mnt
+1.8G	/home
+1.4G	/opt
+830M	/etc
+728M	/var
+13M	/root
+808K	/imagegeneration
+56K	/tmp
+--- 2027-01-02T18:01:12Z df ---
+Filesystem                 Size  Used Avail Use% Mounted on
+/dev/root                  145G   23G  123G  16% /
+/dev/mapper/github-runner  132G  4.8G  128G   4% /builder
+--- inodes ---
+Filesystem                  Inodes  IUsed    IFree IUse% Mounted on
+/dev/root                 18690560 234435 18456125    2% /
+/dev/mapper/github-runner 69201920 131118 69070802    1% /builder
+--- free ---
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       1.3Gi       5.8Gi        49Mi       8.9Gi        14Gi
+Swap:          2.0Gi          0B       2.0Gi
+--- du ---
+152M	staging_dir
+782M	build_dir
+858M	dl
+0	bin
+2.1M	tools
+12K	build2410.log
+--- top-level dirs on / ---
+23G	/
+14G	/usr
+2.3G	/mnt
+1.8G	/home
+1.4G	/opt
+830M	/etc
+728M	/var
+13M	/root
+808K	/imagegeneration
+56K	/tmp
+--- 2027-01-02T18:03:13Z df ---
+Filesystem                 Size  Used Avail Use% Mounted on
+/dev/root                  145G   23G  122G  16% /
+/dev/mapper/github-runner  132G  4.9G  128G   4% /builder
+--- inodes ---
+Filesystem                  Inodes  IUsed    IFree IUse% Mounted on
+/dev/root                 18690560 234435 18456125    2% /
+/dev/mapper/github-runner 69201920 132470 69069450    1% /builder
+--- free ---
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       2.5Gi       4.3Gi        49Mi       9.2Gi        13Gi
+Swap:          2.0Gi          0B       2.0Gi
+--- du ---
+154M	staging_dir
+814M	build_dir
+858M	dl
+0	bin
+2.1M	tools
+12K	build2410.log
+--- top-level dirs on / ---
+23G	/
+14G	/usr
+2.3G	/mnt
+1.8G	/home
+1.4G	/opt
+830M	/etc
+728M	/var
+13M	/root
+808K	/imagegeneration
+56K	/tmp
+--- 2027-01-02T18:05:17Z df ---
+Filesystem                 Size  Used Avail Use% Mounted on
+/dev/root                  145G   23G  122G  16% /
+/dev/mapper/github-runner  132G  5.0G  128G   4% /builder
+--- inodes ---
+Filesystem                  Inodes  IUsed    IFree IUse% Mounted on
+/dev/root                 18690560 234435 18456125    2% /
+/dev/mapper/github-runner 69201920 136410 69065510    1% /builder
+--- free ---
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       2.4Gi       4.1Gi        49Mi       9.4Gi        13Gi
+Swap:          2.0Gi          0B       2.0Gi
+--- du ---
+154M	staging_dir
+922M	build_dir
+858M	dl
+0	bin
+2.1M	tools
+12K	build2410.log
+--- top-level dirs on / ---
+23G	/
+14G	/usr
+2.4G	/mnt
+1.8G	/home
+1.4G	/opt
+830M	/etc
+728M	/var
+13M	/root
+808K	/imagegeneration
+56K	/tmp
+--- 2027-01-02T18:07:21Z df ---
+Filesystem                 Size  Used Avail Use% Mounted on
+/dev/root                  145G   23G  122G  16% /
+/dev/mapper/github-runner  132G  5.0G  127G   4% /builder
+--- inodes ---
+Filesystem                  Inodes  IUsed    IFree IUse% Mounted on
+/dev/root                 18690560 234435 18456125    2% /
+/dev/mapper/github-runner 69201920 139022 69062898    1% /builder
+--- free ---
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       2.3Gi       4.1Gi        49Mi       9.6Gi        13Gi
+Swap:          2.0Gi          0B       2.0Gi
+--- du ---
+154M	staging_dir
+989M	build_dir
+858M	dl
+0	bin
+2.1M	tools
+12K	build2410.log
+--- top-level dirs on / ---
+23G	/
+14G	/usr
+2.5G	/mnt
+1.8G	/home
+1.4G	/opt
+830M	/etc
+728M	/var
+13M	/root
+808K	/imagegeneration
+56K	/tmp
+--- 2027-01-02T18:09:26Z df ---
+Filesystem                 Size  Used Avail Use% Mounted on
+/dev/root                  145G   24G  121G  17% /
+/dev/mapper/github-runner  132G  6.1G  126G   5% /builder
+--- inodes ---
+Filesystem                  Inodes  IUsed    IFree IUse% Mounted on
+/dev/root                 18690560 234435 18456125    2% /
+/dev/mapper/github-runner 69201920 226350 68975570    1% /builder
+--- free ---
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       1.7Gi       2.5Gi        49Mi        11Gi        13Gi
+Swap:          2.0Gi          0B       2.0Gi
+--- du ---
+268M	staging_dir
+2.0G	build_dir
+858M	dl
+0	bin
+2.1M	tools
+128K	build2410.log
+--- top-level dirs on / ---
+24G	/
+14G	/usr
+3.5G	/mnt
+1.8G	/home
+1.4G	/opt
+830M	/etc
+728M	/var
+13M	/root
+808K	/imagegeneration
+56K	/tmp
+--- 2027-01-02T18:11:28Z df ---
+Filesystem                 Size  Used Avail Use% Mounted on
+/dev/root                  145G   24G  121G  17% /
+/dev/mapper/github-runner  132G  6.2G  126G   5% /builder
+--- inodes ---
+Filesystem                  Inodes  IUsed    IFree IUse% Mounted on
+/dev/root                 18690560 234435 18456125    2% /
+/dev/mapper/github-runner 69201920 229201 68972719    1% /builder
+--- free ---
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       1.7Gi       2.4Gi        49Mi        11Gi        13Gi
+Swap:          2.0Gi          0B       2.0Gi
+--- du ---
+268M	staging_dir
+2.1G	build_dir
+858M	dl
+0	bin
+2.1M	tools
+1.0M	build2410.log
+--- top-level dirs on / ---
+24G	/
+14G	/usr
+3.6G	/mnt
+1.8G	/home
+1.4G	/opt
+830M	/etc
+728M	/var
+13M	/root
+808K	/imagegeneration
+56K	/tmp
+--- 2027-01-02T18:13:30Z df ---
+Filesystem                 Size  Used Avail Use% Mounted on
+/dev/root                  145G   25G  121G  17% /
+/dev/mapper/github-runner  132G  6.8G  126G   6% /builder
+--- inodes ---
+Filesystem                  Inodes  IUsed    IFree IUse% Mounted on
+/dev/root                 18690560 234435 18456125    2% /
+/dev/mapper/github-runner 69201920 266295 68935625    1% /builder
+--- free ---
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       1.9Gi       840Mi        49Mi        13Gi        13Gi
+Swap:          2.0Gi          0B       2.0Gi
+--- du ---
+312M	staging_dir
+2.7G	build_dir
+858M	dl
+0	bin
+2.1M	tools
+2.0M	build2410.log
+--- top-level dirs on / ---
+25G	/
+14G	/usr
+4.2G	/mnt
+1.8G	/home
+1.4G	/opt
+830M	/etc
+728M	/var
+13M	/root
+808K	/imagegeneration
+56K	/tmp
+--- 2027-01-02T18:15:32Z df ---
+Filesystem                 Size  Used Avail Use% Mounted on
+/dev/root                  145G   25G  120G  17% /
+/dev/mapper/github-runner  132G  6.9G  126G   6% /builder
+--- inodes ---
+Filesystem                  Inodes  IUsed    IFree IUse% Mounted on
+/dev/root                 18690560 234435 18456125    2% /
+/dev/mapper/github-runner 69201920 266998 68934922    1% /builder
+--- free ---
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       1.9Gi       647Mi        49Mi        13Gi        13Gi
+Swap:          2.0Gi          0B       2.0Gi
+--- du ---
+312M	staging_dir
+2.8G	build_dir
+858M	dl
+0	bin
+2.1M	tools
+2.0M	build2410.log
+--- top-level dirs on / ---
+25G	/
+14G	/usr
+4.3G	/mnt
+1.8G	/home
+1.4G	/opt
+830M	/etc
+728M	/var
+13M	/root
+808K	/imagegeneration
+56K	/tmp
+--- 2027-01-02T18:17:35Z df ---
+Filesystem                 Size  Used Avail Use% Mounted on
+/dev/root                  145G   25G  120G  17% /
+/dev/mapper/github-runner  132G  6.9G  126G   6% /builder
+--- inodes ---
+Filesystem                  Inodes  IUsed    IFree IUse% Mounted on
+/dev/root                 18690560 234435 18456125    2% /
+/dev/mapper/github-runner 69201920 267386 68934534    1% /builder
+--- free ---
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       1.8Gi       675Mi        49Mi        13Gi        13Gi
+Swap:          2.0Gi          0B       2.0Gi
+--- du ---
+312M	staging_dir
+2.8G	build_dir
+858M	dl
+0	bin
+2.1M	tools
+4.0M	build2410.log
+--- top-level dirs on / ---
+25G	/
+14G	/usr
+4.3G	/mnt
+1.8G	/home
+1.4G	/opt
+830M	/etc
+728M	/var
+13M	/root
+808K	/imagegeneration
+56K	/tmp
+--- 2027-01-02T18:19:37Z df ---
+Filesystem                 Size  Used Avail Use% Mounted on
+/dev/root                  145G   25G  120G  17% /
+/dev/mapper/github-runner  132G  6.9G  126G   6% /builder
+--- inodes ---
+Filesystem                  Inodes  IUsed    IFree IUse% Mounted on
+/dev/root                 18690560 234435 18456125    2% /
+/dev/mapper/github-runner 69201920 267756 68934164    1% /builder
+--- free ---
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       1.8Gi       637Mi        49Mi        13Gi        13Gi
+Swap:          2.0Gi          0B       2.0Gi
+--- du ---
+312M	staging_dir
+2.8G	build_dir
+858M	dl
+0	bin
+2.1M	tools
+4.0M	build2410.log
+--- top-level dirs on / ---
+25G	/
+14G	/usr
+4.3G	/mnt
+1.8G	/home
+1.4G	/opt
+830M	/etc
+728M	/var
+13M	/root
+808K	/imagegeneration
+56K	/tmp
+--- 2027-01-02T18:21:39Z df ---
+Filesystem                 Size  Used Avail Use% Mounted on
+/dev/root                  145G   25G  120G  17% /
+/dev/mapper/github-runner  132G  6.9G  126G   6% /builder
+--- inodes ---
+Filesystem                  Inodes  IUsed    IFree IUse% Mounted on
+/dev/root                 18690560 234435 18456125    2% /
+/dev/mapper/github-runner 69201920 268171 68933749    1% /builder
+--- free ---
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       2.1Gi       287Mi        49Mi        13Gi        13Gi
+Swap:          2.0Gi          0B       2.0Gi
+--- du ---
+324M	staging_dir
+2.9G	build_dir
+858M	dl
+0	bin
+2.1M	tools
+4.0M	build2410.log
+--- top-level dirs on / ---
+25G	/
+14G	/usr
+4.3G	/mnt
+1.8G	/home
+1.4G	/opt
+830M	/etc
+728M	/var
+13M	/root
+808K	/imagegeneration
+56K	/tmp
+--- 2027-01-02T18:23:42Z df ---
+Filesystem                 Size  Used Avail Use% Mounted on
+/dev/root                  145G   25G  120G  17% /
+/dev/mapper/github-runner  132G  7.0G  126G   6% /builder
+--- inodes ---
+Filesystem                  Inodes  IUsed    IFree IUse% Mounted on
+/dev/root                 18690560 234445 18456115    2% /
+/dev/mapper/github-runner 69201920 268520 68933400    1% /builder
+--- free ---
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       2.8Gi       291Mi        49Mi        12Gi        12Gi
+Swap:          2.0Gi        56Ki       2.0Gi
+--- du ---
+324M	staging_dir
+2.9G	build_dir
+858M	dl
+0	bin
+2.1M	tools
+4.0M	build2410.log
+--- top-level dirs on / ---
+25G	/
+14G	/usr
+4.4G	/mnt
+1.8G	/home
+1.4G	/opt
+830M	/etc
+728M	/var
+13M	/root
+808K	/imagegeneration
+56K	/tmp
+--- 2027-01-02T18:25:44Z df ---
+Filesystem                 Size  Used Avail Use% Mounted on
+/dev/root                  145G   26G  119G  18% /
+/dev/mapper/github-runner  132G  9.4G  123G   8% /builder
+--- inodes ---
+Filesystem                  Inodes  IUsed    IFree IUse% Mounted on
+/dev/root                 18690560 234435 18456125    2% /
+/dev/mapper/github-runner 69201920 368564 68833356    1% /builder
+--- free ---
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       1.6Gi       317Mi        49Mi        14Gi        13Gi
+Swap:          2.0Gi       128Ki       2.0Gi
+--- du ---
+469M	staging_dir
+4.5G	build_dir
+858M	dl
+0	bin
+2.1M	tools
+8.0M	build2410.log
+--- top-level dirs on / ---
+26G	/
+14G	/usr
+5.7G	/mnt
+1.8G	/home
+1.4G	/opt
+830M	/etc
+728M	/var
+13M	/root
+808K	/imagegeneration
+56K	/tmp
+--- 2027-01-02T18:27:48Z df ---
+Filesystem                 Size  Used Avail Use% Mounted on
+/dev/root                  145G   27G  119G  19% /
+/dev/mapper/github-runner  132G  8.8G  124G   7% /builder
+--- inodes ---
+Filesystem                  Inodes  IUsed    IFree IUse% Mounted on
+/dev/root                 18690560 234435 18456125    2% /
+/dev/mapper/github-runner 69201920 372086 68829834    1% /builder
+--- free ---
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       1.8Gi       320Mi        49Mi        13Gi        13Gi
+Swap:          2.0Gi       128Ki       2.0Gi
+--- du ---
+485M	staging_dir
+4.6G	build_dir
+858M	dl
+0	bin
+2.1M	tools
+16M	build2410.log
+--- top-level dirs on / ---
+27G	/
+14G	/usr
+6.1G	/mnt
+1.8G	/home
+1.4G	/opt
+830M	/etc
+728M	/var
+13M	/root
+808K	/imagegeneration
+56K	/tmp
+--- 2027-01-02T18:29:51Z df ---
+Filesystem                 Size  Used Avail Use% Mounted on
+/dev/root                  145G   27G  119G  19% /
+/dev/mapper/github-runner  132G  8.8G  124G   7% /builder
+--- inodes ---
+Filesystem                  Inodes  IUsed    IFree IUse% Mounted on
+/dev/root                 18690560 234435 18456125    2% /
+/dev/mapper/github-runner 69201920 372259 68829661    1% /builder
+--- free ---
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       2.4Gi       1.5Gi        49Mi        12Gi        13Gi
+Swap:          2.0Gi       128Ki       2.0Gi
+--- du ---
+485M	staging_dir
+4.7G	build_dir
+858M	dl
+0	bin
+2.1M	tools
+16M	build2410.log
+--- top-level dirs on / ---
+27G	/
+14G	/usr
+6.2G	/mnt
+1.8G	/home
+1.4G	/opt
+830M	/etc
+728M	/var
+13M	/root
+808K	/imagegeneration
+56K	/tmp
+--- 2027-01-02T18:31:54Z df ---
+Filesystem                 Size  Used Avail Use% Mounted on
+/dev/root                  145G   27G  119G  19% /
+/dev/mapper/github-runner  132G  8.8G  124G   7% /builder
+--- inodes ---
+Filesystem                  Inodes  IUsed    IFree IUse% Mounted on
+/dev/root                 18690560 234435 18456125    2% /
+/dev/mapper/github-runner 69201920 372613 68829307    1% /builder
+--- free ---
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       2.0Gi       1.8Gi        49Mi        12Gi        13Gi
+Swap:          2.0Gi       128Ki       2.0Gi
+--- du ---
+485M	staging_dir
+4.7G	build_dir
+858M	dl
+0	bin
+2.1M	tools
+16M	build2410.log
+--- top-level dirs on / ---
+27G	/
+14G	/usr
+6.2G	/mnt
+1.8G	/home
+1.4G	/opt
+830M	/etc
+728M	/var
+13M	/root
+808K	/imagegeneration
+56K	/tmp
+--- 2027-01-02T18:33:57Z df ---
+Filesystem                 Size  Used Avail Use% Mounted on
+/dev/root                  145G   27G  118G  19% /
+/dev/mapper/github-runner  132G  8.9G  124G   7% /builder
+--- inodes ---
+Filesystem                  Inodes  IUsed    IFree IUse% Mounted on
+/dev/root                 18690560 234435 18456125    2% /
+/dev/mapper/github-runner 69201920 373003 68828917    1% /builder
+--- free ---
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       1.9Gi       1.9Gi        49Mi        12Gi        13Gi
+Swap:          2.0Gi       128Ki       2.0Gi
+--- du ---
+485M	staging_dir
+4.7G	build_dir
+858M	dl
+0	bin
+2.1M	tools
+16M	build2410.log
+--- top-level dirs on / ---
+27G	/
+14G	/usr
+6.2G	/mnt
+1.8G	/home
+1.4G	/opt
+830M	/etc
+728M	/var
+13M	/root
+808K	/imagegeneration
+56K	/tmp
+--- 2027-01-02T18:36:00Z df ---
+Filesystem                 Size  Used Avail Use% Mounted on
+/dev/root                  145G   27G  118G  19% /
+/dev/mapper/github-runner  132G  8.9G  124G   7% /builder
+--- inodes ---
+Filesystem                  Inodes  IUsed    IFree IUse% Mounted on
+/dev/root                 18690560 234435 18456125    2% /
+/dev/mapper/github-runner 69201920 373344 68828576    1% /builder
+--- free ---
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       2.1Gi       1.7Gi        49Mi        12Gi        13Gi
+Swap:          2.0Gi       128Ki       2.0Gi
+--- du ---
+485M	staging_dir
+4.7G	build_dir
+858M	dl
+0	bin
+2.1M	tools
+16M	build2410.log
+--- top-level dirs on / ---
+27G	/
+14G	/usr
+6.2G	/mnt
+1.8G	/home
+1.4G	/opt
+830M	/etc
+728M	/var
+13M	/root
+808K	/imagegeneration
+56K	/tmp
+--- 2027-01-02T18:38:03Z df ---
+Filesystem                 Size  Used Avail Use% Mounted on
+/dev/root                  145G   28G  117G  20% /
+/dev/mapper/github-runner  132G   12G  121G   9% /builder
+--- inodes ---
+Filesystem                  Inodes  IUsed    IFree IUse% Mounted on
+/dev/root                 18690560 234435 18456125    2% /
+/dev/mapper/github-runner 69201920 464922 68736998    1% /builder
+--- free ---
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       1.8Gi       697Mi        49Mi        13Gi        13Gi
+Swap:          2.0Gi       128Ki       2.0Gi
+--- du ---
+603M	staging_dir
+6.5G	build_dir
+858M	dl
+0	bin
+2.1M	tools
+16M	build2410.log
+--- top-level dirs on / ---
+28G	/
+14G	/usr
+7.6G	/mnt
+1.8G	/home
+1.4G	/opt
+830M	/etc
+728M	/var
+13M	/root
+808K	/imagegeneration
+56K	/tmp
+--- 2027-01-02T18:40:05Z df ---
+Filesystem                 Size  Used Avail Use% Mounted on
+/dev/root                  145G   29G  117G  20% /
+/dev/mapper/github-runner  132G   11G  122G   9% /builder
+--- inodes ---
+Filesystem                  Inodes  IUsed    IFree IUse% Mounted on
+/dev/root                 18690560 234435 18456125    2% /
+/dev/mapper/github-runner 69201920 470364 68731556    1% /builder
+--- free ---
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       2.0Gi       360Mi        49Mi        13Gi        13Gi
+Swap:          2.0Gi       128Ki       2.0Gi
+--- du ---
+603M	staging_dir
+6.6G	build_dir
+858M	dl
+0	bin
+2.1M	tools
+16M	build2410.log
+--- top-level dirs on / ---
+29G	/
+14G	/usr
+8.1G	/mnt
+1.8G	/home
+1.4G	/opt
+830M	/etc
+728M	/var
+13M	/root
+808K	/imagegeneration
+56K	/tmp
+--- 2027-01-02T18:42:09Z df ---
+Filesystem                 Size  Used Avail Use% Mounted on
+/dev/root                  145G   29G  116G  20% /
+/dev/mapper/github-runner  132G   11G  122G   9% /builder
+--- inodes ---
+Filesystem                  Inodes  IUsed    IFree IUse% Mounted on
+/dev/root                 18690560 234435 18456125    2% /
+/dev/mapper/github-runner 69201920 471299 68730621    1% /builder
+--- free ---
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       2.0Gi       296Mi        49Mi        13Gi        13Gi
+Swap:          2.0Gi       128Ki       2.0Gi
+--- du ---
+603M	staging_dir
+6.7G	build_dir
+858M	dl
+0	bin
+2.1M	tools
+16M	build2410.log
+--- top-level dirs on / ---
+29G	/
+14G	/usr
+8.2G	/mnt
+1.8G	/home
+1.4G	/opt
+830M	/etc
+728M	/var
+13M	/root
+808K	/imagegeneration
+56K	/tmp
+--- 2027-01-02T18:44:13Z df ---
+Filesystem                 Size  Used Avail Use% Mounted on
+/dev/root                  145G   29G  116G  20% /
+/dev/mapper/github-runner  132G   11G  122G   9% /builder
+--- inodes ---
+Filesystem                  Inodes  IUsed    IFree IUse% Mounted on
+/dev/root                 18690560 234435 18456125    2% /
+/dev/mapper/github-runner 69201920 473081 68728839    1% /builder
+--- free ---
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       1.9Gi       380Mi        49Mi        13Gi        13Gi
+Swap:          2.0Gi       128Ki       2.0Gi
+--- du ---
+603M	staging_dir
+6.7G	build_dir
+858M	dl
+0	bin
+2.1M	tools
+16M	build2410.log
+--- top-level dirs on / ---
+29G	/
+14G	/usr
+8.2G	/mnt
+1.8G	/home
+1.4G	/opt
+830M	/etc
+728M	/var
+13M	/root
+808K	/imagegeneration
+56K	/tmp
+--- 2027-01-02T18:46:16Z df ---
+Filesystem                 Size  Used Avail Use% Mounted on
+/dev/root                  145G   29G  116G  20% /
+/dev/mapper/github-runner  132G   11G  121G   9% /builder
+--- inodes ---
+Filesystem                  Inodes  IUsed    IFree IUse% Mounted on
+/dev/root                 18690560 234435 18456125    2% /
+/dev/mapper/github-runner 69201920 474399 68727521    1% /builder
+--- free ---
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       2.0Gi       378Mi        49Mi        13Gi        13Gi
+Swap:          2.0Gi       128Ki       2.0Gi
+--- du ---
+603M	staging_dir
+6.8G	build_dir
+858M	dl
+0	bin
+2.1M	tools
+16M	build2410.log
+--- top-level dirs on / ---
+29G	/
+14G	/usr
+8.3G	/mnt
+1.8G	/home
+1.4G	/opt
+830M	/etc
+728M	/var
+13M	/root
+808K	/imagegeneration
+56K	/tmp
+--- 2027-01-02T18:48:20Z df ---
+Filesystem                 Size  Used Avail Use% Mounted on
+/dev/root                  145G   29G  116G  20% /
+/dev/mapper/github-runner  132G   12G  121G   9% /builder
+--- inodes ---
+Filesystem                  Inodes  IUsed    IFree IUse% Mounted on
+/dev/root                 18690560 234435 18456125    2% /
+/dev/mapper/github-runner 69201920 475914 68726006    1% /builder
+--- free ---
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       2.1Gi       272Mi        49Mi        13Gi        13Gi
+Swap:          2.0Gi       128Ki       2.0Gi
+--- du ---
+603M	staging_dir
+7.0G	build_dir
+858M	dl
+0	bin
+2.1M	tools
+16M	build2410.log
+--- top-level dirs on / ---
+29G	/
+14G	/usr
+8.4G	/mnt
+1.8G	/home
+1.4G	/opt
+830M	/etc
+728M	/var
+13M	/root
+808K	/imagegeneration
+56K	/tmp
+--- 2027-01-02T18:50:23Z df ---
+Filesystem                 Size  Used Avail Use% Mounted on
+/dev/root                  145G   30G  116G  21% /
+/dev/mapper/github-runner  132G   13G  120G  10% /builder
+--- inodes ---
+Filesystem                  Inodes  IUsed    IFree IUse% Mounted on
+/dev/root                 18690560 234435 18456125    2% /
+/dev/mapper/github-runner 69201920 518095 68683825    1% /builder
+--- free ---
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       2.0Gi       253Mi        49Mi        13Gi        13Gi
+Swap:          2.0Gi       128Ki       2.0Gi
+--- du ---
+683M	staging_dir
+7.5G	build_dir
+865M	dl
+1.4M	bin
+2.1M	tools
+16M	build2410.log
+--- top-level dirs on / ---
+30G	/
+14G	/usr
+9.0G	/mnt
+1.8G	/home
+1.4G	/opt
+830M	/etc
+728M	/var
+13M	/root
+808K	/imagegeneration
+56K	/tmp
+--- 2027-01-02T18:52:32Z df ---
+Filesystem                 Size  Used Avail Use% Mounted on
+/dev/root                  145G   30G  115G  21% /
+/dev/mapper/github-runner  132G   12G  121G  10% /builder
+--- inodes ---
+Filesystem                  Inodes  IUsed    IFree IUse% Mounted on
+/dev/root                 18690560 234435 18456125    2% /
+/dev/mapper/github-runner 69201920 530000 68671920    1% /builder
+--- free ---
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       1.8Gi       314Mi        49Mi        13Gi        13Gi
+Swap:          2.0Gi       128Ki       2.0Gi
+--- du ---
+696M	staging_dir
+7.7G	build_dir
+867M	dl
+2.1M	bin
+2.1M	tools
+16M	build2410.log
+--- top-level dirs on / ---
+30G	/
+14G	/usr
+9.2G	/mnt
+1.8G	/home
+1.4G	/opt
+830M	/etc
+728M	/var
+13M	/root
+808K	/imagegeneration
+56K	/tmp
+--- 2027-01-02T18:54:35Z df ---
+Filesystem                 Size  Used Avail Use% Mounted on
+/dev/root                  145G   31G  114G  22% /
+/dev/mapper/github-runner  132G   15G  118G  11% /builder
+--- inodes ---
+Filesystem                  Inodes  IUsed    IFree IUse% Mounted on
+/dev/root                 18690560 234435 18456125    2% /
+/dev/mapper/github-runner 69201920 549596 68652324    1% /builder
+--- free ---
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       2.0Gi       210Mi        49Mi        13Gi        13Gi
+Swap:          2.0Gi       128Ki       2.0Gi
+--- du ---
+728M	staging_dir
+9.7G	build_dir
+867M	dl
+2.9M	bin
+2.1M	tools
+32M	build2410.log
+--- top-level dirs on / ---
+32G	/
+14G	/usr
+11G	/mnt
+1.8G	/home
+1.4G	/opt
+830M	/etc
+728M	/var
+13M	/root
+808K	/imagegeneration
+56K	/tmp
+--- 2027-01-02T18:56:40Z df ---
+Filesystem                 Size  Used Avail Use% Mounted on
+/dev/root                  145G   33G  113G  23% /
+/dev/mapper/github-runner  132G   15G  118G  12% /builder
+--- inodes ---
+Filesystem                  Inodes  IUsed    IFree IUse% Mounted on
+/dev/root                 18690560 234435 18456125    2% /
+/dev/mapper/github-runner 69201920 565916 68636004    1% /builder
+--- free ---
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       1.8Gi       831Mi        49Mi        13Gi        13Gi
+Swap:          2.0Gi       128Ki       2.0Gi
+--- du ---
+741M	staging_dir
+11G	build_dir
+867M	dl
+3.7M	bin
+2.1M	tools
+32M	build2410.log
+--- top-level dirs on / ---
+32G	/
+14G	/usr
+12G	/mnt
+1.8G	/home
+1.4G	/opt
+830M	/etc
+728M	/var
+13M	/root
+808K	/imagegeneration
+56K	/tmp
+--- 2027-01-02T18:58:44Z df ---
+Filesystem                 Size  Used Avail Use% Mounted on
+/dev/root                  145G   33G  112G  23% /
+/dev/mapper/github-runner  132G   15G  118G  12% /builder
+--- inodes ---
+Filesystem                  Inodes  IUsed    IFree IUse% Mounted on
+/dev/root                 18690560 234435 18456125    2% /
+/dev/mapper/github-runner 69201920 609909 68592011    1% /builder
+--- free ---
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       1.9Gi       493Mi        49Mi        13Gi        13Gi
+Swap:          2.0Gi       128Ki       2.0Gi
+--- du ---
+758M	staging_dir
+11G	build_dir
+867M	dl
+5.5M	bin
+2.1M	tools
+32M	build2410.log
+--- top-level dirs on / ---
+33G	/
+14G	/usr
+13G	/mnt
+1.8G	/home
+1.4G	/opt
+830M	/etc
+728M	/var
+13M	/root
+808K	/imagegeneration
+56K	/tmp
+--- 2027-01-02T19:00:48Z df ---
+Filesystem                 Size  Used Avail Use% Mounted on
+/dev/root                  145G   34G  112G  23% /
+/dev/mapper/github-runner  132G   17G  116G  13% /builder
+--- inodes ---
+Filesystem                  Inodes  IUsed    IFree IUse% Mounted on
+/dev/root                 18690560 234435 18456125    2% /
+/dev/mapper/github-runner 69201920 738580 68463340    2% /builder
+--- free ---
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       1.9Gi       935Mi        49Mi        13Gi        13Gi
+Swap:          2.0Gi       128Ki       2.0Gi
+--- du ---
+785M	staging_dir
+14G	build_dir
+867M	dl
+8.0M	bin
+2.1M	tools
+32M	build2410.log
+--- top-level dirs on / ---
+34G	/
+14G	/usr
+14G	/mnt
+1.8G	/home
+1.4G	/opt
+830M	/etc
+728M	/var
+13M	/root
+808K	/imagegeneration
+56K	/tmp
+--- 2027-01-02T19:02:54Z df ---
+Filesystem                 Size  Used Avail Use% Mounted on
+/dev/root                  145G   58G   87G  40% /
+/dev/mapper/github-runner  132G   47G   86G  36% /builder
+--- inodes ---
+Filesystem                  Inodes  IUsed    IFree IUse% Mounted on
+/dev/root                 18690560 234435 18456125    2% /
+/dev/mapper/github-runner 69201920 751538 68450382    2% /builder
+--- free ---
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       1.7Gi       3.1Gi        49Mi        11Gi        13Gi
+Swap:          2.0Gi       128Ki       2.0Gi
+--- du ---
+785M	staging_dir
+52G	build_dir
+867M	dl
+8.0M	bin
+2.1M	tools
+33M	build2410.log
+--- top-level dirs on / ---
+66G	/
+46G	/mnt
+14G	/usr
+1.8G	/home
+1.4G	/opt
+830M	/etc
+728M	/var
+13M	/root
+808K	/imagegeneration
+56K	/tmp
+--- 2027-01-02T19:05:42Z df ---
+Filesystem                 Size  Used Avail Use% Mounted on
+/dev/root                  145G  103G   42G  72% /
+/dev/mapper/github-runner  132G   97G   36G  74% /builder
+--- inodes ---
+Filesystem                  Inodes  IUsed    IFree IUse% Mounted on
+/dev/root                 18690560 234435 18456125    2% /
+/dev/mapper/github-runner 69201920 781798 68420122    2% /builder
+--- free ---
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       1.9Gi       3.3Gi        49Mi        10Gi        13Gi
+Swap:          2.0Gi       128Ki       2.0Gi
+--- du ---
+785M	staging_dir
+103G	build_dir
+867M	dl
+8.0M	bin
+2.1M	tools
+24M	build2410.log
+--- top-level dirs on / ---
+109G	/
+88G	/mnt
+14G	/usr
+1.8G	/home
+1.4G	/opt
+830M	/etc
+728M	/var
+13M	/root
+808K	/imagegeneration
+56K	/tmp
+--- 2027-01-02T19:07:16Z df ---
+Filesystem                 Size  Used Avail Use% Mounted on
+/dev/root                  145G  139G  5.7G  97% /
+/dev/mapper/github-runner  132G  132G  236K 100% /builder
+--- inodes ---
+Filesystem                  Inodes  IUsed    IFree IUse% Mounted on
+/dev/root                 18690560 234435 18456125    2% /
+/dev/mapper/github-runner   782424 781798      626  100% /builder
+--- free ---
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       1.8Gi       3.0Gi        49Mi        11Gi        13Gi
+Swap:          2.0Gi       128Ki       2.0Gi
+--- du ---
+785M	staging_dir
+130G	build_dir
+867M	dl
+8.0M	bin
+2.1M	tools
+24M	build2410.log
+--- top-level dirs on / ---
+139G	/
+116G	/mnt
+14G	/usr
+1.8G	/home
+1.4G	/opt
+830M	/etc
+728M	/var
+13M	/root
+808K	/imagegeneration
+56K	/tmp
