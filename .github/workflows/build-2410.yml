@@ -275,7 +275,7 @@ jobs:
 
       - name: Build firmware
         run: |
-          set +o pipefail
+          set +e +o pipefail
           cd "$BUILDER/openwrt" || {
             echo "::error title=CD_FAIL::cannot cd $BUILDER/openwrt"
             ls -la "$BUILDER" 2>&1 | head -30
@@ -311,7 +311,7 @@ jobs:
                       install:install cp:cp patch:patch diff:diff awk:awk grep:grep egrep:egrep \
                       find:find tar:tar gzip:gzip bzip2:bzip2 unzip:unzip wget:wget which:which \
                       xargs:xargs stat:stat realpath:realpath getopt:getopt seq:seq file:file; do
-            n=${pair%%:*}; c=${pair##*:}; t=$(command -v "$c" 2>/dev/null)
+            n=${pair%%:*}; c=${pair##*:}; t=$(command -v "$c" 2>/dev/null || true)
             [ -n "$t" ] && ln -sf "$t" "staging_dir/host/bin/$n"
           done
           ln -sf "$PWD/scripts/noop.sh" staging_dir/host/bin/ldconfig 2>/dev/null
@@ -330,8 +330,8 @@ jobs:
           prereq_rc=$?
           echo "prereq_rc=$prereq_rc" >> build2410.log
           {
-            echo "-- .prereq-error:"; cat tmp/.prereq-error 2>&1
-            echo "-- host/bin after prereq:"; ls -la staging_dir/host/bin 2>&1 | head -40
+            echo "-- .prereq-error:"; cat tmp/.prereq-error 2>&1 || true
+            echo "-- host/bin after prereq:"; ls -la staging_dir/host/bin 2>&1 | head -40 || true
           } >> build2410.log 2>&1
           if [ "$prereq_rc" -ne 0 ]; then
             kill $wdpid 2>/dev/null; snap
@@ -369,7 +369,7 @@ jobs:
           grep -nE '[*]{2,} [[][^]]*[]] Error' build2410.log | tail -n 8 | cut -c1-300 | while IFS= read -r line; do
             echo "::error title=FAIL_TARGET::${line}"
           done
-          grep -nE "error:|fatal error:|undefined reference|collect2:|relocation truncated|No rule to make target|No space left|cannot find|No such file|prereq|Checking '" build2410.log | tail -n 12 | cut -c1-400 | while IFS= read -r line; do
+          grep -nE "error:|fatal error:|undefined reference|collect2:|relocation truncated|No rule to make target|No space left|cannot find|No such file|prereq|Checking ' " build2410.log | tail -n 12 | cut -c1-400 | while IFS= read -r line; do
             echo "::error title=COMPILE_ERROR::${line}"
           done
           tail -n 30 build2410.log | cut -c1-300 | while IFS= read -r line; do
