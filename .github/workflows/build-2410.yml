@@ -341,11 +341,30 @@ jobs:
             done
             exit 1
           fi
+          echo "=== stage tools/stamp-compile $(date -u +%FT%TZ) ===" >> build2410.log
+          make -j2 tools/stamp-compile V=s >> tools2410.log 2>&1
+          tools_rc=$?
+          echo "tools_rc=$tools_rc" >> build2410.log
+          if [ "$tools_rc" -ne 0 ]; then
+            kill $wdpid 2>/dev/null; snap
+            echo "::error title=TOOLS_FAIL::make tools/stamp-compile exited $tools_rc"
+            tail -n 40 tools2410.log | cut -c1-400 | while IFS= read -r line; do
+              echo "::error title=TOOLS_TAIL::${line}"
+            done
+            exit 1
+          fi
+          echo "=== stage world $(date -u +%FT%TZ) ===" >> build2410.log
           make -j2 V=s >> build2410.log 2>&1
           rc=$?
           kill $wdpid 2>/dev/null
           snap
           echo "build rc=$rc"
+          if [ "$rc" -gt 128 ]; then
+            echo "::error title=SIGNAL_KILL::make killed by signal $((rc-128))"
+            { echo "=== dmesg tail ==="; dmesg 2>/dev/null | tail -25
+              echo "=== free ==="; free -h; echo "=== df ==="; df -h / /builder
+              echo "=== ps top mem ==="; ps aux --sort=-%mem | head -10; } >> build2410.log 2>&1
+          fi
           if [ "$rc" -eq 0 ]; then exit 0; fi
           grep -nE '[*]{2,} [[][^]]*[]] Error' build2410.log | tail -n 8 | cut -c1-300 | while IFS= read -r line; do
             echo "::error title=FAIL_TARGET::${line}"
@@ -368,6 +387,9 @@ jobs:
             grep -nE -B3 -A6 'error:|fatal error:|undefined reference|collect2:|[*]{2,} [[][^]]*[]] Error|failed to build|No such file|cannot find|relocation truncated|implicit declaration|Hunk FAILED|No file to patch|unknown type name|conflicting|multiple definition|No rule to make target|No space left' "$BUILDER/openwrt/build2410.log" > logs/build-fail-2410-errors.log || true
             ls "$BUILDER/openwrt/package/network/services/hostapd/patches" 2>/dev/null > logs/hostapd-patches.list || true
             grep -nE "patches/[0-9A-Za-z_-]+[.]patch|Hunk #|FAILED|Reversed|patch does not apply|No file to patch" "$BUILDER/openwrt/build2410.log" > logs/patch-apply.log || true
+          fi
+          if [ -s "$BUILDER/openwrt/tools2410.log" ]; then
+            tail -n 2000 "$BUILDER/openwrt/tools2410.log" > logs/tools2410-fail.log
           fi
           {
             echo "=== build diag $(date -u +%FT%TZ) ==="
@@ -408,7 +430,7 @@ jobs:
             cp "$GITHUB_WORKSPACE/diag-disk.txt" logs/diag-disk.txt
           fi
           if [ -s "$GITHUB_WORKSPACE/diag-build.txt" ]; then
-            cp "$GITHUB_WORKspace/diag-build.txt" logs/diag-build.txt
+            cp "$GITHUB_WORKSPACE/diag-build.txt" logs/diag-build.txt
           fi
           if [ -s "$GITHUB_WORKSPACE/host-diag.txt" ]; then
             cp "$GITHUB_WORKSPACE/host-diag.txt" logs/host-diag.txt
@@ -456,6 +478,7 @@ jobs:
             ${{ env.BUILDER }}/openwrt/build2410.log
             ${{ env.BUILDER }}/openwrt/conf.log
             ${{ env.BUILDER }}/openwrt/prep.log
+            ${{ env.BUILDER }}/openwrt/tools2410.log
             normalize2410.log
             setup2410.log
             defconfig2410.log
