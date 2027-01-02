@@ -1,0 +1,7 @@
+make[2]: Entering directory '/builder/openwrt/scripts/config'
+make[2]: 'conf' is up to date.
+make[2]: Leaving directory '/builder/openwrt/scripts/config'
+make[1]: Entering directory '/builder/openwrt'
+make[1]: *** No rule to make target 'tools/stamp-compile'.  Stop.
+make[1]: Leaving directory '/builder/openwrt'
+make: *** [/builder/openwrt/include/toplevel.mk:233: tools/stamp-compile] Error 2

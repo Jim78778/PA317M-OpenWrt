@@ -3,3 +3,9 @@
 104-prereq_rc=0
 105:-- .prereq-error:
 106:cat: tmp/.prereq-error: No such file or directory
+107--- host/bin after prereq:
+108-total 56
+109-drwxr-xr-x 2 runner runner  4096 Jan  2 14:48 .
+110-drwxr-xr-x 7 runner runner  4096 Jan  2 14:26 ..
+111-lrwxrwxrwx 1 runner runner    12 Jan  2 14:48 awk -> /usr/bin/awk
+112-lrwxrwxrwx 1 runner runner    13 Jan  2 14:24 bash -> /usr/bin/bash
