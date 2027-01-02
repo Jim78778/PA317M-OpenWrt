@@ -1,35 +1,37 @@
 === apt-update rc=0 ===
-Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
-Hit:2 http://azure.archive.ubuntu.com/ubuntu resolute InRelease
-Get:3 http://azure.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
-Get:4 http://azure.archive.ubuntu.com/ubuntu resolute-backports InRelease [137 kB]
-Get:6 https://packages.microsoft.com/ubuntu/26.04/prod resolute InRelease [3964 B]
-Get:5 http://azure.archive.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
-Get:7 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 Packages [1095 kB]
-Get:8 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main Translation-en [239 kB]
-Get:14 https://packages.microsoft.com/ubuntu/26.04/prod resolute/main amd64 Packages [257 kB]
-Get:9 http://azure.archive.ubuntu.com/ubuntu resolute-updates/universe amd64v3 Packages [823 kB]
-Get:10 http://azure.archive.ubuntu.com/ubuntu resolute-updates/universe Translation-en [188 kB]
-Get:11 http://azure.archive.ubuntu.com/ubuntu resolute-updates/restricted amd64v3 Packages [793 kB]
-Get:12 http://azure.archive.ubuntu.com/ubuntu resolute-updates/restricted Translation-en [167 kB]
-Get:13 http://azure.archive.ubuntu.com/ubuntu resolute-updates/multiverse amd64v3 Packages [34.5 kB]
-Get:15 http://azure.archive.ubuntu.com/ubuntu resolute-security/main amd64v3 Packages [924 kB]
-Get:23 https://packages.microsoft.com/ubuntu/26.04/prod resolute/main armhf Packages [1191 B]
-Get:24 https://packages.microsoft.com/ubuntu/26.04/prod resolute/main arm64 Packages [239 kB]
-Get:16 http://azure.archive.ubuntu.com/ubuntu resolute-security/main Translation-en [198 kB]
-Get:17 http://azure.archive.ubuntu.com/ubuntu resolute-security/universe amd64v3 Packages [631 kB]
-Get:18 http://azure.archive.ubuntu.com/ubuntu resolute-security/universe Translation-en [129 kB]
-Get:19 http://azure.archive.ubuntu.com/ubuntu resolute-security/restricted amd64v3 Packages [754 kB]
-Get:20 http://azure.archive.ubuntu.com/ubuntu resolute-security/restricted Translation-en [159 kB]
-Get:21 http://azure.archive.ubuntu.com/ubuntu resolute-security/multiverse amd64v3 Packages [33.9 kB]
-Get:22 http://azure.archive.ubuntu.com/ubuntu resolute-security/multiverse Translation-en [6368 B]
-Fetched 7086 kB in 1s (12.5 MB/s)
+Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [152 B]
+Hit:2 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute InRelease
+Get:3 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+Get:4 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-backports InRelease [137 kB]
+Get:5 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+Get:6 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 Packages [1095 kB]
+Get:22 https://packages.microsoft.com/ubuntu/26.04/prod resolute InRelease [3964 B]
+Get:7 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-updates/main Translation-en [239 kB]
+Get:8 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-updates/universe amd64v3 Packages [823 kB]
+Get:9 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-updates/universe Translation-en [188 kB]
+Get:10 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-updates/restricted amd64v3 Packages [793 kB]
+Get:11 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-updates/restricted Translation-en [167 kB]
+Get:23 https://packages.microsoft.com/ubuntu/26.04/prod resolute/main arm64 Packages [239 kB]
+Get:12 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-updates/multiverse amd64v3 Packages [34.5 kB]
+Get:13 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-updates/multiverse Translation-en [6780 B]
+Get:14 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-security/main amd64v3 Packages [924 kB]
+Get:15 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-security/main Translation-en [198 kB]
+Get:16 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-security/universe amd64v3 Packages [631 kB]
+Get:17 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-security/universe Translation-en [129 kB]
+Get:18 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-security/restricted amd64v3 Packages [754 kB]
+Get:19 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-security/restricted Translation-en [159 kB]
+Get:20 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-security/multiverse amd64v3 Packages [33.9 kB]
+Get:21 http://us-west-2.ec2.archive.ubuntu.com/ubuntu resolute-security/multiverse Translation-en [6368 B]
+Get:24 https://packages.microsoft.com/ubuntu/26.04/prod resolute/main armhf Packages [1191 B]
+Get:25 https://packages.microsoft.com/ubuntu/26.04/prod resolute/main amd64 Packages [257 kB]
+Fetched 7093 kB in 1s (13.9 MB/s)
 Reading package lists...
 === apt-install rc=0 ===
 Setting up libc6-x32 (2.43-2ubuntu2.9) ...
 Setting up libpfm4:amd64 (4.13.0+git106-g3e4031b-1ubuntu0.1) ...
 Setting up llvm-21-tools (1:21.1.8-6ubuntu1) ...
 Setting up llvm-21-runtime (1:21.1.8-6ubuntu1) ...
+Setting up patch (2.8-2ubuntu0.26.04.2) ...
 Setting up libelf-dev:amd64 (0.194-4) ...
 Setting up llvm-21-linker-tools (1:21.1.8-6ubuntu1) ...
 Setting up libx32gomp1 (16-20260322-1ubuntu1.1) ...
@@ -87,7 +89,7 @@ Failed to get properties: Transport endpoint is not connected
 Running kernel seems to be up-to-date.
 
 Restarting services...
- systemctl restart chrony.service containerd.service cron.service hv-kvp-daemon.service multipathd.service packagekit.service polkit.service rsyslog.service ssh.service systemd-journald.service systemd-networkd.service systemd-resolved.service udisks2.service
+ systemctl restart acpid.service chrony.service containerd.service cron.service irqbalance.service multipathd.service packagekit.service polkit.service rsyslog.service snapd.service ssh.service systemd-journald.service systemd-networkd.service systemd-resolved.service udisks2.service
 
 Service restarts being deferred:
  systemctl restart ModemManager.service
@@ -98,12 +100,11 @@ Service restarts being deferred:
  systemctl restart networkd-dispatcher.service
  systemctl restart serial-getty@ttyS0.service
  systemctl restart systemd-logind.service
- systemctl restart walinuxagent.service
 
 No containers need to be restarted.
 
 User sessions running outdated binaries:
- runner @ user manager: (sd-pam)[1399]
+ runner @ user manager: (sd-pam)[1480]
 
 No VM guests are running outdated hypervisor (qemu) binaries on this host.
 === PATH ===
@@ -221,46 +222,46 @@ grep_grep_rc=0
 lrwxrwxrwx 1 root root 34 Mar 30  2026 /usr/bin/install -> ../lib/cargo/bin/coreutils/install
 install (uutils coreutils) 0.10.0
 === uutils cargo coreutils dir ===
-total 1326640
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 [
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 arch
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 b2sum
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 b3sum
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 base32
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 base64
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 basename
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 basenc
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 cat
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 chcon
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 chgrp
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 chmod
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 chown
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 chroot
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 cksum
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 comm
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 cp
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 csplit
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 cut
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 date
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 dd
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 df
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 dir
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 dircolors
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 dirname
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 du
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 echo
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 env
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 expand
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 expr
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 factor
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 false
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 fmt
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 fold
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 groups
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 hashsum
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 head
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 hostid
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 id
+total 1326180
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 [
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 arch
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 b2sum
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 b3sum
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 base32
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 base64
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 basename
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 basenc
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 cat
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 chcon
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 chgrp
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 chmod
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 chown
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 chroot
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 cksum
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 comm
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 cp
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 csplit
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 cut
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 date
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 dd
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 df
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 dir
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 dircolors
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 dirname
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 du
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 echo
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 env
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 expand
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 expr
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 factor
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 false
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 fmt
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 fold
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 groups
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 hashsum
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 head
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 hostid
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 id
 drwxr-xr-x 3 root root 4096 Apr 16  2026 /usr/lib/cargo
 === dpkg coreutils /usr/bin entries ===
 === headers ===

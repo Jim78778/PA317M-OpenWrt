@@ -1,256 +1,345 @@
-yes
-checking for struct dirent.d_reclen... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c init2.c -o init2.o
-yes
-checking for struct stat.st_atim... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o init3.lo init3.c
-libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c init3.c -o init3.o
-yes
-checking for ssize_t... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o inp_str.lo inp_str.c
-yes
-checking for /builder/openwrt/staging_dir/host/bin/gcc options needed to detect all undeclared functions... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c inp_str.c -o inp_str.o
-none needed
-checking whether llseek is declared... no
-checking whether lseek64 is declared... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o log.lo log.c
-yes
-checking whether fsmap_sizeof is declared... yes
-libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c log.c -o log.o
-checking for special C compiler options needed for large files... no
-checking for _FILE_OFFSET_BITS value needed for large files... no
-checking size of short... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o log10.lo log10.c
-2
-checking size of int... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c log10.c -o log10.o
-4
-checking size of long... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o mem.lo mem.c
 8
-checking size of long long... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c mem.c -o mem.o
-/usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o mul_2si.lo mul_2si.c
+checking size of off_t... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o fr_sub.lo fr_sub.c
 8
-checking size of off_t... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c mul_2si.c -o mul_2si.o
-/usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o mul_2ui.lo mul_2ui.c
+checking size of time_t... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c fr_sub.c -o fr_sub.o
+/usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o get_prec2.lo get_prec2.c
 8
-checking size of time_t... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c mul_2ui.c -o mul_2ui.o
-/usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o mul.lo mul.c
-8
-checking whether byte ordering is bigendian... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c mul.c -o mul.o
+checking whether byte ordering is bigendian... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c get_prec2.c -o get_prec2.o
+/usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o get_prec.lo get_prec.c
 no
+libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c get_prec.c -o get_prec.o
 checking for __uNN types... using <asm/types.h>
+/usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o get_version.lo get_version.c
 checking for inttypes.h... (cached) yes
-checking for intptr_t... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o mul_fr.lo mul_fr.c
+checking for intptr_t... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c get_version.c -o get_version.o
+/usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o get_x.lo get_x.c
+libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c get_x.c -o get_x.o
 yes
-checking whether struct stat has a st_flags field... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c mul_fr.c -o mul_fr.o
+checking whether struct stat has a st_flags field... no
+checking for struct sockaddr.sa_len... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o imag.lo imag.c
 no
-checking for struct sockaddr.sa_len... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o mul_i.lo mul_i.c
+checking for __secure_getenv... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c imag.c -o imag.o
 no
-checking for __secure_getenv... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c mul_i.c -o mul_i.o
+checking for add_key... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o init2.lo init2.c
+libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c init2.c -o init2.o
 no
-checking for add_key... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o mul_si.lo mul_si.c
-libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c mul_si.c -o mul_si.o
-no
-checking for backtrace... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o mul_ui.lo mul_ui.c
+checking for backtrace... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o init3.lo init3.c
 yes
-checking for chflags... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c mul_ui.c -o mul_ui.o
-no
+checking for chflags... no
 checking for dlopen... (cached) yes
-checking for fadvise64... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o neg.lo neg.c
+checking for fadvise64... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c init3.c -o init3.o
+/usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o inp_str.lo inp_str.c
 no
-checking for fallocate... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c neg.c -o neg.o
+checking for fallocate... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c inp_str.c -o inp_str.o
 yes
-checking for fallocate64... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o norm.lo norm.c
+checking for fallocate64... yes
+checking for fchown... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o log.lo log.c
 yes
-checking for fchown... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c norm.c -o norm.o
+checking for fcntl... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c log.c -o log.o
 yes
-checking for fcntl... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o out_str.lo out_str.c
+checking for fdatasync... yes
+checking for fstat64... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o log10.lo log10.c
 yes
-checking for fdatasync... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c out_str.c -o out_str.o
-yes
-checking for fstat64... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o pow.lo pow.c
-yes
-checking for fsync... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c pow.c -o pow.o
+checking for fsync... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c log10.c -o log10.o
 yes
 checking for ftruncate64... yes
-checking for futimes... yes
-checking for getcwd... yes
-checking for getdtablesize... yes
-checking for getentropy... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o pow_fr.lo pow_fr.c
+checking for futimes... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o mem.lo mem.c
 yes
-checking for gethostname... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c pow_fr.c -o pow_fr.o
+checking for getcwd... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c mem.c -o mem.o
 yes
-checking for getmntinfo... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o pow_ld.lo pow_ld.c
+checking for getdtablesize... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o mul_2si.lo mul_2si.c
+yes
+checking for getentropy... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c mul_2si.c -o mul_2si.o
+yes
+checking for gethostname... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o mul_2ui.lo mul_2ui.c
+libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c mul_2ui.c -o mul_2ui.o
+yes
+checking for getmntinfo... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o mul.lo mul.c
 no
-checking for getpwuid_r... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c pow_ld.c -o pow_ld.o
+checking for getpwuid_r... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c mul.c -o mul.o
 yes
-checking for getrandom... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o pow_d.lo pow_d.c
-yes
-checking for getrlimit... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c pow_d.c -o pow_d.o
-yes
-checking for getrusage... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o pow_si.lo pow_si.c
-libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c pow_si.c -o pow_si.o
-yes
-checking for jrand48... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o pow_ui.lo pow_ui.c
-yes
-checking for keyctl... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c pow_ui.c -o pow_ui.o
+checking for getrandom... yes
+checking for getrlimit... yes
+checking for getrusage... yes
+checking for jrand48... yes
+checking for keyctl... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o mul_fr.lo mul_fr.c
 no
-checking for llistxattr... yes
-checking for llseek... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o pow_z.lo pow_z.c
-libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c pow_z.c -o pow_z.o
+checking for llistxattr... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c mul_fr.c -o mul_fr.o
+yes
+checking for llseek... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o mul_i.lo mul_i.c
+libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c mul_i.c -o mul_i.o
 no
-checking for lseek64... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o proj.lo proj.c
+checking for lseek64... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o mul_si.lo mul_si.c
 yes
-checking for mallinfo... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c proj.c -o proj.o
+checking for mallinfo... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c mul_si.c -o mul_si.o
 yes
-checking for mallinfo2... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o real.lo real.c
+checking for mallinfo2... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o mul_ui.lo mul_ui.c
 yes
-checking for mbstowcs... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c real.c -o real.o
+checking for mbstowcs... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c mul_ui.c -o mul_ui.o
 yes
-checking for memalign... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o rootofunity.lo rootofunity.c
+checking for memalign... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o neg.lo neg.c
 yes
-checking for mempcpy... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c rootofunity.c -o rootofunity.o
+checking for mempcpy... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c neg.c -o neg.o
 yes
-checking for mmap... yes
-checking for msync... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o urandom.lo urandom.c
+checking for mmap... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o norm.lo norm.c
+libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c norm.c -o norm.o
 yes
-checking for nanosleep... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c urandom.c -o urandom.o
-/usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o set.lo set.c
+checking for msync... yes
+checking for nanosleep... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o out_str.lo out_str.c
 yes
-checking for open64... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c set.c -o set.o
+checking for open64... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c out_str.c -o out_str.o
 yes
-checking for pathconf... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o set_prec.lo set_prec.c
+checking for pathconf... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o pow.lo pow.c
 yes
-checking for posix_fadvise... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c set_prec.c -o set_prec.o
+checking for posix_fadvise... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c pow.c -o pow.o
 yes
-checking for posix_fadvise64... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o set_str.lo set_str.c
-yes
-checking for posix_memalign... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c set_str.c -o set_str.o
-/usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o set_x.lo set_x.c
-yes
-checking for prctl... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c set_x.c -o set_x.o
-yes
+checking for posix_fadvise64... yes
+checking for posix_memalign... yes
+checking for prctl... yes
 checking for pread... yes
-checking for pwrite... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o set_x_x.lo set_x_x.c
+checking for pwrite... yes
+checking for pread64... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o pow_fr.lo pow_fr.c
 yes
-checking for pread64... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c set_x_x.c -o set_x_x.o
+checking for pwrite64... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c pow_fr.c -o pow_fr.o
 yes
-checking for pwrite64... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o sin.lo sin.c
+checking for qsort_r... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o pow_ld.lo pow_ld.c
+libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c pow_ld.c -o pow_ld.o
 yes
-checking for qsort_r... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c sin.c -o sin.o
+checking for secure_getenv... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o pow_d.lo pow_d.c
 yes
-checking for secure_getenv... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o sin_cos.lo sin_cos.c
+checking for setmntent... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c pow_d.c -o pow_d.o
 yes
-checking for setmntent... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c sin_cos.c -o sin_cos.o
+checking for setresgid... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o pow_si.lo pow_si.c
 yes
-checking for setresgid... yes
-checking for setresuid... yes
-checking for snprintf... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o sinh.lo sinh.c
+checking for setresuid... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c pow_si.c -o pow_si.o
 yes
-checking for srandom... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c sinh.c -o sinh.o
+checking for snprintf... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o pow_ui.lo pow_ui.c
+libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c pow_ui.c -o pow_ui.o
 yes
-checking for stpcpy... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o sqr.lo sqr.c
+checking for srandom... yes
+checking for stpcpy... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o pow_z.lo pow_z.c
 yes
-checking for strcasecmp... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c sqr.c -o sqr.o
+checking for strcasecmp... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c pow_z.c -o pow_z.o
 yes
-checking for strdup... yes
-checking for strnlen... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o sqrt.lo sqrt.c
+checking for strdup... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o proj.lo proj.c
 yes
-checking for strptime... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c sqrt.c -o sqrt.o
+checking for strnlen... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c proj.c -o proj.o
 yes
-checking for strtoull... yes
-checking for sync_file_range... yes
-checking for sysconf... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o strtoc.lo strtoc.c
-libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c strtoc.c -o strtoc.o
+checking for strptime... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o real.lo real.c
 yes
+checking for strtoull... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c real.c -o real.o
+/usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o rootofunity.lo rootofunity.c
+yes
+checking for sync_file_range... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c rootofunity.c -o rootofunity.o
+yes
+checking for sysconf... yes
 checking for usleep... yes
-checking for utime... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o sub.lo sub.c
+checking for utime... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o urandom.lo urandom.c
 yes
-checking for utimes... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c sub.c -o sub.o
+libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c urandom.c -o urandom.o
+checking for utimes... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o set.lo set.c
 yes
-checking for valloc... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o sub_fr.lo sub_fr.c
-libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c sub_fr.c -o sub_fr.o
+checking for valloc... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c set.c -o set.o
 yes
-checking for socket in -lsocket... no
-checking for magic_file in -lmagic... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o sub_ui.lo sub_ui.c
-libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c sub_ui.c -o sub_ui.o
+checking for socket in -lsocket... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o set_prec.lo set_prec.c
+no
+checking for magic_file in -lmagic... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c set_prec.c -o set_prec.o
 no
 Try testing for libarchive support (with dlopen) by default
-checking for archive_read_new in -larchive... no
-checking for clock_gettime in -lrt... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o sum.lo sum.c
-libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c sum.c -o sum.o
+checking for archive_read_new in -larchive... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o set_str.lo set_str.c
+no
+checking for clock_gettime in -lrt... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c set_str.c -o set_str.o
 yes
 Disabling fuse2fs
 checking for optreset... no
 GL_THREADS_API:
-checking for sem_init... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o swap.lo swap.c
+checking for sem_init... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o set_x.lo set_x.c
+libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c set_x.c -o set_x.o
 yes
-checking whether qsort_r is GNU version... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c swap.c -o swap.o
-yes
+checking whether qsort_r is GNU version... yes
 checking whether qsort_r is BSD version... no
 checking for unified diff option... -u
-checking for mount 'nosuid' option... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o tan.lo tan.c
+checking for mount 'nosuid' option... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o set_x_x.lo set_x_x.c
 yes
-checking for mount 'nodev' option... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c tan.c -o tan.o
+checking for mount 'nodev' option... libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c set_x_x.c -o set_x_x.o
 yes
 Setting root_sbindir to /builder/openwrt/staging_dir/host/bin
 Setting root_sysconfdir to /builder/openwrt/staging_dir/host/etc
-checking whether we can link with -static... yes
+checking whether we can link with -static... /usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o sin.lo sin.c
+libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c sin.c -o sin.o
+/usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o sin_cos.lo sin_cos.c
+yes
 checking for udev... no
 checking for udev rules dir... no
 checking for systemd... no
+libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c sin_cos.c -o sin_cos.o
 checking for systemd system unit dir... no
-/usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o tanh.lo tanh.c
-libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c tanh.c -o tanh.o
-/usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o uceil_log2.lo uceil_log2.c
-libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c uceil_log2.c -o uceil_log2.o
 configure: creating ./config.status
-/usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o ui_div.lo ui_div.c
-libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c ui_div.c -o ui_div.o
-/usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o ui_ui_sub.lo ui_ui_sub.c
-libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c ui_ui_sub.c -o ui_ui_sub.o
+/usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o sinh.lo sinh.c
+libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c sinh.c -o sinh.o
+/usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o sqr.lo sqr.c
+libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c sqr.c -o sqr.o
 config.status: creating MCONFIG
-/usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o radius.lo radius.c
 config.status: creating Makefile
 config.status: creating util/Makefile
-libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c radius.c -o radius.o
 config.status: creating util/subst.conf
 config.status: creating util/gen-tarball
 config.status: creating util/install-symlink
 config.status: creating lib/et/Makefile
+/usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o sqrt.lo sqrt.c
 config.status: creating lib/ss/Makefile
 config.status: creating lib/e2p/Makefile
+libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c sqrt.c -o sqrt.o
 config.status: creating lib/ext2fs/Makefile
 config.status: creating lib/ext2fs/ext2_types.h
 config.status: creating lib/blkid/Makefile
 config.status: creating lib/blkid/blkid.pc
 config.status: creating lib/blkid/blkid_types.h
 config.status: creating lib/support/Makefile
-/usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o balls.lo balls.c
 config.status: creating lib/ss/ss.pc
 config.status: creating lib/et/com_err.pc
-libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c balls.c -o balls.o
+/usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o strtoc.lo strtoc.c
 config.status: creating lib/e2p/e2p.pc
+libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c strtoc.c -o strtoc.o
 config.status: creating lib/ext2fs/ext2fs.pc
 config.status: creating misc/Makefile
 config.status: creating ext2ed/Makefile
 config.status: creating e2fsck/Makefile
+/usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o sub.lo sub.c
 config.status: creating debugfs/Makefile
-/usr/bin/env bash ../libtool  --tag=CC   --mode=link /builder/openwrt/staging_dir/host/bin/gcc  -O2 -I/builder/openwrt/staging_dir/host/include   -version-info 6:1:3 -L/builder/openwrt/staging_dir/host/lib -L/builder/openwrt/staging_dir/host/lib -L/builder/openwrt/staging_dir/host/lib  -o libmpc.la -rpath /builder/openwrt/staging_dir/host/lib abs.lo acos.lo acosh.lo add.lo add_fr.lo add_si.lo add_ui.lo agm.lo arg.lo asin.lo asinh.lo atan.lo atanh.lo clear.lo cmp.lo cmp_abs.lo cmp_si_si.lo conj.lo cos.lo cosh.lo div_2si.lo div_2ui.lo div.lo div_fr.lo div_ui.lo dot.lo eta.lo exp.lo fma.lo fr_div.lo fr_sub.lo get_prec2.lo get_prec.lo get_version.lo get_x.lo imag.lo init2.lo init3.lo inp_str.lo log.lo log10.lo mem.lo mul_2si.lo mul_2ui.lo mul.lo mul_fr.lo mul_i.lo mul_si.lo mul_ui.lo neg.lo norm.lo out_str.lo pow.lo pow_fr.lo pow_ld.lo pow_d.lo pow_si.lo pow_ui.lo pow_z.lo proj.lo real.lo rootofunity.lo urandom.lo set.lo set_prec.lo set_str.lo set_x.lo set_x_x.lo sin.lo sin_cos.lo sinh.lo sqr.lo sqrt.lo strtoc.lo sub.lo sub_fr.lo sub_ui.lo sum.lo swap.lo tan.lo tanh.lo uceil_log2.lo ui_div.lo ui_ui_sub.lo radius.lo balls.lo  -lmpfr -lgmp -lm -lm 
 config.status: creating tests/Makefile
+libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c sub.c -o sub.o
 config.status: creating tests/progs/Makefile
 config.status: creating tests/fuzz/Makefile
+/usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o sub_fr.lo sub_fr.c
 config.status: creating resize/Makefile
+libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c sub_fr.c -o sub_fr.o
 config.status: creating po/Makefile.in
 config.status: creating scrub/Makefile
 config.status: creating lib/config.h
-libtool: link: ar cr .libs/libmpc.a  abs.o acos.o acosh.o add.o add_fr.o add_si.o add_ui.o agm.o arg.o asin.o asinh.o atan.o atanh.o clear.o cmp.o cmp_abs.o cmp_si_si.o conj.o cos.o cosh.o div_2si.o div_2ui.o div.o div_fr.o div_ui.o dot.o eta.o exp.o fma.o fr_div.o fr_sub.o get_prec2.o get_prec.o get_version.o get_x.o imag.o init2.o init3.o inp_str.o log.o log10.o mem.o mul_2si.o mul_2ui.o mul.o mul_fr.o mul_i.o mul_si.o mul_ui.o neg.o norm.o out_str.o pow.o pow_fr.o pow_ld.o pow_d.o pow_si.o pow_ui.o pow_z.o proj.o real.o rootofunity.o urandom.o set.o set_prec.o set_str.o set_x.o set_x_x.o sin.o sin_cos.o sinh.o sqr.o sqrt.o strtoc.o sub.o sub_fr.o sub_ui.o sum.o swap.o tan.o tanh.o uceil_log2.o ui_div.o ui_ui_sub.o radius.o balls.o
+/usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o sub_ui.lo sub_ui.c
 config.status: executing po-directories commands
 config.status: creating po/POTFILES
 config.status: creating po/Makefile
+libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c sub_ui.c -o sub_ui.o
 configure: WARNING: unrecognized options: --disable-dependency-tracking, --enable-threads
-libtool: link: ranlib .libs/libmpc.a
+/usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o sum.lo sum.c
 touch /builder/openwrt/build_dir/host/e2fsprogs-1.47.2/.configured
-CFLAGS="-O2 -I/builder/openwrt/staging_dir/host/include  -DPIC -fPIC" CPPFLAGS="-I/builder/openwrt/staging_dir/host/include " CXXFLAGS="-O2 -I/builder/openwrt/staging_dir/host/include " LDFLAGS="-L/builder/openwrt/staging_dir/host/lib " make --jobserver-auth=fifo:/builder/tmp/GMfifo70208  -C /builder/openwrt/build_dir/host/e2fsprogs-1.47.2/.  
+CFLAGS="-O2 -I/builder/openwrt/staging_dir/host/include  -DPIC -fPIC" CPPFLAGS="-I/builder/openwrt/staging_dir/host/include " CXXFLAGS="-O2 -I/builder/openwrt/staging_dir/host/include " LDFLAGS="-L/builder/openwrt/staging_dir/host/lib " make --jobserver-auth=fifo:/builder/tmp/GMfifo70124  -C /builder/openwrt/build_dir/host/e2fsprogs-1.47.2/.  
 make[3]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
 cd ./util ; make subst
 make[4]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/util'
 	CREATE dirpaths.h
 	CC subst.c
+libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c sum.c -o sum.o
+/usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o swap.lo swap.c
+libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c swap.c -o swap.o
+/usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o tan.lo tan.c
+	LD subst
+libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c tan.c -o tan.o
+make[4]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/util'
+make[4]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
+make[4]: 'util/subst.conf' is up to date.
+make[4]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
+make[4]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
+make[4]: 'lib/config.h' is up to date.
+make[4]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
+make[4]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
+	SUBST lib/dirpaths.h
+make[4]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
+make[4]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
+cd .; CONFIG_FILES=./lib/ext2fs/ext2_types.h ./config.status
+config.status: creating ./lib/ext2fs/ext2_types.h
+config.status: creating lib/config.h
+config.status: lib/config.h is unchanged
+config.status: executing po-directories commands
+make[4]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
+make[4]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
+cd .; CONFIG_FILES=./lib/blkid/blkid_types.h ./config.status
+/usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o tanh.lo tanh.c
+libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c tanh.c -o tanh.o
+config.status: creating ./lib/blkid/blkid_types.h
+/usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o uceil_log2.lo uceil_log2.c
+config.status: creating lib/config.h
+config.status: lib/config.h is unchanged
+config.status: executing po-directories commands
+make[4]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
+make[4]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
+cd .; CONFIG_FILES=./lib/uuid/uuid_types.h ./config.status
+libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c uceil_log2.c -o uceil_log2.o
+/usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o ui_div.lo ui_div.c
+config.status: creating ./lib/uuid/uuid_types.h
+libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c ui_div.c -o ui_div.o
+config.status: creating lib/config.h
+config.status: lib/config.h is unchanged
+config.status: executing po-directories commands
+make[4]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
+make[4]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/lib/et'
+	SUBST compile_et
+make[4]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/lib/et'
+/usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o ui_ui_sub.lo ui_ui_sub.c
+make[4]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/lib/ext2fs'
+	SUBST ext2_err.et
+	COMPILE_ET ext2_err.et
+make[4]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/lib/ext2fs'
+make[4]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/lib/support'
+	COMPILE_ET prof_err.et
+libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c ui_ui_sub.c -o ui_ui_sub.o
+make[4]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/lib/support'
+make libs
+make[4]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
+make[5]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
+make[5]: 'util/subst.conf' is up to date.
+make[5]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
+make[5]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
+make[5]: 'lib/config.h' is up to date.
+make[5]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
+make[5]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
+make[5]: 'lib/dirpaths.h' is up to date.
+make[5]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
+/usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o radius.lo radius.c
+make[5]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
+make[5]: 'lib/ext2fs/ext2_types.h' is up to date.
+make[5]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
+make[5]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
+make[5]: 'lib/blkid/blkid_types.h' is up to date.
+make[5]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
+make[5]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
+make[5]: 'lib/uuid/uuid_types.h' is up to date.
+make[5]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
+make[5]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/lib/et'
+make[5]: 'compile_et' is up to date.
+make[5]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/lib/et'
+make[5]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/lib/ext2fs'
+make[5]: 'ext2_err.h' is up to date.
+make[5]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/lib/ext2fs'
+make[5]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/lib/support'
+make[5]: 'prof_err.h' is up to date.
+make[5]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/lib/support'
+making all in lib/et
+make[5]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/lib/et'
+libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c radius.c -o radius.o
+	CC error_message.c
+	CC et_name.c
+	CC init_et.c
+	CC com_err.c
+	CC com_right.c
+/usr/bin/env bash ../libtool  --tag=CC   --mode=compile /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I..   -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include   -O2 -I/builder/openwrt/staging_dir/host/include  -c -o balls.lo balls.c
+	GEN_LIB libcom_err.a
+libtool: compile:  /builder/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I.. -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -I/builder/openwrt/staging_dir/host/include -O2 -I/builder/openwrt/staging_dir/host/include -c balls.c -o balls.o
+make[5]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/lib/et'
+making all in lib/ss
+make[5]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/lib/ss'
+	SUBST mk_cmds
+	COMPILE_ET ss_err.et
+	MK_CMDS std_rqs.c
+	CC invocation.c
+/usr/bin/env bash ../libtool  --tag=CC   --mode=link /builder/openwrt/staging_dir/host/bin/gcc  -O2 -I/builder/openwrt/staging_dir/host/include   -version-info 6:1:3 -L/builder/openwrt/staging_dir/host/lib -L/builder/openwrt/staging_dir/host/lib -L/builder/openwrt/staging_dir/host/lib  -o libmpc.la -rpath /builder/openwrt/staging_dir/host/lib abs.lo acos.lo acosh.lo add.lo add_fr.lo add_si.lo add_ui.lo agm.lo arg.lo asin.lo asinh.lo atan.lo atanh.lo clear.lo cmp.lo cmp_abs.lo cmp_si_si.lo conj.lo cos.lo cosh.lo div_2si.lo div_2ui.lo div.lo div_fr.lo div_ui.lo dot.lo eta.lo exp.lo fma.lo fr_div.lo fr_sub.lo get_prec2.lo get_prec.lo get_version.lo get_x.lo imag.lo init2.lo init3.lo inp_str.lo log.lo log10.lo mem.lo mul_2si.lo mul_2ui.lo mul.lo mul_fr.lo mul_i.lo mul_si.lo mul_ui.lo neg.lo norm.lo out_str.lo pow.lo pow_fr.lo pow_ld.lo pow_d.lo pow_si.lo pow_ui.lo pow_z.lo proj.lo real.lo rootofunity.lo urandom.lo set.lo set_prec.lo set_str.lo set_x.lo set_x_x.lo sin.lo sin_cos.lo sinh.lo sqr.lo sqrt.lo strtoc.lo sub.lo sub_fr.lo sub_ui.lo sum.lo swap.lo tan.lo tanh.lo uceil_log2.lo ui_div.lo ui_ui_sub.lo radius.lo balls.lo  -lmpfr -lgmp -lm -lm 
+	CC help.c
+	CC execute_cmd.c
+libtool: link: ar cr .libs/libmpc.a  abs.o acos.o acosh.o add.o add_fr.o add_si.o add_ui.o agm.o arg.o asin.o asinh.o atan.o atanh.o clear.o cmp.o cmp_abs.o cmp_si_si.o conj.o cos.o cosh.o div_2si.o div_2ui.o div.o div_fr.o div_ui.o dot.o eta.o exp.o fma.o fr_div.o fr_sub.o get_prec2.o get_prec.o get_version.o get_x.o imag.o init2.o init3.o inp_str.o log.o log10.o mem.o mul_2si.o mul_2ui.o mul.o mul_fr.o mul_i.o mul_si.o mul_ui.o neg.o norm.o out_str.o pow.o pow_fr.o pow_ld.o pow_d.o pow_si.o pow_ui.o pow_z.o proj.o real.o rootofunity.o urandom.o set.o set_prec.o set_str.o set_x.o set_x_x.o sin.o sin_cos.o sinh.o sqr.o sqrt.o strtoc.o sub.o sub_fr.o sub_ui.o sum.o swap.o tan.o tanh.o uceil_log2.o ui_div.o ui_ui_sub.o radius.o balls.o
+libtool: link: ranlib .libs/libmpc.a
+	CC listen.c
 libtool: link: ( cd ".libs" && rm -f "libmpc.la" && ln -s "../libmpc.la" "libmpc.la" )
 make[5]: Leaving directory '/builder/openwrt/build_dir/host/mpc-1.3.1/src'
 Making all in tests
@@ -280,10 +369,11 @@ make[5]: Leaving directory '/builder/openwrt/build_dir/host/mpc-1.3.1'
 make[4]: Leaving directory '/builder/openwrt/build_dir/host/mpc-1.3.1'
 make[3]: Leaving directory '/builder/openwrt/build_dir/host/mpc-1.3.1'
 touch /builder/openwrt/build_dir/host/mpc-1.3.1/.built
-CFLAGS="-O2 -I/builder/openwrt/staging_dir/host/include " CPPFLAGS="-I/builder/openwrt/staging_dir/host/include " CXXFLAGS="-O2 -I/builder/openwrt/staging_dir/host/include " LDFLAGS="-L/builder/openwrt/staging_dir/host/lib " make --jobserver-auth=fifo:/builder/tmp/GMfifo70208  -C /builder/openwrt/build_dir/host/mpc-1.3.1/.   install
+CFLAGS="-O2 -I/builder/openwrt/staging_dir/host/include " CPPFLAGS="-I/builder/openwrt/staging_dir/host/include " CXXFLAGS="-O2 -I/builder/openwrt/staging_dir/host/include " LDFLAGS="-L/builder/openwrt/staging_dir/host/lib " make --jobserver-auth=fifo:/builder/tmp/GMfifo70124  -C /builder/openwrt/build_dir/host/mpc-1.3.1/.   install
 make[3]: Entering directory '/builder/openwrt/build_dir/host/mpc-1.3.1'
 Making install in src
 make[4]: Entering directory '/builder/openwrt/build_dir/host/mpc-1.3.1/src'
+	CC parse.c
 make[5]: Entering directory '/builder/openwrt/build_dir/host/mpc-1.3.1/src'
 make[5]: Nothing to be done for 'install-data-am'.
  ../build-aux/install-sh -c -d '/builder/openwrt/staging_dir/host/lib'
@@ -292,19 +382,8 @@ libtool: install: /builder/openwrt/staging_dir/host/bin/install -c .libs/libmpc.
 libtool: install: /builder/openwrt/staging_dir/host/bin/install -c .libs/libmpc.a /builder/openwrt/staging_dir/host/lib/libmpc.a
 libtool: install: chmod 644 /builder/openwrt/staging_dir/host/lib/libmpc.a
 libtool: install: ranlib /builder/openwrt/staging_dir/host/lib/libmpc.a
-	LD subst
-make[4]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/util'
-make[4]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
-make[4]: 'util/subst.conf' is up to date.
-make[4]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
-make[4]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
-make[4]: 'lib/config.h' is up to date.
-make[4]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
-make[4]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
-	SUBST lib/dirpaths.h
-make[4]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
-make[4]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
-cd .; CONFIG_FILES=./lib/ext2fs/ext2_types.h ./config.status
+	CC error.c
+	CC prompt.c
 libtool: finish: PATH="/builder/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/bin:/builder/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/bin:/builder/openwrt/staging_dir/host/bin:/builder/openwrt/staging_dir/host/bin:/snap/bin:/home/runner/.local/bin:/opt/pipx_bin:/home/runner/.cargo/bin:/home/runner/.config/composer/vendor/bin:/usr/local/.ghcup/bin:/home/runner/.dotnet/tools:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/sbin" ldconfig -n /builder/openwrt/staging_dir/host/lib
 ----------------------------------------------------------------------
 Libraries have been installed in:
@@ -338,6 +417,7 @@ make[4]: Entering directory '/builder/openwrt/build_dir/host/mpc-1.3.1/doc'
 make[5]: Entering directory '/builder/openwrt/build_dir/host/mpc-1.3.1/doc'
 make[5]: Nothing to be done for 'install-exec-am'.
  ../build-aux/install-sh -c -d '/builder/openwrt/staging_dir/host/share/info'
+	CC request_tbl.c
  /builder/openwrt/staging_dir/host/bin/install -c -m 644 ./mpc.info '/builder/openwrt/staging_dir/host/share/info'
  install-info --info-dir='/builder/openwrt/staging_dir/host/share/info' '/builder/openwrt/staging_dir/host/share/info/mpc.info'
 make[5]: Leaving directory '/builder/openwrt/build_dir/host/mpc-1.3.1/doc'
@@ -353,7 +433,6 @@ make[6]: Leaving directory '/builder/openwrt/build_dir/host/mpc-1.3.1/tools/benc
 make[5]: Leaving directory '/builder/openwrt/build_dir/host/mpc-1.3.1/tools/bench'
 Making install in mpcheck
 make[5]: Entering directory '/builder/openwrt/build_dir/host/mpc-1.3.1/tools/mpcheck'
-config.status: creating ./lib/ext2fs/ext2_types.h
 make[6]: Entering directory '/builder/openwrt/build_dir/host/mpc-1.3.1/tools/mpcheck'
 make[6]: Nothing to be done for 'install-exec-am'.
 make[6]: Nothing to be done for 'install-data-am'.
@@ -367,37 +446,35 @@ make[6]: Leaving directory '/builder/openwrt/build_dir/host/mpc-1.3.1/tools'
 make[5]: Leaving directory '/builder/openwrt/build_dir/host/mpc-1.3.1/tools'
 make[4]: Leaving directory '/builder/openwrt/build_dir/host/mpc-1.3.1/tools'
 make[4]: Entering directory '/builder/openwrt/build_dir/host/mpc-1.3.1'
-config.status: creating lib/config.h
+	CC list_rqs.c
 make[5]: Entering directory '/builder/openwrt/build_dir/host/mpc-1.3.1'
 make[5]: Nothing to be done for 'install-exec-am'.
-config.status: lib/config.h is unchanged
  build-aux/install-sh -c -d '/builder/openwrt/staging_dir/host/include'
-config.status: executing po-directories commands
  /builder/openwrt/staging_dir/host/bin/install -c -m 644 src/mpc.h '/builder/openwrt/staging_dir/host/include'
-make[4]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
 make[5]: Leaving directory '/builder/openwrt/build_dir/host/mpc-1.3.1'
 make[4]: Leaving directory '/builder/openwrt/build_dir/host/mpc-1.3.1'
 make[3]: Leaving directory '/builder/openwrt/build_dir/host/mpc-1.3.1'
 mkdir -p /builder/openwrt/staging_dir/host/stamp
-make[4]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
-cd .; CONFIG_FILES=./lib/blkid/blkid_types.h ./config.status
 touch /builder/openwrt/build_dir/host/mpc-1.3.1/.built
 touch /builder/openwrt/staging_dir/host/stamp/.mpc_installed 
 make[2]: Leaving directory '/builder/openwrt/tools/mpc'
-time: tools/mpc/compile#7.31#5.46#12.06
+time: tools/mpc/compile#5.47#2.23#7.41
+	CC pager.c
+	CC requests.c
+	CC data.c
+	CC get_readline.c
+	CC ss_err.c
+	CC std_rqs.c
+	GEN_LIB libss.a
 make[2]: Entering directory '/builder/openwrt/tools/firmware-utils'
-config.status: creating ./lib/blkid/blkid_types.h
-config.status: creating lib/config.h
-config.status: lib/config.h is unchanged
-config.status: executing po-directories commands
-make[4]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
-make[4]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
-cd .; CONFIG_FILES=./lib/uuid/uuid_types.h ./config.status
+make[5]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/lib/ss'
+making all in lib/e2p
+make[5]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/lib/e2p'
+	CC feature.c
 . /builder/openwrt/include/shell.sh; zstdcat /builder/openwrt/dl/firmware-utils-2025.08.03~950f8340.tar.zst | tar -C /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/.. -xf -
 [ ! -d ./src/ ] || cp -fpR ./src/* /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340
-touch /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/.prepared84b3cc887321c9b449dd9659201c872f_6664517399ebbbc92a37c5bb081b5c53
+touch /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/.prepared8d20ba9b77d2f0c89636e408b708ce16_6664517399ebbbc92a37c5bb081b5c53
 mkdir -p "/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340"
-config.status: creating ./lib/uuid/uuid_types.h
 (cd /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340; CFLAGS="-O2 -I/builder/openwrt/staging_dir/host/include " CXXFLAGS="-O2 -I/builder/openwrt/staging_dir/host/include " LDFLAGS="-L/builder/openwrt/staging_dir/host/lib " cmake --no-warn-unused-cli -DCMAKE_BUILD_TYPE=Release -DCMAKE_C_COMPILER_LAUNCHER="" -DCMAKE_C_COMPILER="/builder/openwrt/staging_dir/host/bin/gcc" -DCMAKE_CXX_COMPILER_LAUNCHER="" -DCMAKE_CXX_COMPILER="/builder/openwrt/staging_dir/host/bin/g++" -DCMAKE_ASM_COMPILER_LAUNCHER="" -DCMAKE_ASM_COMPILER="/builder/openwrt/staging_dir/host/bin/gcc" -DCMAKE_C_FLAGS_RELEASE="-DNDEBUG" -DCMAKE_CXX_FLAGS_RELEASE="-DNDEBUG" -DCMAKE_EXE_LINKER_FLAGS:STRING="-L/builder/openwrt/staging_dir/host/lib " -DCMAKE_MODULE_LINKER_FLAGS:STRING="-L/builder/openwrt/staging_dir/host/lib " -DCMAKE_SHARED_LINKER_FLAGS:STRING="-L/builder/openwrt/staging_dir/host/lib " -DCMAKE_FIND_ROOT_PATH="/builder/openwrt/staging_dir/target-aarch64_cortex-a53_musl/host;/builder/openwrt/staging_dir/hostpkg;/builder/openwrt/staging_dir/host" -DCMAKE_FIND_ROOT_PATH_MODE_PROGRAM=BOTH -DCMAKE_FIND_ROOT_PATH_MODE_LIBRARY=ONLY -DCMAKE_FIND_ROOT_PATH_MODE_INCLUDE=ONLY -DCMAKE_STRIP=: -DCMAKE_INSTALL_PREFIX=/builder/openwrt/staging_dir/host -DCMAKE_PREFIX_PATH=/builder/openwrt/staging_dir/host -DCMAKE_SKIP_RPATH=TRUE -DCMAKE_INSTALL_LIBDIR=lib -DCMAKE_EXPORT_PACKAGE_REGISTRY=FALSE -DCMAKE_EXPORT_NO_PACKAGE_REGISTRY=TRUE -DCMAKE_FIND_USE_PACKAGE_REGISTRY=FALSE -DCMAKE_FIND_PACKAGE_NO_PACKAGE_REGISTRY=TRUE -DCMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY=FALSE -DCMAKE_FIND_PACKAGE_NO_SYSTEM_PACKAGE_REGISTRY=TRUE -DBUILD_SHARED_LIBS=OFF -DCMAKE_GENERATOR="Ninja" /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340 )
 CMake Deprecation Warning at CMakeLists.txt:1 (CMAKE_MINIMUM_REQUIRED):
   Compatibility with CMake < 3.5 will be removed from a future version of
@@ -408,103 +485,56 @@ CMake Deprecation Warning at CMakeLists.txt:1 (CMAKE_MINIMUM_REQUIRED):
 
 Not searching for unused variables given on the command line.
 
-config.status: creating lib/config.h
-config.status: lib/config.h is unchanged
-config.status: executing po-directories commands
-make[4]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
-make[4]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/lib/et'
-	SUBST compile_et
-make[4]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/lib/et'
-make[4]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/lib/ext2fs'
-	SUBST ext2_err.et
-	COMPILE_ET ext2_err.et
-make[4]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/lib/ext2fs'
-make[4]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/lib/support'
-	COMPILE_ET prof_err.et
+	CC fgetflags.c
+	CC fsetflags.c
 -- The C compiler identification is GNU 15.2.0
-make[4]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/lib/support'
-make libs
 -- Detecting C compiler ABI info
-make[4]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
-make[5]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
-make[5]: 'util/subst.conf' is up to date.
-make[5]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
-make[5]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
-make[5]: 'lib/config.h' is up to date.
-make[5]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
-make[5]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
-make[5]: 'lib/dirpaths.h' is up to date.
-make[5]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
-make[5]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
-make[5]: 'lib/ext2fs/ext2_types.h' is up to date.
-make[5]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
-make[5]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
-make[5]: 'lib/blkid/blkid_types.h' is up to date.
-make[5]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
-make[5]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
-make[5]: 'lib/uuid/uuid_types.h' is up to date.
-make[5]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
-make[5]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/lib/et'
-make[5]: 'compile_et' is up to date.
-make[5]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/lib/et'
-make[5]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/lib/ext2fs'
-make[5]: 'ext2_err.h' is up to date.
-make[5]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/lib/ext2fs'
-make[5]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/lib/support'
-make[5]: 'prof_err.h' is up to date.
-make[5]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/lib/support'
-making all in lib/et
-make[5]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/lib/et'
-	CC error_message.c
+	CC fgetversion.c
 -- Detecting C compiler ABI info - done
+	CC fsetversion.c
 -- Check for working C compiler: /builder/openwrt/staging_dir/host/bin/gcc - skipped
 -- Detecting C compile features
 -- Detecting C compile features - done
 -- Checking for one of the modules 'zlib'
+	CC getflags.c
 -- Found ZLIB: /builder/openwrt/staging_dir/host/lib/libz.a (found version "1.3.1")
-	CC et_name.c
-	CC init_et.c
+	CC getversion.c
+	CC hashstr.c
 -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
-	CC com_err.c
-	CC com_right.c
+	CC iod.c
 -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
 -- Found Threads: TRUE
 -- Found OpenSSL: /builder/openwrt/staging_dir/host/lib/libcrypto.a (found version "2.0.0")
--- Configuring done (0.3s)
-	GEN_LIB libcom_err.a
--- Generating done (0.1s)
+-- Configuring done (0.2s)
+	CC ls.c
+-- Generating done (0.0s)
 -- Build files have been written to: /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340
-make[5]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/lib/et'
-making all in lib/ss
-make[5]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/lib/ss'
-	SUBST mk_cmds
 touch /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/.configured
-MAKEFLAGS="--jobserver-auth=fifo:/builder/tmp/GMfifo70208" /builder/openwrt/staging_dir/host/bin/ninja   -C /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340 
-	COMPILE_ET ss_err.et
+MAKEFLAGS="--jobserver-auth=fifo:/builder/tmp/GMfifo70124" /builder/openwrt/staging_dir/host/bin/ninja   -C /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340 
 ninja: Entering directory `/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340'
-	MK_CMDS std_rqs.c
-[1/215] Building C object CMakeFiles/avm-wasp-checksum.dir/src/avm-wasp-checksum.c.o
-	CC invocation.c
-[2/215] Building C object CMakeFiles/add_header.dir/src/add_header.c.o
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/add_header.c: In function 'main':
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/add_header.c:99:9: warning: '__builtin_strncpy' specified bound 16 equals destination size [-Wstringop-truncation]
-   99 |         strncpy(header.model, argv[1], sizeof(header.model));
-      |         ^
+[1/215] Building C object CMakeFiles/addpattern.dir/src/addpattern.c.o
+[2/215] Building C object CMakeFiles/avm-wasp-checksum.dir/src/avm-wasp-checksum.c.o
 [3/215] Building C object CMakeFiles/asustrx.dir/src/asustrx.c.o
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/asustrx.c: In function 'main':
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/asustrx.c:171:9: warning: '__builtin_strncpy' specified bound 12 equals destination size [-Wstringop-truncation]
   171 |         strncpy(tail.productid, productid, sizeof(tail.productid));
       |         ^
-[4/215] Building C object CMakeFiles/bcm4908asus.dir/src/bcm4908asus.c.o
+[4/215] Building C object CMakeFiles/add_header.dir/src/add_header.c.o
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/add_header.c: In function 'main':
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/add_header.c:99:9: warning: '__builtin_strncpy' specified bound 16 equals destination size [-Wstringop-truncation]
+   99 |         strncpy(header.model, argv[1], sizeof(header.model));
+      |         ^
+	CC ljs.c
+[5/215] Building C object CMakeFiles/bcm4908asus.dir/src/bcm4908asus.c.o
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/bcm4908asus.c: In function 'bcm4908asus_create':
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/bcm4908asus.c:260:25: warning: '__builtin_strncpy' specified bound 12 equals destination size [-Wstringop-truncation]
   260 |                         strncpy(tail->productid, optarg, sizeof(tail->productid));
       |                         ^
-[5/215] Building C object CMakeFiles/addpattern.dir/src/addpattern.c.o
 [6/215] Building C object CMakeFiles/bcm4908kernel.dir/src/bcm4908kernel.c.o
-	CC help.c
-[7/215] Building C object CMakeFiles/bcmclm.dir/src/bcmclm.c.o
-[8/215] Building C object CMakeFiles/buffalo-enc.dir/src/buffalo-enc.c.o
+[7/215] Building C object CMakeFiles/bcmblob.dir/src/bcmblob.c.o
+[8/215] Building C object CMakeFiles/bcmclm.dir/src/bcmclm.c.o
+	CC mntopts.c
+[9/215] Building C object CMakeFiles/buffalo-enc.dir/src/buffalo-enc.c.o
 In function 'encrypt_file',
     inlined from 'main' at /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/buffalo-enc.c:309:9:
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/buffalo-enc.c:156:52: warning: 'tail_dst' may be used uninitialized [-Wmaybe-uninitialized]
@@ -523,12 +553,12 @@ In function 'encrypt_file',
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/buffalo-enc.c:119:36: note: 'tail_len' was declared here
   119 |         ssize_t src_len, tail_dst, tail_len, tail_src;
       |                                    ^~~~~~~~
-[9/215] Building C object CMakeFiles/bcmblob.dir/src/bcmblob.c.o
-	CC execute_cmd.c
-[10/215] Building C object CMakeFiles/buffalo-tftp.dir/src/buffalo-tftp.c.o
-[11/215] Building C object CMakeFiles/buffalo-tag.dir/src/buffalo-lib.c.o
-[12/215] Building C object CMakeFiles/buffalo-enc.dir/src/buffalo-lib.c.o
-[13/215] Building C object CMakeFiles/asusuimage.dir/src/asusuimage.c.o
+[10/215] Building C object CMakeFiles/buffalo-tag.dir/src/buffalo-lib.c.o
+[11/215] Building C object CMakeFiles/buffalo-tftp.dir/src/buffalo-tftp.c.o
+[12/215] Building C object CMakeFiles/buffalo-tag.dir/src/buffalo-tag.c.o
+	CC parse_num.c
+[13/215] Building C object CMakeFiles/buffalo-enc.dir/src/buffalo-lib.c.o
+[14/215] Building C object CMakeFiles/asusuimage.dir/src/asusuimage.c.o
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/asusuimage.c: In function 'main':
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/asusuimage.c:578:9: warning: '__builtin_strncpy' output may be truncated copying 12 bytes from a string of length 127 [-Wstringop-truncation]
   578 |         strncpy(prod_name, prod_name_str, max_prod_len);
@@ -560,13 +590,23 @@ In function 'strncpy',
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/asusuimage.c:518:30: note: 'max_prod_len' was declared here
   518 |         size_t img_size = 0, max_prod_len, new_img_size,
       |                              ^~~~~~~~~~~~
-[14/215] Building C object CMakeFiles/buffalo-tag.dir/src/buffalo-tag.c.o
-	CC listen.c
-[15/215] Building C object CMakeFiles/dgn3500sum.dir/src/dgn3500sum.c.o
-	CC parse.c
-[16/215] Building C object CMakeFiles/dns313-header.dir/src/dns313-header.c.o
-[17/215] Building C object CMakeFiles/dgfirmware.dir/src/dgfirmware.c.o
-[18/215] Building C object CMakeFiles/edimax_fw_header.dir/src/edimax_fw_header.c.o
+	CC pe.c
+[15/215] Building C object CMakeFiles/buffalo-tftp.dir/src/buffalo-lib.c.o
+	CC pf.c
+[16/215] Building C object CMakeFiles/cros-vbutil.dir/src/cros-vbutil.c.o
+[17/215] Building C object CMakeFiles/dns313-header.dir/src/dns313-header.c.o
+[18/215] Building C object CMakeFiles/dgn3500sum.dir/src/dgn3500sum.c.o
+	CC ps.c
+[19/215] Building C object CMakeFiles/dgfirmware.dir/src/dgfirmware.c.o
+[20/215] Building C object CMakeFiles/fix-u-media-header.dir/src/cyg_crc32.c.o
+[21/215] Building C object CMakeFiles/fix-u-media-header.dir/src/fix-u-media-header.c.o
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/fix-u-media-header.c: In function 'read_to_buf':
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/fix-u-media-header.c:166:9: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
+  166 |         fread(buf, fdata->file_size, 1, f);
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+	CC setflags.c
+[22/215] Building C object CMakeFiles/encode_crc.dir/src/encode_crc.c.o
+[23/215] Building C object CMakeFiles/edimax_fw_header.dir/src/edimax_fw_header.c.o
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/edimax_fw_header.c: In function 'read_to_buf':
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/edimax_fw_header.c:160:9: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
   160 |         fread(buf, buflen, 1, f);
@@ -584,23 +624,38 @@ In function 'strncpy',
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/edimax_fw_header.c:285:9: warning: '__builtin_strncpy' specified bound 16 equals destination size [-Wstringop-truncation]
   285 |         strncpy(hdr->mtd_name, mtd_name, sizeof(hdr->mtd_name));
       |         ^
-[19/215] Building C object CMakeFiles/buffalo-tftp.dir/src/buffalo-lib.c.o
-[20/215] Building C object CMakeFiles/cros-vbutil.dir/src/cros-vbutil.c.o
-[21/215] Building C object CMakeFiles/encode_crc.dir/src/encode_crc.c.o
-	CC error.c
-[22/215] Building C object CMakeFiles/fix-u-media-header.dir/src/cyg_crc32.c.o
-[23/215] Building C object CMakeFiles/fix-u-media-header.dir/src/fix-u-media-header.c.o
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/fix-u-media-header.c: In function 'read_to_buf':
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/fix-u-media-header.c:166:9: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
-  166 |         fread(buf, fdata->file_size, 1, f);
-      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-[24/215] Building C object CMakeFiles/hcsmakeimage.dir/src/hcsmakeimage.c.o
+[24/215] Building C object CMakeFiles/imagetag.dir/src/cyg_crc32.c.o
+	CC setversion.c
+[25/215] Building C object CMakeFiles/iptime-crc32.dir/src/iptime-crc32.c.o
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/iptime-crc32.c: In function 'main':
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/iptime-crc32.c:139:9: warning: ignoring return value of 'read' declared with attribute 'warn_unused_result' [-Wunused-result]
+  139 |         read(file_in, buffer + board->payload_offset, size_in);
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/iptime-crc32.c:148:9: warning: ignoring return value of 'write' declared with attribute 'warn_unused_result' [-Wunused-result]
+  148 |         write(file_out, buffer, size_out);
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[26/215] Building C object CMakeFiles/hcsmakeimage.dir/src/hcsmakeimage.c.o
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/hcsmakeimage.c: In function 'main':
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/hcsmakeimage.c:186:9: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
   186 |         fread ( filebuffer, 1, buf.st_size,fd );
       |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-	CC prompt.c
-[25/215] Building C object CMakeFiles/imagetag.dir/src/imagetag.c.o
+[27/215] Building C object CMakeFiles/dlink-sge-image.dir/src/dlink-sge-image.c.o
+	CC uuid.c
+[28/215] Building C object CMakeFiles/hcsmakeimage.dir/src/bcmalgo.c.o
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/bcmalgo.c: In function 'get_file_crc':
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/bcmalgo.c:87:9: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
+   87 |         fread ( filebuffer, 1, buf.st_size,fd );
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[29/215] Building C object CMakeFiles/iptime-crc32.dir/src/cyg_crc32.c.o
+[30/215] Building C object CMakeFiles/iptime-naspkg.dir/src/iptime-naspkg.c.o
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/iptime-naspkg.c: In function 'main':
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/iptime-naspkg.c:213:9: warning: ignoring return value of 'read' declared with attribute 'warn_unused_result' [-Wunused-result]
+  213 |         read(file_in, buffer + FW_HEADER_SIZE, size_in);
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/iptime-naspkg.c:222:9: warning: ignoring return value of 'write' declared with attribute 'warn_unused_result' [-Wunused-result]
+  222 |         write(file_out, buffer, size_out);
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[31/215] Building C object CMakeFiles/imagetag.dir/src/imagetag.c.o
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/imagetag.c: In function 'tagfile':
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/imagetag.c:326:13: warning: '__builtin_strncpy' specified bound 20 equals destination size [-Wstringop-truncation]
   326 |             strncpy(tag.rsa_signature, args->rsa_signature_arg, RSASIG_LEN);
@@ -626,33 +681,8 @@ In function 'strncpy',
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/imagetag.c:357:17: warning: '__builtin_strncpy' specified bound 2 equals destination size [-Wstringop-truncation]
   357 |                 strncpy(tag.inactiveFlag, args->second_image_flag_arg, INACTIVEFLAG_LEN);
       |                 ^
-[26/215] Building C object CMakeFiles/iptime-crc32.dir/src/iptime-crc32.c.o
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/iptime-crc32.c: In function 'main':
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/iptime-crc32.c:139:9: warning: ignoring return value of 'read' declared with attribute 'warn_unused_result' [-Wunused-result]
-  139 |         read(file_in, buffer + board->payload_offset, size_in);
-      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/iptime-crc32.c:148:9: warning: ignoring return value of 'write' declared with attribute 'warn_unused_result' [-Wunused-result]
-  148 |         write(file_out, buffer, size_out);
-      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-[27/215] Building C object CMakeFiles/dlink-sge-image.dir/src/dlink-sge-image.c.o
-	CC request_tbl.c
-[28/215] Building C object CMakeFiles/imagetag.dir/src/cyg_crc32.c.o
-[29/215] Building C object CMakeFiles/hcsmakeimage.dir/src/bcmalgo.c.o
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/bcmalgo.c: In function 'get_file_crc':
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/bcmalgo.c:87:9: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
-   87 |         fread ( filebuffer, 1, buf.st_size,fd );
-      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-[30/215] Building C object CMakeFiles/iptime-crc32.dir/src/cyg_crc32.c.o
-[31/215] Building C object CMakeFiles/linksys-addfwhdr.dir/src/cyg_crc32.c.o
-	CC list_rqs.c
-[32/215] Building C object CMakeFiles/iptime-naspkg.dir/src/iptime-naspkg.c.o
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/iptime-naspkg.c: In function 'main':
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/iptime-naspkg.c:213:9: warning: ignoring return value of 'read' declared with attribute 'warn_unused_result' [-Wunused-result]
-  213 |         read(file_in, buffer + FW_HEADER_SIZE, size_in);
-      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/iptime-naspkg.c:222:9: warning: ignoring return value of 'write' declared with attribute 'warn_unused_result' [-Wunused-result]
-  222 |         write(file_out, buffer, size_out);
-      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+	CC ostype.c
+[32/215] Building C object CMakeFiles/linksys-addfwhdr.dir/src/cyg_crc32.c.o
 [33/215] Building C object CMakeFiles/linksys-addfwhdr.dir/src/linksys-addfwhdr.c.o
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/linksys-addfwhdr.c: In function 'main':
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/linksys-addfwhdr.c:93:13: warning: variable 'garbage' set but not used [-Wunused-but-set-variable]
@@ -661,15 +691,12 @@ In function 'strncpy',
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/linksys-addfwhdr.c:159:9: warning: ignoring return value of 'write' declared with attribute 'warn_unused_result' [-Wunused-result]
   159 |         write(fd_w, fwhdr, sizeof(struct cbt_fw_header));
       |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-	CC pager.c
+	CC percent.c
 [34/215] Building C object CMakeFiles/jcgimage.dir/src/jcgimage.c.o
 [35/215] Building C object CMakeFiles/imagetag.dir/src/imagetag_cmdline.c.o
+	CC crypto_mode.c
 [36/215] Building C object CMakeFiles/lzma2eva.dir/src/lzma2eva.c.o
-	CC requests.c
-[37/215] Building C object CMakeFiles/mkbrncmdline.dir/src/mkbrncmdline.c.o
-[38/215] Building C object CMakeFiles/makeamitbin.dir/src/makeamitbin.c.o
-	CC data.c
-[39/215] Building C object CMakeFiles/mkbrnimg.dir/src/mkbrnimg.c.o
+[37/215] Building C object CMakeFiles/mkbrnimg.dir/src/mkbrnimg.c.o
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkbrnimg.c: In function 'main':
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkbrnimg.c:174:9: warning: ignoring return value of 'write' declared with attribute 'warn_unused_result' [-Wunused-result]
   174 |         write(outfd, signature, strlen(signature)+1);
@@ -684,7 +711,21 @@ In function 'strncpy',
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkbrnimg.c:150:9: warning: ignoring return value of 'write' declared with attribute 'warn_unused_result' [-Wunused-result]
   150 |         write(outfd, footer, sizeof(footer));
       |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-[40/215] Building C object CMakeFiles/mkcameofw.dir/src/mkcameofw.c.o
+[38/215] Building C object CMakeFiles/mkbrncmdline.dir/src/mkbrncmdline.c.o
+	CC fgetproject.c
+[39/215] Building C object CMakeFiles/mkbuffaloimg.dir/src/mkbuffaloimg.c.o
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkbuffaloimg.c: In function 'main':
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkbuffaloimg.c:175:9: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
+  175 |         fread(buf +  DNI_HDR_LEN, st.st_size, 1, infile);
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[40/215] Building C object CMakeFiles/makeamitbin.dir/src/makeamitbin.c.o
+[41/215] Building C object CMakeFiles/lxlfw.dir/src/lxlfw.c.o
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/lxlfw.c: In function 'lxlfw_insert':
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/lxlfw.c:781:9: warning: ignoring return value of 'asprintf' declared with attribute 'warn_unused_result' [-Wunused-result]
+  781 |         asprintf(&tmp_path, "%s/lxlfwXXXXXX", dirname(path));
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+	CC fsetproject.c
+[42/215] Building C object CMakeFiles/mkcameofw.dir/src/mkcameofw.c.o
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkcameofw.c: In function 'read_to_buf':
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkcameofw.c:153:9: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
   153 |         fread(buf, fdata->file_size, 1, f);
@@ -702,20 +743,8 @@ In function 'strncpy',
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkcameofw.c:345:9: warning: '__builtin___strncpy_chk' specified bound 4 equals destination size [-Wstringop-truncation]
   345 |         strncpy(hdr->region, region, sizeof(hdr->region));
       |         ^
-[41/215] Building C object CMakeFiles/mkbuffaloimg.dir/src/mkbuffaloimg.c.o
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkbuffaloimg.c: In function 'main':
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkbuffaloimg.c:175:9: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
-  175 |         fread(buf +  DNI_HDR_LEN, st.st_size, 1, infile);
-      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-	CC get_readline.c
-[42/215] Building C object CMakeFiles/lxlfw.dir/src/lxlfw.c.o
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/lxlfw.c: In function 'lxlfw_insert':
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/lxlfw.c:781:9: warning: ignoring return value of 'asprintf' declared with attribute 'warn_unused_result' [-Wunused-result]
-  781 |         asprintf(&tmp_path, "%s/lxlfwXXXXXX", dirname(path));
-      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-	CC ss_err.c
-[43/215] Building C object CMakeFiles/mkchkimg.dir/src/mkchkimg.c.o
-[44/215] Building C object CMakeFiles/mkdhpimg.dir/src/mkdhpimg.c.o
+	CC encoding.c
+[43/215] Building C object CMakeFiles/mkdhpimg.dir/src/mkdhpimg.c.o
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkdhpimg.c: In function 'main':
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkdhpimg.c:64:9: warning: ignoring return value of 'read' declared with attribute 'warn_unused_result' [-Wunused-result]
    64 |         read(in, &buf[DHP_HEADER_SIZE], in_st.st_size);
@@ -723,14 +752,9 @@ In function 'strncpy',
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkdhpimg.c:75:9: warning: ignoring return value of 'write' declared with attribute 'warn_unused_result' [-Wunused-result]
    75 |         write(out, buf, size);
       |         ^~~~~~~~~~~~~~~~~~~~~
+[44/215] Building C object CMakeFiles/mkchkimg.dir/src/mkchkimg.c.o
 [45/215] Building C object CMakeFiles/mkdapimg2.dir/src/mkdapimg2.c.o
-	CC std_rqs.c
-[46/215] Building C object CMakeFiles/mkcasfw.dir/src/mkcasfw.c.o
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkcasfw.c: In function 'image_writeout_file':
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkcasfw.c:672:17: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
-  672 |                 fread(buf, buflen, 1, f);
-      |                 ^~~~~~~~~~~~~~~~~~~~~~~~
-[47/215] Building C object CMakeFiles/mkdapimg.dir/src/mkdapimg.c.o
+[46/215] Building C object CMakeFiles/mkdapimg.dir/src/mkdapimg.c.o
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkdapimg.c: In function 'main':
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkdapimg.c:164:21: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
   164 |                 if (fread(&imghdr, sizeof(imghdr), 1, ifile) < 0)
@@ -744,14 +768,20 @@ In function 'strncpy',
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkdapimg.c:206:9: warning: '__builtin_strncpy' output may be truncated copying 30 bytes from a string of length 30 [-Wstringop-truncation]
   206 |         strncpy(imghdr.sig, signature, MAX_SIG_LEN);
       |         ^
-	GEN_LIB libss.a
+[47/215] Building C object CMakeFiles/mkcasfw.dir/src/mkcasfw.c.o
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkcasfw.c: In function 'image_writeout_file':
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkcasfw.c:672:17: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
+  672 |                 fread(buf, buflen, 1, f);
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~
+	CC errcode.c
 [48/215] Building C object CMakeFiles/mkdlinkfw.dir/src/mkdlinkfw-lib.c.o
-make[5]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/lib/ss'
-making all in lib/e2p
-make[5]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/lib/e2p'
-[49/215] Building C object CMakeFiles/mkdlinkfw.dir/src/mkdlinkfw.c.o
-	CC feature.c
-[50/215] Building C object CMakeFiles/mkdhpimg.dir/src/buffalo-lib.c.o
+[49/215] Building C object CMakeFiles/mkdhpimg.dir/src/buffalo-lib.c.o
+	GEN_LIB libe2p.a
+[50/215] Building C object CMakeFiles/mkdniimg.dir/src/mkdniimg.c.o
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkdniimg.c: In function 'main':
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkdniimg.c:158:9: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
+  158 |         fread(buf +  DNI_HDR_LEN, st.st_size, 1, infile);
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 [51/215] Building C object CMakeFiles/mkedimaximg.dir/src/mkedimaximg.c.o
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkedimaximg.c: In function 'main':
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkedimaximg.c:182:35: warning: taking address of packed member of 'struct header' may result in an unaligned pointer value [-Waddress-of-packed-member]
@@ -772,22 +802,13 @@ make[5]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/li
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkedimaximg.c:36:19: note: 'model' declared here
    36 |     unsigned char model[4];
       |                   ^~~~~
-[52/215] Building C object CMakeFiles/mkdniimg.dir/src/mkdniimg.c.o
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkdniimg.c: In function 'main':
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkdniimg.c:158:9: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
-  158 |         fread(buf +  DNI_HDR_LEN, st.st_size, 1, infile);
-      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-[53/215] Building C object CMakeFiles/mkcsysimg.dir/src/mkcsysimg.c.o
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkcsysimg.c: In function 'block_writeout_file':
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkcsysimg.c:611:17: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
-  611 |                 fread(buf, buflen, 1, f);
-      |                 ^~~~~~~~~~~~~~~~~~~~~~~~
-[54/215] Building C object CMakeFiles/mkfwimage.dir/src/mkfwimage.c.o
-	CC fgetflags.c
-[55/215] Building C object CMakeFiles/mkh3cimg.dir/src/mkh3cimg.c.o
-[56/215] Building C object CMakeFiles/mkh3cvfs.dir/src/mkh3cvfs.c.o
-[57/215] Building C object CMakeFiles/mkheader_gemtek.dir/src/mkheader_gemtek.c.o
-[58/215] Building C object CMakeFiles/mkfwimage2.dir/src/mkfwimage2.c.o
+make[5]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/lib/e2p'
+making all in lib/blkid
+make[5]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/lib/blkid'
+	CP blkid.h
+	CC cache.c
+[52/215] Building C object CMakeFiles/mkfwimage.dir/src/mkfwimage.c.o
+[53/215] Building C object CMakeFiles/mkfwimage2.dir/src/mkfwimage2.c.o
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkfwimage2.c: In function 'main':
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkfwimage2.c:103:9: warning: '__builtin___strncpy_chk' output truncated before terminating nul copying 4 bytes from a string of the same length [-Wstringop-truncation]
   103 |         strncpy(p->magic, MAGIC_PART, MAGIC_LENGTH);
@@ -801,29 +822,37 @@ make[5]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/li
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkfwimage2.c:405:33: warning: '__builtin_strncpy' specified bound 4096 equals destination size [-Wstringop-truncation]
   405 |                                 strncpy(im.outputfile, optarg, sizeof(im.outputfile));
       |                                 ^
+[54/215] Building C object CMakeFiles/mkdlinkfw.dir/src/mkdlinkfw.c.o
+[55/215] Building C object CMakeFiles/mkh3cvfs.dir/src/mkh3cvfs.c.o
+[56/215] Building C object CMakeFiles/mkcsysimg.dir/src/mkcsysimg.c.o
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkcsysimg.c: In function 'block_writeout_file':
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkcsysimg.c:611:17: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
+  611 |                 fread(buf, buflen, 1, f);
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~
+[57/215] Building C object CMakeFiles/mkh3cimg.dir/src/mkh3cimg.c.o
+[58/215] Building C object CMakeFiles/mkheader_gemtek.dir/src/mkheader_gemtek.c.o
 [59/215] Building C object CMakeFiles/mkhilinkfw.dir/src/mkhilinkfw.c.o
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkhilinkfw.c: In function 'copy_file':
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkhilinkfw.c:269:9: warning: ignoring return value of 'write' declared with attribute 'warn_unused_result' [-Wunused-result]
   269 |         write(dst, buf, size);
       |         ^~~~~~~~~~~~~~~~~~~~~
-	CC fsetflags.c
-[60/215] Building C object CMakeFiles/mkmerakifw-old.dir/src/mkmerakifw-old.c.o
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkmerakifw-old.c: In function 'meraki_build_hdr':
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkmerakifw-old.c:272:9: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
-  272 |         fread(kernel, klen, 1, in);
-      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~
-[61/215] Building C object CMakeFiles/mkplanexfw.dir/src/mkplanexfw.c.o
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkplanexfw.c: In function 'main':
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkplanexfw.c:220:9: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
-  220 |         fread(buf +  sizeof(*hdr), st.st_size, 1, infile);
-      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-	CC fgetversion.c
-[62/215] Building C object CMakeFiles/mkmerakifw.dir/src/mkmerakifw.c.o
+	CC dev.c
+[60/215] Building C object CMakeFiles/mkmerakifw.dir/src/mkmerakifw.c.o
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkmerakifw.c: In function 'main':
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkmerakifw.c:269:9: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
   269 |         fread(kernel, klen, 1, in);
       |         ^~~~~~~~~~~~~~~~~~~~~~~~~~
-	CC fsetversion.c
+[61/215] Building C object CMakeFiles/mkmerakifw-old.dir/src/mkmerakifw-old.c.o
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkmerakifw-old.c: In function 'meraki_build_hdr':
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkmerakifw-old.c:272:9: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
+  272 |         fread(kernel, klen, 1, in);
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~
+	CC devname.c
+[62/215] Building C object CMakeFiles/mkplanexfw.dir/src/mkplanexfw.c.o
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkplanexfw.c: In function 'main':
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkplanexfw.c:220:9: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
+  220 |         fread(buf +  sizeof(*hdr), st.st_size, 1, infile);
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 [63/215] Building C object CMakeFiles/mkqdimg.dir/src/mkqdimg.c.o
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkqdimg.c: In function 'main':
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkqdimg.c:216:17: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
@@ -835,15 +864,15 @@ make[5]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/li
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkqdimg.c:230:25: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
   230 |                         fread(buf + HDR_LENGTH, flen, 1, firmware);
       |                         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-	CC getflags.c
-[64/215] Building C object CMakeFiles/mkrasimage.dir/src/mkrasimage.c.o
-	CC getversion.c
-[65/215] Building C object CMakeFiles/mkporayfw.dir/src/mkporayfw.c.o
+[64/215] Building C object CMakeFiles/mkmerakifw.dir/src/sha1.c.o
+[65/215] Building C object CMakeFiles/mkrasimage.dir/src/mkrasimage.c.o
+	CC devno.c
+[66/215] Building C object CMakeFiles/mkporayfw.dir/src/mkporayfw.c.o
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkporayfw.c: In function 'read_to_buf':
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkporayfw.c:373:9: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
   373 |         fread(buf, fdata->file_size, 1, f);
       |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-[66/215] Building C object CMakeFiles/mkrtn56uimg.dir/src/mkrtn56uimg.c.o
+[67/215] Building C object CMakeFiles/mkrtn56uimg.dir/src/mkrtn56uimg.c.o
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkrtn56uimg.c: In function 'process_image':
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkrtn56uimg.c:206:17: warning: ignoring return value of 'ftruncate' declared with attribute 'warn_unused_result' [-Wunused-result]
   206 |                 ftruncate(fd, offset_image_end);
@@ -851,11 +880,25 @@ make[5]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/li
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkrtn56uimg.c:240:9: warning: ignoring return value of 'ftruncate' declared with attribute 'warn_unused_result' [-Wunused-result]
   240 |         ftruncate(fd, offset_image_end);
       |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-	CC hashstr.c
-[67/215] Building C object CMakeFiles/mkqdimg.dir/src/sha1.c.o
-	CC iod.c
-[68/215] Building C object CMakeFiles/mksenaofw.dir/src/md5.c.o
-[69/215] Building C object CMakeFiles/mksercommfw.dir/src/mksercommfw.c.o
+[68/215] Building C object CMakeFiles/mkplanexfw.dir/src/sha1.c.o
+	CC getsize.c
+[69/215] Building C object CMakeFiles/mksenaofw.dir/src/mksenaofw.c.o
+[70/215] Building C object CMakeFiles/mksenaofw.dir/src/md5.c.o
+	CC llseek.c
+[71/215] Building C object CMakeFiles/mktplinkfw.dir/src/mktplinkfw.c.o
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mktplinkfw.c: In function 'fill_header':
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mktplinkfw.c:371:9: warning: '__builtin_strncpy' specified bound 24 equals destination size [-Wstringop-truncation]
+  371 |         strncpy(hdr->vendor_name, vendor, sizeof(hdr->vendor_name));
+      |         ^
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mktplinkfw.c:372:9: warning: '__builtin_strncpy' specified bound 36 equals destination size [-Wstringop-truncation]
+  372 |         strncpy(hdr->fw_version, version, sizeof(hdr->fw_version));
+      |         ^
+[72/215] Building C object CMakeFiles/mktplinkfw.dir/src/mktplinkfw-lib.c.o
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mktplinkfw-lib.c: In function 'read_to_buf':
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mktplinkfw-lib.c:100:9: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
+  100 |         fread(buf, fdata->file_size, 1, f);
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[73/215] Building C object CMakeFiles/mksercommfw.dir/src/mksercommfw.c.o
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mksercommfw.c: In function 'main':
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mksercommfw.c:240:9: warning: '__builtin_strncpy' output truncated before terminating nul copying 7 bytes from a string of the same length [-Wstringop-truncation]
   240 |         strncpy(image.file_data + hdr_offset + 0, magic, 7);
@@ -863,7 +906,8 @@ make[5]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/li
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mksercommfw.c:245:9: warning: '__builtin_strncpy' output truncated before terminating nul copying 7 bytes from a string of the same length [-Wstringop-truncation]
   245 |         strncpy(image.file_data + hdr_offset + 63, magic, 7);
       |         ^
-[70/215] Building C object CMakeFiles/mkmylofw.dir/src/mkmylofw.c.o
+	CC probe.c
+[74/215] Building C object CMakeFiles/mkmylofw.dir/src/mkmylofw.c.o
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkmylofw.c: In function 'get_file_crc':
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkmylofw.c:381:17: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
   381 |                 fread(buf, readlen, 1, f);
@@ -872,65 +916,7 @@ make[5]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/li
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkmylofw.c:553:17: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
   553 |                 fread(buff, buflen, 1, f);
       |                 ^~~~~~~~~~~~~~~~~~~~~~~~~
-[71/215] Building C object CMakeFiles/mkmerakifw.dir/src/sha1.c.o
-[72/215] Building C object CMakeFiles/mksenaofw.dir/src/mksenaofw.c.o
-	CC ls.c
-[73/215] Building C object CMakeFiles/mkplanexfw.dir/src/sha1.c.o
-[74/215] Building C object CMakeFiles/mktplinkfw.dir/src/mktplinkfw-lib.c.o
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mktplinkfw-lib.c: In function 'read_to_buf':
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mktplinkfw-lib.c:100:9: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
-  100 |         fread(buf, fdata->file_size, 1, f);
-      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-[75/215] Building C object CMakeFiles/mktplinkfw2.dir/src/md5.c.o
-[76/215] Building C object CMakeFiles/mktplinkfw.dir/src/mktplinkfw.c.o
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mktplinkfw.c: In function 'fill_header':
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mktplinkfw.c:371:9: warning: '__builtin_strncpy' specified bound 24 equals destination size [-Wstringop-truncation]
-  371 |         strncpy(hdr->vendor_name, vendor, sizeof(hdr->vendor_name));
-      |         ^
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mktplinkfw.c:372:9: warning: '__builtin_strncpy' specified bound 36 equals destination size [-Wstringop-truncation]
-  372 |         strncpy(hdr->fw_version, version, sizeof(hdr->fw_version));
-      |         ^
-[77/215] Building C object CMakeFiles/mktplinkfw.dir/src/md5.c.o
-[78/215] Building C object CMakeFiles/mktplinkfw2.dir/src/mktplinkfw-lib.c.o
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mktplinkfw-lib.c: In function 'read_to_buf':
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mktplinkfw-lib.c:100:9: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
-  100 |         fread(buf, fdata->file_size, 1, f);
-      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-[79/215] Building C object CMakeFiles/mktplinkfw2.dir/src/mktplinkfw2.c.o
-[80/215] Building C object CMakeFiles/mkwrggimg.dir/src/mkwrggimg.c.o
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkwrggimg.c: In function 'main':
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkwrggimg.c:229:9: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
-  229 |         fread(buf + sizeof(struct wrgg03_header), st.st_size, 1, infile);
-      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkwrggimg.c:238:9: warning: '__builtin___strncpy_chk' specified bound 32 equals destination size [-Wstringop-truncation]
-  238 |         strncpy(header->signature, signature, sizeof(header->signature));
-      |         ^
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkwrggimg.c:241:9: warning: '__builtin___strncpy_chk' specified bound 16 equals destination size [-Wstringop-truncation]
-  241 |         strncpy(header->version, version, sizeof(header->version));
-      |         ^
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkwrggimg.c:242:9: warning: '__builtin___strncpy_chk' specified bound 16 equals destination size [-Wstringop-truncation]
-  242 |         strncpy(header->model, model, sizeof(header->model));
-      |         ^
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkwrggimg.c:245:9: warning: '__builtin___strncpy_chk' specified bound 16 equals destination size [-Wstringop-truncation]
-  245 |         strncpy(header->buildno, buildno, sizeof(header->buildno));
-      |         ^
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkwrggimg.c:248:9: warning: '__builtin___strncpy_chk' specified bound 32 equals destination size [-Wstringop-truncation]
-  248 |         strncpy(header->devname, devname, sizeof(header->devname));
-      |         ^
-[81/215] Building C object CMakeFiles/mkwrgimg.dir/src/md5.c.o
-	CC ljs.c
-[82/215] Building C object CMakeFiles/mkwrgimg.dir/src/mkwrgimg.c.o
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkwrgimg.c: In function 'main':
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkwrgimg.c:191:9: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
-  191 |         fread(buf + sizeof(struct wrg_header), st.st_size, 1, infile);
-      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkwrgimg.c:200:9: warning: '__builtin___strncpy_chk' specified bound 32 equals destination size [-Wstringop-truncation]
-  200 |         strncpy(header->signature, signature, sizeof(header->signature));
-      |         ^
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkwrgimg.c:201:9: warning: '__builtin___strncpy_chk' specified bound 32 equals destination size [-Wstringop-truncation]
-  201 |         strncpy(header->devname, dev_name, sizeof(header->signature));
-      |         ^
-[83/215] Building C object CMakeFiles/mktitanimg.dir/src/mktitanimg.c.o
+[75/215] Building C object CMakeFiles/mktitanimg.dir/src/mktitanimg.c.o
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mktitanimg.c: In function 'main':
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mktitanimg.c:404:17: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
   404 |                 fread((void*)&head, sizeof(struct nsp_img_hdr_head),
@@ -965,49 +951,70 @@ make[5]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/li
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mktitanimg.c:529:14: note: at offset 4 into object 'buf' of size 8
   529 |         char buf[8];
       |              ^~~
+[76/215] Building C object CMakeFiles/mkqdimg.dir/src/sha1.c.o
+[77/215] Building C object CMakeFiles/mkwrggimg.dir/src/mkwrggimg.c.o
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkwrggimg.c: In function 'main':
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkwrggimg.c:229:9: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
+  229 |         fread(buf + sizeof(struct wrgg03_header), st.st_size, 1, infile);
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkwrggimg.c:238:9: warning: '__builtin___strncpy_chk' specified bound 32 equals destination size [-Wstringop-truncation]
+  238 |         strncpy(header->signature, signature, sizeof(header->signature));
+      |         ^
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkwrggimg.c:241:9: warning: '__builtin___strncpy_chk' specified bound 16 equals destination size [-Wstringop-truncation]
+  241 |         strncpy(header->version, version, sizeof(header->version));
+      |         ^
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkwrggimg.c:242:9: warning: '__builtin___strncpy_chk' specified bound 16 equals destination size [-Wstringop-truncation]
+  242 |         strncpy(header->model, model, sizeof(header->model));
+      |         ^
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkwrggimg.c:245:9: warning: '__builtin___strncpy_chk' specified bound 16 equals destination size [-Wstringop-truncation]
+  245 |         strncpy(header->buildno, buildno, sizeof(header->buildno));
+      |         ^
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkwrggimg.c:248:9: warning: '__builtin___strncpy_chk' specified bound 32 equals destination size [-Wstringop-truncation]
+  248 |         strncpy(header->devname, devname, sizeof(header->devname));
+      |         ^
+[78/215] Building C object CMakeFiles/mktplinkfw2.dir/src/md5.c.o
+[79/215] Building C object CMakeFiles/mktplinkfw.dir/src/md5.c.o
+[80/215] Building C object CMakeFiles/mktplinkfw2.dir/src/mktplinkfw-lib.c.o
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mktplinkfw-lib.c: In function 'read_to_buf':
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mktplinkfw-lib.c:100:9: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
+  100 |         fread(buf, fdata->file_size, 1, f);
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[81/215] Building C object CMakeFiles/mkwrgimg.dir/src/mkwrgimg.c.o
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkwrgimg.c: In function 'main':
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkwrgimg.c:191:9: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
+  191 |         fread(buf + sizeof(struct wrg_header), st.st_size, 1, infile);
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkwrgimg.c:200:9: warning: '__builtin___strncpy_chk' specified bound 32 equals destination size [-Wstringop-truncation]
+  200 |         strncpy(header->signature, signature, sizeof(header->signature));
+      |         ^
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkwrgimg.c:201:9: warning: '__builtin___strncpy_chk' specified bound 32 equals destination size [-Wstringop-truncation]
+  201 |         strncpy(header->devname, dev_name, sizeof(header->signature));
+      |         ^
+[82/215] Building C object CMakeFiles/mkzcfw.dir/src/cyg_crc32.c.o
+[83/215] Building C object CMakeFiles/mktplinkfw2.dir/src/mktplinkfw2.c.o
 [84/215] Building C object CMakeFiles/mkzcfw.dir/src/mkzcfw.c.o
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkzcfw.c: In function 'read_to_buf':
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkzcfw.c:172:9: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
   172 |         fread(buf, fdata->file_size, 1, f);
       |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-[85/215] Building C object CMakeFiles/mkzcfw.dir/src/cyg_crc32.c.o
-[86/215] Building C object CMakeFiles/mkwrggimg.dir/src/md5.c.o
-	CC mntopts.c
-[87/215] Building C object CMakeFiles/mkzyxelzldfw.dir/src/md5.c.o
-[88/215] Building C object CMakeFiles/motorola-bin.dir/src/motorola-bin.c.o
-[89/215] Building C object CMakeFiles/nec-enc.dir/src/nec-enc.c.o
+[85/215] Building C object CMakeFiles/mkwrggimg.dir/src/md5.c.o
+[86/215] Building C object CMakeFiles/motorola-bin.dir/src/motorola-bin.c.o
+[87/215] Building C object CMakeFiles/mkwrgimg.dir/src/md5.c.o
+[88/215] Building C object CMakeFiles/nec-enc.dir/src/nec-enc.c.o
+	CC read.c
+[89/215] Building C object CMakeFiles/mkzyxelzldfw.dir/src/md5.c.o
 [90/215] Building C object CMakeFiles/nand_ecc.dir/src/nand_ecc.c.o
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/nand_ecc.c: In function 'main':
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/nand_ecc.c:177:17: warning: ignoring return value of 'write' declared with attribute 'warn_unused_result' [-Wunused-result]
   177 |                 write(outfd, page_data, page_size + oob_size);
       |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-	CC parse_num.c
 [91/215] Building C object CMakeFiles/nosimg-enc.dir/src/nosimg-enc.c.o
 [92/215] Building C object CMakeFiles/osbridge-crc.dir/src/osbridge-crc.c.o
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/osbridge-crc.c: In function 'main':
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/osbridge-crc.c:138:9: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
   138 |         fread(buf, buflen, 1, infile);
       |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-[93/215] Building C object CMakeFiles/nec-usbatermfw.dir/src/nec-usbatermfw.c.o
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/nec-usbatermfw.c: In function 'main':
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/nec-usbatermfw.c:277:25: warning: '__builtin___strncpy_chk' output may be truncated copying between 0 and 32 bytes from a string of length 63 [-Wstringop-truncation]
-  277 |                         strncpy(ftype + (FILETYPE_LEN - ftlen), buf, ftlen);
-      |                         ^
-	CC pe.c
-[94/215] Building C object CMakeFiles/mkzynfw.dir/src/mkzynfw.c.o
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkzynfw.c: In function 'write_out_image':
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkzynfw.c:833:26: warning: taking address of packed member of 'struct zyn_rombin_hdr' may result in an unaligned pointer value [-Waddress-of-packed-member]
-  833 |         res = read_magic(&hdr.ocsum);
-      |                          ^~~~~~~~~~
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkzynfw.c: In function 'read_magic':
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkzynfw.c:665:9: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
-  665 |         fread(magic, 2, 1, f);
-      |         ^~~~~~~~~~~~~~~~~~~~~
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkzynfw.c: In function 'write_out_file':
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkzynfw.c:704:17: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
-  704 |                 fread(buf, buflen, 1, f);
-      |                 ^~~~~~~~~~~~~~~~~~~~~~~~
-[95/215] Building C object CMakeFiles/mkzyxelzldfw.dir/src/mkzyxelzldfw.c.o
+[93/215] Building C object CMakeFiles/mkzyxelzldfw.dir/src/mkzyxelzldfw.c.o
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkzyxelzldfw.c: In function 'main':
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkzyxelzldfw.c:803:9: warning: '__builtin_strncpy' output may be truncated copying 31 bytes from a string of length 31 [-Wstringop-truncation]
   803 |         strncpy(fw.kernel_header.model_name, fw.header.model_name,
@@ -1025,15 +1032,30 @@ In function 'parse_firmware',
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkzyxelzldfw.c:395:40: note: 'kernel_offset' was declared here
   395 |         size_t file_size, file_offset, kernel_offset;
       |                                        ^~~~~~~~~~~~~
-[96/215] Building C object CMakeFiles/oseama.dir/src/md5.c.o
+[94/215] Building C object CMakeFiles/mkzynfw.dir/src/mkzynfw.c.o
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkzynfw.c: In function 'write_out_image':
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkzynfw.c:833:26: warning: taking address of packed member of 'struct zyn_rombin_hdr' may result in an unaligned pointer value [-Waddress-of-packed-member]
+  833 |         res = read_magic(&hdr.ocsum);
+      |                          ^~~~~~~~~~
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkzynfw.c: In function 'read_magic':
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkzynfw.c:665:9: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
+  665 |         fread(magic, 2, 1, f);
+      |         ^~~~~~~~~~~~~~~~~~~~~
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkzynfw.c: In function 'write_out_file':
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/mkzynfw.c:704:17: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
+  704 |                 fread(buf, buflen, 1, f);
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~
+	CC resolve.c
+[95/215] Building C object CMakeFiles/nec-usbatermfw.dir/src/nec-usbatermfw.c.o
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/nec-usbatermfw.c: In function 'main':
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/nec-usbatermfw.c:277:25: warning: '__builtin___strncpy_chk' output may be truncated copying between 0 and 32 bytes from a string of length 63 [-Wstringop-truncation]
+  277 |                         strncpy(ftype + (FILETYPE_LEN - ftlen), buf, ftlen);
+      |                         ^
+[96/215] Building C object CMakeFiles/oseama.dir/src/oseama.c.o
 [97/215] Building C object CMakeFiles/ptgen.dir/src/cyg_crc32.c.o
-	CC pf.c
-[98/215] Building C object CMakeFiles/oseama.dir/src/oseama.c.o
-	CC ps.c
-[99/215] Building C object CMakeFiles/sign_dlink_ru.dir/src/sign_dlink_ru.c.o
-	CC setflags.c
-[100/215] Building C object CMakeFiles/otrx.dir/src/otrx.c.o
-[101/215] Building C object CMakeFiles/pc1crypt.dir/src/pc1crypt.c.o
+	CC save.c
+[98/215] Building C object CMakeFiles/oseama.dir/src/md5.c.o
+[99/215] Building C object CMakeFiles/pc1crypt.dir/src/pc1crypt.c.o
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/pc1crypt.c: In function 'pc1_init':
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/pc1crypt.c:167:19: warning: pointer targets in passing argument 1 of 'strcpy' differ in signedness [-Wpointer-sign]
   167 |         strcpy(pc1->cle, "Remsaalps!123456");
@@ -1051,8 +1073,9 @@ In file included from /usr/include/features.h:539,
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/pc1crypt.c:315:17: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
   315 |                 fread(buf, datalen, 1, infile);
       |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-	CC setversion.c
-[102/215] Building C object CMakeFiles/seama.dir/src/seama.c.o
+[100/215] Building C object CMakeFiles/otrx.dir/src/otrx.c.o
+	CC tag.c
+[101/215] Building C object CMakeFiles/seama.dir/src/seama.c.o
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/seama.c: In function 'extract_file':
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/seama.c:423:25: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
   423 |                         fread(&shdr, sizeof(shdr), 1, ifh);
@@ -1063,20 +1086,35 @@ In file included from /usr/include/features.h:539,
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/seama.c:443:33: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
   443 |                                 fread(buf, sizeof(char), msize, ifh);
       |                                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-[103/215] Building C object CMakeFiles/seama.dir/src/md5.c.o
+[102/215] Building C object CMakeFiles/seama.dir/src/md5.c.o
+tag.c: In function 'blkid_parse_tag_string':
+tag.c:231:28: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  231 |         if (!token || !(cp = strchr(token, '=')))
+      |                            ^
+[103/215] Building C object CMakeFiles/sign_dlink_ru.dir/src/sign_dlink_ru.c.o
 [104/215] Building C object CMakeFiles/spw303v.dir/src/spw303v.c.o
-	CC uuid.c
-[105/215] Building C object CMakeFiles/ptgen.dir/src/ptgen.c.o
-[106/215] Building C object CMakeFiles/sign_dlink_ru.dir/src/md5.c.o
-	CC ostype.c
-[107/215] Building C object CMakeFiles/tplink-safeloader.dir/src/md5.c.o
-[108/215] Building C object CMakeFiles/trx2usr.dir/src/trx2usr.c.o
-	CC percent.c
-[109/215] Building C object CMakeFiles/trx2edips.dir/src/trx2edips.c.o
-[110/215] Building C object CMakeFiles/trx.dir/src/trx.c.o
-	CC crypto_mode.c
-[111/215] Building C object CMakeFiles/srec2bin.dir/src/srec2bin.c.o
-[112/215] Building C object CMakeFiles/uimage_sgehdr.dir/src/uimage_sgehdr.c.o
+[105/215] Building C object CMakeFiles/sign_dlink_ru.dir/src/md5.c.o
+	CC version.c
+[106/215] Building C object CMakeFiles/ptgen.dir/src/ptgen.c.o
+	GEN_LIB libblkid.a
+[107/215] Building C object CMakeFiles/trx2edips.dir/src/trx2edips.c.o
+[108/215] Building C object CMakeFiles/tplink-safeloader.dir/src/md5.c.o
+[109/215] Building C object CMakeFiles/srec2bin.dir/src/srec2bin.c.o
+[110/215] Building C object CMakeFiles/trx2usr.dir/src/trx2usr.c.o
+[111/215] Building C object CMakeFiles/trx.dir/src/trx.c.o
+[112/215] Building C object CMakeFiles/uimage_padhdr.dir/src/uimage_padhdr.c.o
+	SUBST libblkid.3
+make[5]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/lib/blkid'
+making all in lib/support
+make[5]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/lib/support'
+[113/215] Building C object CMakeFiles/wrt400n.dir/src/cyg_crc32.c.o
+	CC cstring.c
+[114/215] Building C object CMakeFiles/wrt400n.dir/src/wrt400n.c.o
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/wrt400n.c: In function 'main':
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/wrt400n.c:313:9: warning: ignoring return value of 'write' declared with attribute 'warn_unused_result' [-Wunused-result]
+  313 |         write(outfd, buf, totalsize);
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[115/215] Building C object CMakeFiles/uimage_sgehdr.dir/src/uimage_sgehdr.c.o
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/uimage_sgehdr.c: In function 'main':
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/uimage_sgehdr.c:152:9: warning: '__builtin___strncpy_chk' specified bound 16 equals destination size [-Wstringop-truncation]
   152 |         strncpy(imgh->sgeih_sv, sversion, sizeof(imgh->sgeih_sv));
@@ -1084,30 +1122,16 @@ In file included from /usr/include/features.h:539,
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/uimage_sgehdr.c:153:9: warning: '__builtin___strncpy_chk' specified bound 16 equals destination size [-Wstringop-truncation]
   153 |         strncpy(imgh->sgeih_hv, hversion, sizeof(imgh->sgeih_hv));
       |         ^
-[113/215] Building C object CMakeFiles/uimage_padhdr.dir/src/uimage_padhdr.c.o
-[114/215] Building C object CMakeFiles/wrt400n.dir/src/wrt400n.c.o
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/wrt400n.c: In function 'main':
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/wrt400n.c:313:9: warning: ignoring return value of 'write' declared with attribute 'warn_unused_result' [-Wunused-result]
-  313 |         write(outfd, buf, totalsize);
-      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
-[115/215] Building C object CMakeFiles/wrt400n.dir/src/cyg_crc32.c.o
-	CC fgetproject.c
 [116/215] Building C object CMakeFiles/zyimage.dir/src/zyimage.c.o
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/zyimage.c: In function 'main':
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/zyimage.c:126:5: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
   126 |     fread(&oldsign, sizeof(oldsign), 1, f);
       |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 [117/215] Building C object CMakeFiles/xorimage.dir/src/xorimage.c.o
-	CC fsetproject.c
-[118/215] Building C object CMakeFiles/tplink-safeloader.dir/src/tplink-safeloader.c.o
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/tplink-safeloader.c: In function 'firmware_info':
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/tplink-safeloader.c:4314:17: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
- 4314 |                 fread(&vendor_size, sizeof(uint32_t), 1, input_file);
-      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/tplink-safeloader.c:4317:17: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
- 4317 |                 fread(buf, vendor_size, 1, input_file);
-      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-[119/215] Building C object CMakeFiles/zytrx.dir/src/zytrx.c.o
+	CC mkquota.c
+[118/215] Linking C executable add_header
+[119/215] Building C object CMakeFiles/zyxbcm.dir/src/zyxbcm.c.o
+[120/215] Building C object CMakeFiles/zytrx.dir/src/zytrx.c.o
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/zytrx.c: In function 'main':
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/zytrx.c:218:9: warning: ignoring return value of 'write' declared with attribute 'warn_unused_result' [-Wunused-result]
   218 |         write(fdout, &h, sizeof(h));
@@ -1115,121 +1139,123 @@ In file included from /usr/include/features.h:539,
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/zytrx.c:219:9: warning: ignoring return value of 'write' declared with attribute 'warn_unused_result' [-Wunused-result]
   219 |         write(fdout, input_file, file_len);
       |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-[120/215] Linking C executable add_header
-[121/215] Linking C executable addpattern
-[122/215] Building C object CMakeFiles/xiaomifw.dir/src/xiaomifw.c.o
+[121/215] Linking C executable asustrx
+[122/215] Linking C executable addpattern
+[123/215] Building C object CMakeFiles/zycast.dir/src/zycast.c.o
+[124/215] Building C object CMakeFiles/xiaomifw.dir/src/xiaomifw.c.o
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/xiaomifw.c: In function 'xiaomifw_create':
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/xiaomifw.c:477:25: warning: '__builtin_strncpy' specified bound 32 equals destination size [-Wstringop-truncation]
   477 |                         strncpy(header.name, p, sizeof(header.name));
       |                         ^
 /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/xiaomifw.c:477:25: warning: '__builtin_strncpy' specified bound 32 equals destination size [-Wstringop-truncation]
-[123/215] Linking C executable asustrx
-[124/215] Linking C executable asusuimage
 [125/215] Linking C executable avm-wasp-checksum
-[126/215] Linking C executable bcm4908kernel
+[126/215] Linking C executable asusuimage
 [127/215] Linking C executable bcm4908asus
-[128/215] Linking C executable bcmblob
-[129/215] Building C object CMakeFiles/zycast.dir/src/zycast.c.o
-[130/215] Building C object CMakeFiles/zyxbcm.dir/src/zyxbcm.c.o
-[131/215] Linking C executable buffalo-enc
-[132/215] Linking C executable buffalo-tftp
-[133/215] Linking C executable bcmclm
-	CC encoding.c
-[134/215] Linking C executable buffalo-tag
-[135/215] Linking C executable dgn3500sum
-[136/215] Linking C executable dgfirmware
+[128/215] Linking C executable bcm4908kernel
+[129/215] Linking C executable bcmblob
+[130/215] Linking C executable bcmclm
+[131/215] Linking C executable buffalo-tag
+[132/215] Linking C executable buffalo-enc
+[133/215] Linking C executable buffalo-tftp
+[134/215] Linking C executable dgn3500sum
+[135/215] Linking C executable dgfirmware
+[136/215] Linking C executable edimax_fw_header
 [137/215] Linking C executable dns313-header
-[138/215] Linking C executable edimax_fw_header
-[139/215] Linking C executable encode_crc
-[140/215] Linking C executable hcsmakeimage
-[141/215] Linking C executable fix-u-media-header
-[142/215] Linking C executable iptime-naspkg
-[143/215] Linking C executable iptime-crc32
-[144/215] Linking C executable imagetag
+[138/215] Linking C executable encode_crc
+[139/215] Linking C executable hcsmakeimage
+[140/215] Linking C executable fix-u-media-header
+[141/215] Linking C executable imagetag
+[142/215] Linking C executable iptime-crc32
+[143/215] Building C object CMakeFiles/tplink-safeloader.dir/src/tplink-safeloader.c.o
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/tplink-safeloader.c: In function 'firmware_info':
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/tplink-safeloader.c:4314:17: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
+ 4314 |                 fread(&vendor_size, sizeof(uint32_t), 1, input_file);
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/src/tplink-safeloader.c:4317:17: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
+ 4317 |                 fread(buf, vendor_size, 1, input_file);
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[144/215] Linking C executable iptime-naspkg
 [145/215] Linking C executable jcgimage
-[146/215] Linking C executable lzma2eva
-[147/215] Linking C executable linksys-addfwhdr
-[148/215] Linking C executable lxlfw
-	CC errcode.c
+[146/215] Linking C executable lxlfw
+[147/215] Linking C executable lzma2eva
+[148/215] Linking C executable linksys-addfwhdr
+	CC plausible.c
 [149/215] Linking C executable mkbrncmdline
 [150/215] Linking C executable makeamitbin
-[151/215] Linking C executable mkbuffaloimg
-[152/215] Linking C executable mkbrnimg
-[153/215] Linking C executable mkcasfw
-[154/215] Linking C executable dlink-sge-image
-[155/215] Linking C executable mkcameofw
-[156/215] Linking C executable cros-vbutil
-[157/215] Linking C executable mkchkimg
+[151/215] Linking C executable mkbrnimg
+[152/215] Linking C executable mkcameofw
+[153/215] Linking C executable mkbuffaloimg
+[154/215] Linking C executable mkchkimg
+[155/215] Linking C executable cros-vbutil
+[156/215] Linking C executable mkcasfw
+[157/215] Linking C executable mkdapimg
 [158/215] Linking C executable mkcsysimg
-[159/215] Linking C executable mkedimaximg
-[160/215] Linking C executable mkdhpimg
-[161/215] Linking C executable mkdapimg2
-[162/215] Linking C executable mkdapimg
-[163/215] Linking C executable mkdniimg
-[164/215] Linking C executable mkdlinkfw
-	GEN_LIB libe2p.a
+[159/215] Linking C executable mkdhpimg
+[160/215] Linking C executable mkdapimg2
+[161/215] Linking C executable mkdniimg
+[162/215] Linking C executable mkdlinkfw
+[163/215] Linking C executable mkedimaximg
+[164/215] Linking C executable mkfwimage
 [165/215] Linking C executable mkfwimage2
-[166/215] Linking C executable mkfwimage
-[167/215] Linking C executable mkh3cvfs
-[168/215] Linking C executable mkheader_gemtek
-[169/215] Linking C executable mkh3cimg
+	CC profile.c
+[166/215] Linking C executable mkheader_gemtek
+[167/215] Linking C executable mkh3cimg
+[168/215] Linking C executable mkh3cvfs
+[169/215] Linking C executable mkhilinkfw
 [170/215] Linking C executable mkmerakifw
-[171/215] Linking C executable mkhilinkfw
+profile.c: In function 'profile_set_default':
+profile.c:425:21: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  425 |                 end = strchr(in, '\n');
+      |                     ^
+[171/215] Linking C executable mkmylofw
 [172/215] Linking C executable mkmerakifw-old
-[173/215] Linking C executable mkporayfw
-[174/215] Linking C executable mkqdimg
-[175/215] Linking C executable mkmylofw
-[176/215] Linking C executable mkplanexfw
-[177/215] Linking C executable mkrasimage
-[178/215] Linking C executable mktitanimg
-[179/215] Linking C executable mktplinkfw
-[180/215] Linking C executable mktplinkfw2
+[173/215] Linking C executable mkqdimg
+[174/215] Linking C executable mkplanexfw
+[175/215] Linking C executable mkrtn56uimg
+[176/215] Linking C executable dlink-sge-image
+[177/215] Linking C executable mkporayfw
+[178/215] Linking C executable mkrasimage
+[179/215] Linking C executable mksenaofw
+[180/215] Linking C executable mksercommfw
 [181/215] Linking C executable mkwrggimg
-make[5]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/lib/e2p'
-making all in lib/blkid
-[182/215] Linking C executable mksercommfw
-make[5]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/lib/blkid'
-[183/215] Linking C executable mkrtn56uimg
-[184/215] Linking C executable mksenaofw
-[185/215] Linking C executable mkwrgimg
-	CP blkid.h
+[182/215] Linking C executable mktplinkfw
+[183/215] Linking C executable mktitanimg
+[184/215] Linking C executable mkwrgimg
+[185/215] Linking C executable mktplinkfw2
 [186/215] Linking C executable mkzcfw
-	CC cache.c
 [187/215] Linking C executable motorola-bin
-[188/215] Linking C executable nec-enc
+[188/215] Linking C executable mkzynfw
 [189/215] Linking C executable nand_ecc
 [190/215] Linking C executable mkzyxelzldfw
-[191/215] Linking C executable mkzynfw
-[192/215] Linking C executable nec-usbatermfw
-[193/215] Linking C executable osbridge-crc
-[194/215] Linking C executable oseama
-[195/215] Linking C executable nosimg-enc
-[196/215] Linking C executable pc1crypt
-[197/215] Linking C executable ptgen
-[198/215] Linking C executable otrx
-[199/215] Linking C executable srec2bin
-[200/215] Linking C executable sign_dlink_ru
-[201/215] Linking C executable seama
-[202/215] Linking C executable spw303v
-[203/215] Linking C executable trx2edips
-	CC dev.c
-[204/215] Linking C executable tplink-safeloader
-[205/215] Linking C executable trx
-[206/215] Linking C executable uimage_padhdr
+[191/215] Linking C executable nosimg-enc
+[192/215] Linking C executable nec-enc
+[193/215] Linking C executable nec-usbatermfw
+[194/215] Linking C executable osbridge-crc
+[195/215] Linking C executable otrx
+[196/215] Linking C executable oseama
+[197/215] Linking C executable seama
+[198/215] Linking C executable sign_dlink_ru
+[199/215] Linking C executable pc1crypt
+[200/215] Linking C executable ptgen
+[201/215] Linking C executable spw303v
+[202/215] Linking C executable trx2edips
+[203/215] Linking C executable srec2bin
+[204/215] Linking C executable trx
+[205/215] Linking C executable uimage_sgehdr
+[206/215] Linking C executable xiaomifw
 [207/215] Linking C executable wrt400n
-[208/215] Linking C executable trx2usr
-[209/215] Linking C executable uimage_sgehdr
-[210/215] Linking C executable xiaomifw
-[211/215] Linking C executable xorimage
-[212/215] Linking C executable zycast
-[213/215] Linking C executable zyimage
-[214/215] Linking C executable zyxbcm
-[215/215] Linking C executable zytrx
+[208/215] Linking C executable xorimage
+[209/215] Linking C executable trx2usr
+[210/215] Linking C executable uimage_padhdr
+[211/215] Linking C executable tplink-safeloader
+[212/215] Linking C executable zytrx
+[213/215] Linking C executable zyxbcm
+[214/215] Linking C executable zycast
+[215/215] Linking C executable zyimage
 touch /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/.built
-MAKEFLAGS="--jobserver-auth=fifo:/builder/tmp/GMfifo70208" /builder/openwrt/staging_dir/host/bin/ninja   -C /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340 install
+MAKEFLAGS="--jobserver-auth=fifo:/builder/tmp/GMfifo70124" /builder/openwrt/staging_dir/host/bin/ninja   -C /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340 install
 ninja: Entering directory `/builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340'
 [0/1] Install the project...
-	CC devname.c
 -- Install configuration: "Release"
 -- Installing: /builder/openwrt/staging_dir/host/bin/add_header
 -- Installing: /builder/openwrt/staging_dir/host/bin/addpattern
@@ -1328,33 +1354,7 @@ mkdir -p /builder/openwrt/staging_dir/host/stamp
 touch /builder/openwrt/build_dir/host/firmware-utils-2025.08.03~950f8340/.built
 touch /builder/openwrt/staging_dir/host/stamp/.firmware-utils_installed 
 make[2]: Leaving directory '/builder/openwrt/tools/firmware-utils'
-time: tools/firmware-utils/compile#17.74#3.86#6.99
-	CC devno.c
-	CC getsize.c
-	CC llseek.c
-	CC probe.c
-	CC read.c
-	CC resolve.c
-	CC save.c
-	CC tag.c
-tag.c: In function 'blkid_parse_tag_string':
-tag.c:231:28: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
-  231 |         if (!token || !(cp = strchr(token, '=')))
-      |                            ^
-	CC version.c
-	GEN_LIB libblkid.a
-	SUBST libblkid.3
-make[5]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/lib/blkid'
-making all in lib/support
-make[5]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/lib/support'
-	CC cstring.c
-	CC mkquota.c
-	CC plausible.c
-	CC profile.c
-profile.c: In function 'profile_set_default':
-profile.c:425:21: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
-  425 |                 end = strchr(in, '\n');
-      |                     ^
+time: tools/firmware-utils/compile#12.42#1.75#4.46
 	CC parse_qtype.c
 	CC print_fs_flags.c
 	CC profile_helpers.c
@@ -1738,7 +1738,7 @@ make[4]: [Makefile:396: docs] Error 1 (ignored)
 make[4]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
 make[3]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
 touch /builder/openwrt/build_dir/host/e2fsprogs-1.47.2/.built
-CFLAGS="-O2 -I/builder/openwrt/staging_dir/host/include  -DPIC -fPIC" CPPFLAGS="-I/builder/openwrt/staging_dir/host/include " CXXFLAGS="-O2 -I/builder/openwrt/staging_dir/host/include " LDFLAGS="-L/builder/openwrt/staging_dir/host/lib " make --jobserver-auth=fifo:/builder/tmp/GMfifo70208  -C /builder/openwrt/build_dir/host/e2fsprogs-1.47.2/.   install
+CFLAGS="-O2 -I/builder/openwrt/staging_dir/host/include  -DPIC -fPIC" CPPFLAGS="-I/builder/openwrt/staging_dir/host/include " CXXFLAGS="-O2 -I/builder/openwrt/staging_dir/host/include " LDFLAGS="-L/builder/openwrt/staging_dir/host/lib " make --jobserver-auth=fifo:/builder/tmp/GMfifo70124  -C /builder/openwrt/build_dir/host/e2fsprogs-1.47.2/.   install
 make[3]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
 making install-shlibs in lib/et
 make[4]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
@@ -1766,19 +1766,19 @@ make[4]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/li
 make[4]: Nothing to be done for 'install-shlibs'.
 make[4]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/lib/blkid'
 making install-shlibs in lib/support
-make[4]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/lib/support'
-make[4]: Nothing to be done for 'install-shlibs'.
-make[4]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/lib/support'
 make[4]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
 make[4]: 'lib/ext2fs/ext2_types.h' is up to date.
 make[4]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
-making install-shlibs in lib/ext2fs
-make[4]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/lib/ext2fs'
+make[4]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/lib/support'
 make[4]: Nothing to be done for 'install-shlibs'.
-make[4]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/lib/ext2fs'
+make[4]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/lib/support'
+making install-shlibs in lib/ext2fs
 make[4]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
 make[4]: 'lib/blkid/blkid_types.h' is up to date.
 make[4]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
+make[4]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/lib/ext2fs'
+make[4]: Nothing to be done for 'install-shlibs'.
+make[4]: Leaving directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2/lib/ext2fs'
 make[3]: [Makefile:399: install-doc-libs] Error 1 (ignored)
 make[4]: Entering directory '/builder/openwrt/build_dir/host/e2fsprogs-1.47.2'
 make[4]: 'lib/uuid/uuid_types.h' is up to date.
@@ -1996,5 +1996,5 @@ mkdir -p /builder/openwrt/staging_dir/host/stamp
 touch /builder/openwrt/build_dir/host/e2fsprogs-1.47.2/.built
 touch /builder/openwrt/staging_dir/host/stamp/.e2fsprogs_installed 
 make[2]: Leaving directory '/builder/openwrt/tools/e2fsprogs'
-time: tools/e2fsprogs/compile#34.06#11.21#32.62
+time: tools/e2fsprogs/compile#25.13#4.82#21.57
 make[1]: Leaving directory '/builder/openwrt'

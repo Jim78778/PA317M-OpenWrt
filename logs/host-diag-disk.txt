@@ -1,35 +1,41 @@
 === expand diag mount_type=lvm-loop ===
 pwd=/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt builder=/builder
 Filesystem                 Size  Used Avail Use% Mounted on
-/dev/root                  145G   20G  126G  14% /
-/dev/root                  145G   20G  126G  14% /
+/dev/mapper/cow-root       145G   19G  126G  13% /
+/dev/mapper/cow-root       145G   19G  126G  13% /
 /dev/mapper/github-runner  132G  2.6G  130G   2% /builder
 Filesystem                  Inodes  IUsed    IFree IUse% Mounted on
-/dev/root                 18690560 229080 18461480    2% /
-/dev/root                 18690560 229080 18461480    2% /
+/dev/mapper/cow-root      18690560 229088 18461472    2% /
+/dev/mapper/cow-root      18690560 229088 18461472    2% /
 /dev/mapper/github-runner 69201920      3 69201917    1% /builder
-NAME              SIZE TYPE FSTYPE      MOUNTPOINT
-loop6             128G loop LVM2_member 
-└─github-runner   132G lvm  xfs         /builder
-loop7               4G loop LVM2_member 
-└─github-runner   132G lvm  xfs         /builder
-sda               150G disk             
-├─sda1          148.9G part ext4        /
-├─sda13          1023M part ext4        /boot
-├─sda14             4M part             
-└─sda15           106M part vfat        /boot/efi
+NAME              SIZE TYPE FSTYPE          MOUNTPOINT
+loop0            32.5M loop squashfs        /snap/snapd/28332
+loop1              74M loop squashfs        /snap/core22/3177
+loop6             128G loop LVM2_member     
+└─github-runner   132G lvm  xfs             /builder
+loop7               4G loop LVM2_member     
+└─github-runner   132G lvm  xfs             /builder
+zram0               3G disk swap            
+nvme0n1           150G disk                 
+├─nvme0n1p1     148.9G part ext4            
+│ └─cow-root    148.9G dm   ext4            /
+├─nvme0n1p13     1023M part ext4            /boot
+├─nvme0n1p14        4M part                 
+└─nvme0n1p15      106M part vfat            /boot/efi
+nvme1n1         220.7G disk DM_snapshot_cow 
+└─cow-root      148.9G dm   ext4            /
 === top-level dirs on / ===
-20G	/
+19G	/
 13G	/usr
-1.8G	/home
-1.4G	/opt
+1.4G	/home
+1.1G	/opt
 830M	/etc
-628M	/var
+754M	/var
 67M	/mnt
 13M	/root
 808K	/imagegeneration
-56K	/tmp
+64K	/tmp
+20K	/snap
 16K	/lost+found
-8.0K	/snap
 4.0K	/srv
 4.0K	/media

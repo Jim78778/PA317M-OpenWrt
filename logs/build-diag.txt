@@ -1,18 +1,18 @@
-=== build diag 2027-01-02T19:07:30Z ===
+=== build diag 2027-01-02T21:04:43Z ===
 pwd=/builder/openwrt
 Filesystem                 Size  Used Avail Use% Mounted on
-/dev/root                  145G  139G  5.7G  97% /
-/dev/mapper/github-runner  132G  132G  236K 100% /builder
+/dev/mapper/cow-root       145G   33G  113G  23% /
+/dev/mapper/github-runner  132G   16G  117G  12% /builder
                total        used        free      shared  buff/cache   available
-Mem:            15Gi       1.8Gi       2.1Gi        50Mi        12Gi        13Gi
-Swap:          2.0Gi       128Ki       2.0Gi
+Mem:            15Gi       2.0Gi       966Mi        49Mi        12Gi        13Gi
+Swap:          2.0Gi       140Ki       2.0Gi
 === PATH ===
 /snap/bin:/home/runner/.local/bin:/opt/pipx_bin:/home/runner/.cargo/bin:/home/runner/.config/composer/vendor/bin:/usr/local/.ghcup/bin:/home/runner/.dotnet/tools:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
 === du ===
-785M	/builder/openwrt/staging_dir
-130G	/builder/openwrt/build_dir
+797M	/builder/openwrt/staging_dir
+12G	/builder/openwrt/build_dir
 867M	/builder/openwrt/dl
-8.0M	/builder/openwrt/bin
+8.5M	/builder/openwrt/bin
 2.1M	/builder/openwrt/tools
 75M	/builder/openwrt/tmp
 === bin/targets ===
@@ -26,45 +26,45 @@ Swap:          2.0Gi       128Ki       2.0Gi
 /builder/openwrt/bin/targets/mediatek/filogic/mt7988-ram-comb-bl2.bin
 === staging_dir/host/bin (links) ===
 total 131248
-drwxr-xr-x  2 runner runner     8192 Jan  2 18:54 .
-drwxr-xr-x 13 runner runner      191 Jan  2 18:09 ..
--rwxr-xr-x  1 runner runner       75 Jan  2 17:53 aclocal
-lrwxrwxrwx  1 runner runner        7 Jan  2 17:53 aclocal-1.11 -> aclocal
-lrwxrwxrwx  1 runner runner        7 Jan  2 17:53 aclocal-1.12 -> aclocal
-lrwxrwxrwx  1 runner runner        7 Jan  2 17:53 aclocal-1.13 -> aclocal
-lrwxrwxrwx  1 runner runner        7 Jan  2 17:53 aclocal-1.14 -> aclocal
-lrwxrwxrwx  1 runner runner        7 Jan  2 17:53 aclocal-1.15 -> aclocal
-lrwxrwxrwx  1 runner runner        7 Jan  2 17:53 aclocal-1.16 -> aclocal
--rwxr-xr-x  1 runner runner    36498 Jan  2 17:53 aclocal.real
--rwxr-xr-x  1 runner runner    16728 Jan  2 18:08 add_header
--rwxr-xr-x  1 runner runner    17376 Jan  2 18:08 addpattern
--rwxr-xr-x  1 runner runner     8682 Jan  2 17:52 ar-tool
--rwxr-xr-x  1 runner runner    16696 Jan  2 18:08 asustrx
--rwxr-xr-x  1 runner runner    42488 Jan  2 18:08 asusuimage
--rwxr-xr-x  1 runner runner    15429 Jan  2 17:52 autoconf
--rwxr-xr-x  1 runner runner     9275 Jan  2 17:52 autoheader
--rwxr-xr-x  1 runner runner    34000 Jan  2 17:52 autom4te
--rwxr-xr-x  2 runner runner   262195 Jan  2 17:53 automake
--rwxr-xr-x  2 runner runner   262195 Jan  2 17:53 automake-1.16
--rwxr-xr-x  1 runner runner    27383 Jan  2 17:52 autoreconf
--rwxr-xr-x  1 runner runner    17521 Jan  2 17:52 autoscan
--rwxr-xr-x  1 runner runner    34384 Jan  2 17:52 autoupdate
--rwxr-xr-x  1 runner runner    16792 Jan  2 18:08 avm-wasp-checksum
-lrwxrwxrwx  1 runner runner       12 Jan  2 17:49 awk -> /usr/bin/awk
--rwxr-xr-x  1 runner runner   347112 Jan  2 18:08 badblocks
-lrwxrwxrwx  1 runner runner       13 Jan  2 17:28 bash -> /usr/bin/bash
--rwxr-xr-x  1 runner runner   104872 Jan  2 18:03 bc
--rwxr-xr-x  1 runner runner    16992 Jan  2 18:08 bcm4908asus
--rwxr-xr-x  1 runner runner    16616 Jan  2 18:08 bcm4908kernel
--rwxr-xr-x  1 runner runner    17136 Jan  2 18:08 bcmblob
--rwxr-xr-x  1 runner runner    17048 Jan  2 18:08 bcmclm
--rwxr-xr-x  1 runner runner   639816 Jan  2 18:00 bison
--rwxr-xr-x  1 runner runner    77368 Jan  2 18:08 blkid
--rwxr-xr-x  1 runner runner    30392 Jan  2 18:08 buffalo-enc
--rwxr-xr-x  1 runner runner    30640 Jan  2 18:08 buffalo-tag
--rwxr-xr-x  1 runner runner    25824 Jan  2 18:08 buffalo-tftp
-lrwxrwxrwx  1 runner runner       14 Jan  2 17:49 bzip2 -> /usr/bin/bzip2
--rwxr-xr-x  1 runner runner 18921736 Jan  2 18:07 ccmake
+drwxr-xr-x  2 runner runner     8192 Jan  2 20:59 .
+drwxr-xr-x 13 runner runner      191 Jan  2 20:29 ..
+-rwxr-xr-x  1 runner runner       75 Jan  2 20:18 aclocal
+lrwxrwxrwx  1 runner runner        7 Jan  2 20:18 aclocal-1.11 -> aclocal
+lrwxrwxrwx  1 runner runner        7 Jan  2 20:18 aclocal-1.12 -> aclocal
+lrwxrwxrwx  1 runner runner        7 Jan  2 20:18 aclocal-1.13 -> aclocal
+lrwxrwxrwx  1 runner runner        7 Jan  2 20:18 aclocal-1.14 -> aclocal
+lrwxrwxrwx  1 runner runner        7 Jan  2 20:18 aclocal-1.15 -> aclocal
+lrwxrwxrwx  1 runner runner        7 Jan  2 20:18 aclocal-1.16 -> aclocal
+-rwxr-xr-x  1 runner runner    36498 Jan  2 20:18 aclocal.real
+-rwxr-xr-x  1 runner runner    16728 Jan  2 20:28 add_header
+-rwxr-xr-x  1 runner runner    17376 Jan  2 20:28 addpattern
+-rwxr-xr-x  1 runner runner     8682 Jan  2 20:18 ar-tool
+-rwxr-xr-x  1 runner runner    16696 Jan  2 20:28 asustrx
+-rwxr-xr-x  1 runner runner    42488 Jan  2 20:28 asusuimage
+-rwxr-xr-x  1 runner runner    15429 Jan  2 20:18 autoconf
+-rwxr-xr-x  1 runner runner     9275 Jan  2 20:18 autoheader
+-rwxr-xr-x  1 runner runner    34000 Jan  2 20:18 autom4te
+-rwxr-xr-x  2 runner runner   262195 Jan  2 20:18 automake
+-rwxr-xr-x  2 runner runner   262195 Jan  2 20:18 automake-1.16
+-rwxr-xr-x  1 runner runner    27383 Jan  2 20:18 autoreconf
+-rwxr-xr-x  1 runner runner    17521 Jan  2 20:18 autoscan
+-rwxr-xr-x  1 runner runner    34384 Jan  2 20:18 autoupdate
+-rwxr-xr-x  1 runner runner    16792 Jan  2 20:28 avm-wasp-checksum
+lrwxrwxrwx  1 runner runner       12 Jan  2 20:15 awk -> /usr/bin/awk
+-rwxr-xr-x  1 runner runner   347112 Jan  2 20:28 badblocks
+lrwxrwxrwx  1 runner runner       13 Jan  2 19:29 bash -> /usr/bin/bash
+-rwxr-xr-x  1 runner runner   104872 Jan  2 20:24 bc
+-rwxr-xr-x  1 runner runner    16992 Jan  2 20:28 bcm4908asus
+-rwxr-xr-x  1 runner runner    16616 Jan  2 20:28 bcm4908kernel
+-rwxr-xr-x  1 runner runner    17136 Jan  2 20:28 bcmblob
+-rwxr-xr-x  1 runner runner    17048 Jan  2 20:28 bcmclm
+-rwxr-xr-x  1 runner runner   639816 Jan  2 20:22 bison
+-rwxr-xr-x  1 runner runner    77368 Jan  2 20:28 blkid
+-rwxr-xr-x  1 runner runner    30392 Jan  2 20:28 buffalo-enc
+-rwxr-xr-x  1 runner runner    30640 Jan  2 20:28 buffalo-tag
+-rwxr-xr-x  1 runner runner    25824 Jan  2 20:28 buffalo-tftp
+lrwxrwxrwx  1 runner runner       14 Jan  2 20:15 bzip2 -> /usr/bin/bzip2
+-rwxr-xr-x  1 runner runner 18921736 Jan  2 20:28 ccmake
 === host install/cp flavor ===
 /usr/bin/install
 /bin/install
@@ -73,69 +73,69 @@ lrwxrwxrwx  1 runner runner       14 Jan  2 17:49 bzip2 -> /usr/bin/bzip2
 lrwxrwxrwx 1 root root 34 Mar 30  2026 /usr/bin/install -> ../lib/cargo/bin/coreutils/install
 install (uutils coreutils) 0.10.0
 === uutils cargo dir ===
-total 1326640
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 [
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 arch
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 b2sum
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 b3sum
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 base32
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 base64
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 basename
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 basenc
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 cat
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 chcon
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 chgrp
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 chmod
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 chown
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 chroot
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 cksum
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 comm
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 cp
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 csplit
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 cut
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 date
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 dd
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 df
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 dir
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 dircolors
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 dirname
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 du
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 echo
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 env
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 expand
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 expr
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 factor
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 false
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 fmt
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 fold
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 groups
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 hashsum
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 head
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 hostid
--rwxr-xr-x 116 root root 11811200 Dec 11 15:25 id
+total 1326180
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 [
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 arch
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 b2sum
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 b3sum
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 base32
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 base64
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 basename
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 basenc
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 cat
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 chcon
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 chgrp
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 chmod
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 chown
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 chroot
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 cksum
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 comm
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 cp
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 csplit
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 cut
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 date
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 dd
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 df
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 dir
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 dircolors
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 dirname
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 du
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 echo
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 env
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 expand
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 expr
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 factor
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 false
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 fmt
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 fold
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 groups
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 hashsum
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 head
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 hostid
+-rwxr-xr-x 116 root root 11807104 Sep  3 08:01 id
 === prereq stamps / tmp info ===
--rw-r--r-- 1 runner runner 0 Jan  2 17:29 /builder/openwrt/staging_dir/host/.prereq-build
-total 63120
-drwxr-xr-x  5 runner runner    12288 Jan  2 19:00 .
-drwxr-xr-x 21 runner runner     4096 Jan  2 18:58 ..
--rw-r--r--  1 runner runner        0 Jan  2 17:30 .ELFkickers-3.2.tar.gz.flock
--rw-r--r--  1 runner runner        0 Jan  2 17:35 .arm-trusted-firmware-mediatek-2024.01.17~bacca82a.tar.zst.flock
--rw-r--r--  1 runner runner        0 Jan  2 17:30 .autoconf-2.71.tar.gz.flock
--rw-r--r--  1 runner runner        0 Jan  2 17:30 .autoconf-archive-2023.02.20.tar.xz.flock
--rw-r--r--  1 runner runner        0 Jan  2 17:30 .automake-1.16.5.tar.gz.flock
--rw-r--r--  1 runner runner        0 Jan  2 17:42 .backports-6.12.44.tar.xz.flock
--rw-r--r--  1 runner runner        0 Jan  2 17:30 .bc-1.07.1.tar.gz.flock
--rw-r--r--  1 runner runner        0 Jan  2 17:35 .binutils-2.42.tar.xz.flock
--rw-r--r--  1 runner runner        0 Jan  2 17:30 .bison-3.8.2.tar.gz.flock
--rw-r--r--  1 runner runner        0 Jan  2 17:35 .broadcom-wl-4.150.10.5.tar.bz2.flock
--rw-r--r--  1 runner runner        0 Jan  2 17:38 .broadcom-wl-5.100.138.tar.bz2.flock
--rw-r--r--  1 runner runner        0 Jan  2 18:08 .build
--rw-r--r--  1 runner runner        0 Jan  2 17:36 .busybox-1.36.1.tar.bz2.flock
--rw-r--r--  1 runner runner        0 Jan  2 17:36 .ca-certificates_20250419.tar.xz.flock
--rw-r--r--  1 runner runner        0 Jan  2 17:35 .cgi-io-2022.08.10~901b0f04.tar.zst.flock
--rw-r--r--  1 runner runner        0 Jan  2 17:30 .cmake-3.30.5.tar.gz.flock
--rw-r--r--  1 runner runner   276747 Jan  2 18:08 .config
--rwxr-xr-x 1 runner runner 141152 Jan  2 17:29 /builder/openwrt/scripts/config/conf
+-rw-r--r-- 1 runner runner 0 Jan  2 19:30 /builder/openwrt/staging_dir/host/.prereq-build
+total 63112
+drwxr-xr-x  5 runner runner    12288 Jan  2 21:04 .
+drwxr-xr-x 21 runner runner     4096 Jan  2 21:03 ..
+-rw-r--r--  1 runner runner        0 Jan  2 19:30 .ELFkickers-3.2.tar.gz.flock
+-rw-r--r--  1 runner runner        0 Jan  2 19:46 .arm-trusted-firmware-mediatek-2024.01.17~bacca82a.tar.zst.flock
+-rw-r--r--  1 runner runner        0 Jan  2 19:30 .autoconf-2.71.tar.gz.flock
+-rw-r--r--  1 runner runner        0 Jan  2 19:30 .autoconf-archive-2023.02.20.tar.xz.flock
+-rw-r--r--  1 runner runner        0 Jan  2 19:30 .automake-1.16.5.tar.gz.flock
+-rw-r--r--  1 runner runner        0 Jan  2 19:57 .backports-6.12.44.tar.xz.flock
+-rw-r--r--  1 runner runner        0 Jan  2 19:30 .bc-1.07.1.tar.gz.flock
+-rw-r--r--  1 runner runner        0 Jan  2 19:46 .binutils-2.42.tar.xz.flock
+-rw-r--r--  1 runner runner        0 Jan  2 19:30 .bison-3.8.2.tar.gz.flock
+-rw-r--r--  1 runner runner        0 Jan  2 19:46 .broadcom-wl-4.150.10.5.tar.bz2.flock
+-rw-r--r--  1 runner runner        0 Jan  2 19:46 .broadcom-wl-5.100.138.tar.bz2.flock
+-rw-r--r--  1 runner runner        0 Jan  2 20:29 .build
+-rw-r--r--  1 runner runner        0 Jan  2 19:46 .busybox-1.36.1.tar.bz2.flock
+-rw-r--r--  1 runner runner        0 Jan  2 19:46 .ca-certificates_20250419.tar.xz.flock
+-rw-r--r--  1 runner runner        0 Jan  2 19:46 .cgi-io-2022.08.10~901b0f04.tar.zst.flock
+-rw-r--r--  1 runner runner        0 Jan  2 19:30 .cmake-3.30.5.tar.gz.flock
+-rw-r--r--  1 runner runner   276698 Jan  2 20:29 .config
+-rwxr-xr-x 1 runner runner 141152 Jan  2 19:29 /builder/openwrt/scripts/config/conf
 === .prereq-error ===
 cat: /builder/openwrt/tmp/.prereq-error: No such file or directory
 === .config key ===
