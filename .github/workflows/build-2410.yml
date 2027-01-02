@@ -172,12 +172,22 @@ jobs:
             echo "=== apt-update rc=$upd_rc ==="; tail -n 30 "$GITHUB_WORKSPACE/apt-update.log" 2>&1
             echo "=== apt-install rc=$inst_rc ==="; tail -n 80 "$GITHUB_WORKSPACE/apt-install.log" 2>&1
             echo "=== PATH ==="; echo "$PATH"
-            echo "=== which -a (install/cp/awk/grep/sed/patch/diff/tar/find/stat) ==="
-            for t in install cp awk grep sed patch diff tar find stat gzip bzip2 unzip wget which xargs realpath getopt seq; do
-              echo "-- $t"; command -v -a $t 2>/dev/null || echo "MISSING"
+            echo "=== which -a coreutils/toolchain commands ==="
+            for t in install cp ls ln mv rm touch mkdir cat grep sed awk egrep patch diff tar find stat seq realpath xargs getopt gzip bzip2 unzip wget which file; do
+              echo "-- $t"; which -a $t 2>/dev/null || echo "MISSING"
             done
+            echo "=== OpenWrt prereq flavor checks (rc, 0=pass) ==="
+            sh -c 'cp --help 2>&1 | grep "Copy SOURCE"'; echo "cp_grep_rc=$?"
+            sh -c 'seq --version 2>&1 | grep seq'; echo "seq_grep_rc=$?"
+            sh -c 'tar --version 2>&1 | grep GNU'; echo "tar_grep_rc=$?"
+            sh -c 'find --version 2>&1 | grep GNU'; echo "find_grep_rc=$?"
+            sh -c 'patch --version 2>&1 | grep "Free Software Foundation"'; echo "patch_grep_rc=$?"
+            sh -c 'diff --version 2>&1 | grep GNU'; echo "diff_grep_rc=$?"
+            sh -c 'awk --version 2>&1 | grep GNU'; echo "awk_grep_rc=$?"
+            sh -c 'grep --version 2>&1 | grep GNU'; echo "grep_grep_rc=$?"
             echo "=== /usr/bin/install ==="; ls -l /usr/bin/install 2>&1; install --version 2>&1 | head -2
-            echo "=== dpkg coreutils bin installs ==="; dpkg -L coreutils 2>/dev/null | grep -E '/bin/(install|cp|ls|mv|rm|touch|ln|chmod|chown|mkdir|cat|grep)$'
+            echo "=== uutils cargo coreutils dir ==="; ls -l /usr/lib/cargo/bin/coreutils/ 2>/dev/null | head -40; ls -ld /usr/lib/cargo 2>/dev/null
+            echo "=== dpkg coreutils /usr/bin entries ==="; dpkg -L coreutils 2>/dev/null | grep -E '^/usr/bin/'
             echo "=== headers ==="; for h in ncurses.h argp.h fts.h obstack.h libintl.h; do echo -n "$h: "; ls /usr/include/$h /usr/include/*/$h 2>/dev/null | head -1; echo; done
             echo "=== compiler/interpretor ==="; echo -n "gcc: "; gcc -dumpversion 2>&1; echo -n "g++: "; g++ -dumpversion 2>&1; echo -n "python3: "; python3 -V 2>&1
           } > "$GITHUB_WORKSPACE/host-diag.txt" 2>&1
@@ -191,7 +201,7 @@ jobs:
           # openwrt 仓库较大，depth1 偶发 early EOF / index-pack 断开；清残留重试兜底。
           for i in 1 2 3; do
             echo "=== openwrt clone attempt $i ==="
-            if git clone --depth 1 --branch v24.10.3 https://github.com/openwrt/openwrt.git "$BUILDER/openwrt" > "$GITHUB_WORKSPACE/clone-openwrt.log" 2>&1; then
+            if git clone --depth 1 -- branch v24.10.3 https://github.com/openwrt/openwrt.git "$BUILDER/openwrt" > "$GITHUB_WORKSPACE/clone-openwrt.log" 2>&1; then
               echo "openwrt clone ok (attempt $i)"; break
             fi
             rc=$?
@@ -224,7 +234,7 @@ jobs:
           rc=$?
           tail -n 40 "$GITHUB_WORKSPACE/setup2410.log"
           if [ "$rc" -ne 0 ]; then
-            tail -n 6 "$GITHUB_WORKSPACE/setup2410.log" | while IFS= read -r line; do
+            tail -n 6 "$GITHUB_WORKSPACE/setup241.log" | while IFS= read -r line; do
               echo "::error title=SETUP2410_FAIL::$line"
             done
           fi
@@ -240,7 +250,7 @@ jobs:
           mkdir -p staging_dir/host/bin
           [ -x /usr/bin/install ] && ln -sf /usr/bin/install staging_dir/host/bin/install
           touch staging_dir/host/.prereq-build
-          cp "$GITHUB_WORKSPACE/configs/pa317m-2410.seed" .config
+          cp "$GITHUB_WORKSPACE/configs/pa317m-241.seed" .config
           # 先把 install 相关证据写进日志（step log 抓不到，只能靠提交回仓库的日志看）
           {
             echo "=== install check debug ==="
@@ -334,8 +344,9 @@ jobs:
           # 把崩溃前最后一次磁盘/内存占用留在 diag-build.txt / build2410.log。
           ( while true; do sleep 120; snap
               echo "--- $(date -u +%H:%M:%SZ) df ---" >> build2410.log 2>&1
-              df -h / /builder >> build2410.log 2>&1
+              df -h / /builder >> build241.log 2>&1
               free -h >> build2410.log 2>&1
+            done
           ) &
           wdpid=$!
           trap 'kill $wdpid 2>/dev/null' EXIT
@@ -344,19 +355,35 @@ jobs:
           # 等软链，tools 编译 HOSTCC 找不到编译器会早期退出、日志却无输出。按系统命令补建。
           mkdir -p staging_dir/host/bin
           for pair in gcc:gcc g++:g++ python3:python3 python:python3 rsync:rsync perl:perl \
-                      patch:patch diff:diff awk:awk grep:grep egrep:egrep find:find tar:tar \
-                      gzip:gzip bzip2:bzip2 unzip:unzip wget:wget which:which xargs:xargs \
-                      stat:stat realpath:realpath getopt:getopt seq:seq file:file cp:cp; do
+                      install:install cp:cp patch:patch diff:diff awk:awk grep:grep egrep:egrep \
+                      find:find tar:tar gzip:gzip bzip2:bzip2 unzip:unzip wget:wget which:which \
+                      xargs:xargs stat:stat realpath:realpath getopt:getopt seq:seq file:file; do
             n=${pair%%:*}; c=${pair##*:}; t=$(command -v "$c" 2>/dev/null)
             [ -n "$t" ] && ln -sf "$t" "staging_dir/host/bin/$n"
           done
           ln -sf "$PWD/scripts/noop.sh" staging_dir/host/bin/ldconfig 2>/dev/null
+          # prereq 前先把 host 环境证据落盘：make 一旦在 prepare-tmpinfo/check 阶段静默
+          # 退出，仅凭 build2410.log 看不到卡点；这里留 PATH/工具解析/conf/软链清单。
+          {
+            echo "=== prereq pre-check $(date -u +%FT%TZ) ==="
+            echo "ORIG_PATH=$PATH"
+            echo "-- tool resolution --"
+            for t in make cc gcc g++ python3 install cp awk grep patch diff tar find stat seq realpath; do
+              echo "-- $t: $(command -v "$t" 2>/dev/null || echo MISSING)"
+            done
+            echo "-- scripts/config/conf:"; ls -la scripts/config/conf 2>&1
+            echo "-- staging_dir/host/bin:"; ls -la staging_dir/host/bin 2>&1 | head -40
+          } >> build2410.log 2>&1
           # 先单独跑 prereq 留档：prereq 失败的具体工具名在子 make 里被 2>/dev/null 吞掉，
           # 单独跑并落盘 build2410.log，避免又一轮日志为空的盲区。
           echo "=== prereq check $(date -u +%FT%TZ) ===" >> build2410.log
           make prereq V=s >> build2410.log 2>&1
           prereq_rc=$?
           echo "prereq_rc=$prereq_rc" >> build2410.log
+          {
+            echo "-- .prereq-error:"; cat tmp/.prereq-error 2>&1
+            echo "-- host/bin after prereq:"; ls -la staging_dir/host/bin 2>&1 | head -40
+          } >> build2410.log 2>&1
           if [ "$prereq_rc" -ne 0 ]; then
             kill $wdpid 2>/dev/null; snap
             echo "::error title=PREREQ_FAIL::make prereq exited $prereq_rc"
@@ -400,22 +427,23 @@ jobs:
           ls "$BUILDER/openwrt/package/network/services/hostapd/patches" 2>/dev/null > logs/hostapd-patches.list || true
           grep -nE "patches/[0-9A-Za-z_-]+[.]patch|Hunk #|FAILED|Reversed|patch does not apply|No file to patch" "$BUILDER/openwrt/build2410.log" > logs/patch-apply.log || true
           fi
-          # 兜底：主编译日志为空（make 早期被信号终止/缓冲未 flush）时，仍把目录占用、
-          # 产物树、host 工具链与 .config 关键符号落盘，避免又一轮盲区。
-          if [ ! -s "$BUILDER/openwrt/build2410.log" ]; then
-            {
-              echo "=== build2410.log EMPTY, fallback diag $(date -u +%FT%TZ) ==="
-              echo "pwd=$BUILDER/openwrt"; df -h / /builder; free -h
-              echo "=== PATH ==="; echo "$PATH"
-              echo "=== du ==="; du -sh "$BUILDER/openwrt"/staging_dir "$BUILDER/openwrt"/build_dir "$BUILDER/openwrt"/dl "$BUILDER/openwrt"/bin "$BUILDER/openwrt"/tools "$BUILDER/openwrt"/tmp 2>/dev/null
-              echo "=== bin/targets ==="; find "$BUILDER/openwrt/bin/targets" -maxdepth 3 -type f 2>/dev/null | head -30
-              echo "=== staging_dir/host/bin (links) ==="; ls -la "$BUILDER/openwrt/staging_dir/host/bin" 2>/dev/null | head -40
-              echo "=== host install/cp flavor ==="; which -a install cp 2>/dev/null; ls -l /usr/bin/install 2>&1; install --version 2>&1 | head -1
-              echo "=== prereq stamps / tmp info ==="; ls -la "$BUILDER/openwrt/staging_dir/host/.prereq-build" 2>&1; ls -la "$BUILDER/openwrt/tmp/" 2>/dev/null | head -20; ls -la "$BUILDER/openwrt/scripts/config/conf" 2>&1
-              echo "=== .prereq-error ==="; cat "$BUILDER/openwrt/tmp/.prereq-error" 2>&1
-              echo "=== .config key ==="; grep -E "CONFIG_TARGET_mediatek_filogic_DEVICE_jcg_pa317m|CONFIG_PACKAGE_kmod-mediatek_hnat|CONFIG_PACKAGE_kmod-phy-airoha-en8811h|CONFIG_PACKAGE_kmod-mt7915e|CONFIG_PACKAGE_kmod-mt7981-firmware|CONFIG_PACKAGE_wpad-openssl" "$BUILDER/openwrt/.config"
-            } > logs/build-empty-diag.txt 2>&1
-          fi
+          # 兜底诊断：不再依赖主编译日志为空才生成。即使 build2410.log 已有环境头，
+          # make 早期静默退出/OOM 时 prereq 失败工具名、host/bin 软链与 flavor 仍可能被
+          # 缓冲吞掉，无条件落一份详细 diag，避免又一轮盲区。
+          {
+            echo "=== build diag $(date -u +%FT%TZ) ==="
+            echo "pwd=$BUILDER/openwrt"; df -h / /builder; free -h
+            echo "=== PATH ==="; echo "$PATH"
+            echo "=== du ==="; du -sh "$BUILDER/openwrt"/staging_dir "$BUILDER/openwrt"/build_dir "$BUILDER/openwrt"/dl "$BUILDER/openwrt"/bin "$BUILDER/openwrt"/tools "$BUILDER/openwrt"/tmp 2>/dev/null
+            echo "=== bin/targets ==="; find "$BUILDER/openwrt/bin/targets" -maxdepth 3 -type f 2>/dev/null | head -30
+            echo "=== staging_dir/host/bin (links) ==="; ls -la "$BUILDER/openwrt/staging_dir/host/bin" 2>/dev/null | head -40
+            echo "=== host install/cp flavor ==="; which -a install cp 2>/dev/null; ls -l /usr/bin/install 2>&1; install --version 2>&1 | head -1
+            echo "=== uutils cargo dir ==="; ls -l /usr/lib/cargo/bin/coreutils/ 2>/dev/null | head -40
+            echo "=== prereq stamps / tmp info ==="; ls -la "$BUILDER/openwrt/staging_dir/host/.prereq-build" 2>&1; ls -la "$BUILDER/openwrt/tmp/" 2>/dev/null | head -20; ls -la "$BUILDER/openwrt/scripts/config/conf" 2>&1
+            echo "=== .prereq-error ==="; cat "$BUILDER/openwrt/tmp/.prereq-error" 2>&1
+            echo "=== .config key ==="; grep -E "CONFIG_TARGET_mediatek_filogic_DEVICE_jcg_pa317m|CONFIG_PACKAGE_kmod-mediatek_hnat|CONFIG_PACKAGE_kmod-phy-airoha-en8811h|CONFIG_PACKAGE_kmod-mt7915e|CONFIG_PACKAGE_kmod-mt7981-firmware|CONFIG_PACKAGE_wpad-openssl" "$BUILDER/openwrt/.config"
+          } > logs/build-diag.txt 2>&1
+          cp logs/build-diag.txt logs/build-empty-diag.txt 2>/dev/null || true
           if [ -s setup2410.log ]; then
             tail -n 300 setup2410.log > logs/setup2410-fail.log
           fi
@@ -438,7 +466,7 @@ jobs:
             tail -n 120 "$GITHUB_WORKSPACE/clone-openwrt.log" > logs/clone-openwrt-fail.log
           fi
           if [ -s "$GITHUB_WORKSPACE/diag-disk.txt" ]; then
-            cp "$GITHUB_WORKSPACE/diag-disk.txt" logs/diag-disk.txt
+            cp "$GITHUB_WORKspace/diag-disk.txt" logs/diag-disk.txt
           fi
           if [ -s "$GITHUB_WORKSPACE/diag-build.txt" ]; then
             cp "$GITHUB_WORKSPACE/diag-build.txt" logs/diag-build.txt
