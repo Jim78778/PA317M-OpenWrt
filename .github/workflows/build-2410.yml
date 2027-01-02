@@ -20,6 +20,8 @@ permissions:
   contents: write
 
 env:
+  # 编译源码 / 产物的大盘目录：优先 LVM 合并根盘 + /mnt 空闲挂载到此；
+  # LVM 不可用时回退为根盘上的普通目录（见 "Expand to LVM builder" 步骤）。
   BUILDER: /builder
 
 jobs:
@@ -55,18 +57,25 @@ jobs:
           large-packages: true
           docker-images: true
           swap-storage: true
+          # OpenWrt 编译只用系统 apt 工具链（gcc/python3/make），不依赖预编译
+          # Node/Go/Python/Ruby/CodeQL 工具链；删掉它们再腾空间，避免编译后期
+          # No space left on device（run 53216790327 runner 写 diag 日志失败）。
           preinstalled-runtimes: true
 
       - name: Strong built-in cleanup
+        # 不依赖第三方 action 是否成功：直接清 docker 镜像/缓存、预装大目录、无关 apt 包。
         run: |
           set +e
           echo "=== df before strong cleanup ==="; df -h / /mnt
+          # docker 镜像与构建缓存 / volumes
           docker rmi -f $(docker images -q) 2>/dev/null
           docker system prune -af --volumes 2>/dev/null
+          # 预装大目录（OpenWrt 编译不需要）
           sudo rm -rf /opt/hostedtoolcache /usr/share/dotnet /usr/local/lib/android \
                        /usr/local/.ghcup /opt/google /opt/microsoft /opt/az 2>/dev/null
           [ -n "${AGENT_TOOLSDIRECTORY:-}" ] && sudo rm -rf "${AGENT_TOOLSDIRECTORY}" 2>/dev/null
           sudo rm -rf /root/.cache /home/runner/.cache /home/runner/.rustup /home/runner/.cargo 2>/dev/null
+          # 无关大 apt 包；保留 llvm/clang、openjdk、docker engine（moby），不影响 OpenWrt 工具链
           sudo apt-get purge -y azure-cli ghc* zulu* firefox google-chrome powershell mongodb* 2>/dev/null || true
           sudo swapoff -a 2>/dev/null
           sudo rm -f /swapfile /mnt/swapfile 2>/dev/null
@@ -75,6 +84,10 @@ jobs:
           echo "=== df after strong cleanup ==="; df -h / /mnt
 
       - name: Expand to LVM builder
+        # 优先直挂第二块未挂载块设备（/dev/sdb/vdb/xvdb/nvme1n1 等）到 $BUILDER；
+        # 找不到第二盘时再用 loop 镜像 + LVM 合并根盘空闲；都不可用则回退根盘普通目录。
+        # 新镜像常已移除 /mnt scratch 盘，旧版仅靠 /mnt 判 LVM 会静默 fallback 回根盘。
+        # 尽力而为：任一环节不可用都不阻断 job。
         run: |
           set +e
           sudo mkdir -p "$BUILDER"
@@ -83,6 +96,7 @@ jobs:
           mount_type=rootdir
           use_disk=0
 
+          # 1) 直挂第二块未挂载盘（最可靠的扩容，独立块设备）
           for d in /dev/sdb /dev/sdc /dev/sdd /dev/vdb /dev/vdc /dev/vdd /dev/xvdb /dev/xvdc \
                    /dev/nvme1n1 /dev/nvme2n1 /dev/nvme3n1; do
             [ -b "$d" ] || continue
@@ -98,6 +112,7 @@ jobs:
             fi
           done
 
+          # 2) 无独立第二盘：loop 镜像 + LVM 合并根盘空闲（镜像仍落在根盘，仅作兜底）
           if [ "$use_disk" = "0" ] && mountpoint -q /mnt; then
             mnt_size=$(df -h /mnt | tail -1 | awk '{print $4}' | sed 's/[[:alpha:]]//g' | sed 's/[.].*//')
             root_size=$(df -h / | tail -1 | awk '{print $4}' | sed 's/[[:alpha:]]//g' | sed 's/[.].*//')
@@ -118,7 +133,17 @@ jobs:
             fi
           fi
 
+          # 无论是否挂上卷，都把 $BUILDER 交给 runner：回退根盘普通目录时 sudo mkdir 建成
+          # root 属主，runner 非 root 写不进去会导致 git clone 128（run 53250319698）。
           sudo chown -R runner:runner "$BUILDER"
+          # 重建 2G swap：cleanup 步骤关掉了 swap；OpenWrt host tools 并发编译内存峰值大，
+          # 有交换缓冲可避免 OOM 直接 SIGKILL make，导致日志为空、早期退出。
+          if [ ! -e /swapfile ]; then
+            sudo fallocate -l 2G /swapfile 2>/dev/null || sudo truncate -s 2G /swapfile
+            sudo chmod 600 /swapfile
+            sudo mkswap /swapfile >/dev/null 2>&1
+            sudo swapon /swapfile 2>/dev/null || true
+          fi
           [ "$mount_type" = "rootdir" ] && echo "::warning::no extra disk, fallback to root-disk $BUILDER"
           echo "mount_type=$mount_type"
           echo "=== df after expand ==="; df -h / /mnt "$BUILDER" 2>/dev/null
@@ -136,6 +161,7 @@ jobs:
         run: |
           mkdir -p "$BUILDER"
           rm -rf "$BUILDER/openwrt"
+          # openwrt 仓库较大，depth1 偶发 early EOF / index-pack 断开；清残留重试兜底。
           for i in 1 2 3; do
             echo "=== openwrt clone attempt $i ==="
             if git clone --depth 1 --branch v24.10.3 https://github.com/openwrt/openwrt.git "$BUILDER/openwrt" > "$GITHUB_WORKSPACE/clone-openwrt.log" 2>&1; then
@@ -181,10 +207,14 @@ jobs:
         run: |
           cd "$BUILDER/openwrt"
           set +e
+          # 24.10.3 的 prereq 在 runner 上误报 Checking 'install'... failed（系统 GNU install 实际正常），
+          # 而 FORCE=1 绕不过去（prereq 由 prepare-tmpinfo 触发，make[1] 仍会重跑）。
+          # 做法：先自建 staging_dir/host/bin/install 软链 + 预置 .prereq-build stamp，让 prereq 直接跳过。
           mkdir -p staging_dir/host/bin
           [ -x /usr/bin/install ] && ln -sf /usr/bin/install staging_dir/host/bin/install
           touch staging_dir/host/.prereq-build
           cp "$GITHUB_WORKSPACE/configs/pa317m-2410.seed" .config
+          # 先把 install 相关证据写进日志（step log 抓不到，只能靠提交回仓库的日志看）
           {
             echo "=== install check debug ==="
             command -v install
@@ -204,16 +234,20 @@ jobs:
             done
             exit 1
           fi
+          # 构建前再刷一次 stamp，避免 make download / build 又重跑 prereq
           touch staging_dir/host/.prereq-build
           grep -E "CONFIG_TARGET_mediatek_filogic_DEVICE_jcg_pa317m|CONFIG_PACKAGE_kmod-mediatek_hnat|CONFIG_PACKAGE_luci=|CONFIG_PACKAGE_kmod-phy-airoha-en8811h|CONFIG_PACKAGE_wpad-openssl" .config || true
+          # 把关键配置落到仓库（step log 需 JS 抓不到，只能靠提交进仓库的文件回读）
           grep -E "CONFIG_PACKAGE_kmod|CONFIG_TARGET_mediatek|CONFIG_MEDIATEK|CONFIG_AIROHA|CONFIG_NET_MEDIATEK|CONFIG_LINUX_" .config > "$GITHUB_WORKSPACE/config2410-filtered.txt" || true
+          # 硬校验：设备 profile / HNAT kmod / EN8811H 驱动缺一个就停，别白等一小时编译
+          # 注意：kmod 包在 .config 里是 =m（tristate），只有 bool 型才是 =y
           if ! grep -qx "CONFIG_TARGET_mediatek_filogic_DEVICE_jcg_pa317m=y" .config; then
             echo "::error title=CONFIG_MISSING::pa317m profile missing"
             exit 1
           fi
           for k in CONFIG_PACKAGE_kmod-mediatek_hnat CONFIG_PACKAGE_kmod-phy-airoha-en8811h; do
             if ! grep -qE "^${k}=(y|m)$" .config; then
-              echo "::error title=CONFIG_MISSING::${k} not enabled"
+              echo "::error title=CONFIG_MISSING::${k} not enabled (mtkhnat patch / en8811h module missing?)"
               exit 1
             fi
           done
@@ -225,6 +259,8 @@ jobs:
           make download -j8 V=s || make download -j1 V=s
 
       - name: Resolve kernel config (normalize NEW symbols, kmod mode)
+        # 24.10 的 HNAT 走 KernelPackage，内核符号由 OpenWrt 自动合成，(NEW) 提问概率低。
+        # 因此这一步失败不阻断编译：先把 ::error 注解打出来留证据，再让 Build 继续跑。
         continue-on-error: true
         run: |
           cd "$BUILDER/openwrt"
@@ -233,6 +269,7 @@ jobs:
           rc=${PIPESTATUS[0]}
           echo "normalize rc=$rc"
           if [ "$rc" -ne 0 ]; then
+            # step log 需 JS，抓不到；把日志尾打到注解里，run 页 HTML 可读
             tail -n 12 "$GITHUB_WORKSPACE/normalize2410.log" | cut -c1-600 | while IFS= read -r line; do
               echo "::error title=NORMALIZE_FAIL::$line"
             done
@@ -241,23 +278,43 @@ jobs:
 
       - name: Build firmware
         run: |
-          cd "$BUILDER/openwrt"
           set +o pipefail
+          cd "$BUILDER/openwrt" || {
+            echo "::error title=CD_FAIL::cannot cd $BUILDER/openwrt"
+            ls -la "$BUILDER" 2>&1 | head -30
+            exit 1
+          }
           SNAP="$GITHUB_WORKSPACE/diag-build.txt"
           snap() {
             { echo "--- $(date -u +%Y-%m-%dT%H:%M:%SZ) df ---"; df -h / /builder 2>/dev/null
+              echo "--- free ---"; free -h
               echo "--- du ---"; du -sh staging_dir build_dir dl bin tools build2410.log 2>/dev/null; } >> "$SNAP" 2>&1
           }
+          # 环境头先落盘：保证 build2410.log 非空。即使 make 被信号终止、输出缓冲未 flush，
+          # 归档兜底也能拿到目录/内存/配置快照，避免又一轮日志为空的盲区。
+          {
+            echo "=== build env head $(date -u +%Y-%m-%dT%H:%M:%SZ) ==="
+            echo "pwd=$(pwd) builder=$BUILDER"
+            make --version | head -1
+            cc --version | head -1
+            echo "nproc=$(nproc)"
+            free -h
+            df -h / /builder 2>/dev/null
+            echo "--- openwrt top ---"; ls -la . | head -30
+          } > build2410.log 2>&1
           snap
-          ( while true; do sleep 120; snap; echo "--- $(date -u +%H:%M:%SZ) df ---" >> build2410.log 2>&1; df -h / /builder >> build2410.log 2>&1; done ) &
+          # 后台周期快照：worker 若在编译中磁盘满/OOM 崩溃，失败归档步骤可能不跑，
+          # 把崩溃前最后一次磁盘/内存占用留在 diag-build.txt / build2410.log。
+          ( while true; do sleep 120; snap
+              echo "--- $(date -u +%H:%M:%SZ) df ---" >> build2410.log 2>&1
+              df -h / /builder >> build2410.log 2>&1
+              free -h >> build2410.log 2>&1
+          ) &
           wdpid=$!
           trap 'kill $wdpid 2>/dev/null' EXIT
-          make -j2 V=s > build2410.log 2>&1
+          # 单次 -j2 编译：失败后不再 -j1 重跑追加（重跑会推进状态、掩盖首段错误并拖长）。
+          make -j2 V=s >> build2410.log 2>&1
           rc=$?
-          if [ "$rc" -ne 0 ]; then
-            make -j1 V=s >> build2410.log 2>&1
-            rc=$?
-          fi
           kill $wdpid 2>/dev/null
           snap
           echo "build rc=$rc"
@@ -265,10 +322,10 @@ jobs:
           grep -nE '[*]{2,} [[][^]]*[]] Error' build2410.log | tail -n 8 | cut -c1-300 | while IFS= read -r line; do
             echo "::error title=FAIL_TARGET::${line}"
           done
-          grep -nE "error:|fatal error:|undefined reference|collect2:|relocation truncated|No rule to make target|No space left" build2410.log | tail -n 12 | cut -c1-400 | while IFS= read -r line; do
+          grep -nE "error:|fatal error:|undefined reference|collect2:|relocation truncated|No rule to make target|No space left|cannot find|No such file|prereq|Checking '" build2410.log | tail -n 12 | cut -c1-400 | while IFS= read -r line; do
             echo "::error title=COMPILE_ERROR::${line}"
           done
-          tail -n 10 build2410.log | cut -c1-300 | while IFS= read -r line; do
+          tail -n 30 build2410.log | cut -c1-300 | while IFS= read -r line; do
             echo "::error title=LOG_TAIL::${line}"
           done
           exit 1
@@ -279,9 +336,27 @@ jobs:
           mkdir -p logs
           if [ -s "$BUILDER/openwrt/build2410.log" ]; then
             tail -n 2000 "$BUILDER/openwrt/build2410.log" > logs/build-fail-2410.log
+            # host 包（如 openssl 测试程序静态链接）会刷大量 warning，把真正的 target
+            # 包编译/链接错误挤出 tail。单独提取错误指纹前后上下文，避免根因丢失。
             grep -nE -B3 -A6 'error:|fatal error:|undefined reference|collect2:|[*]{2,} [[][^]]*[]] Error|failed to build|No such file|cannot find|relocation truncated|implicit declaration|Hunk FAILED|No file to patch|unknown type name|conflicting|multiple definition|No rule to make target|No space left' "$BUILDER/openwrt/build2410.log" > logs/build-fail-2410-errors.log || true
-            ls "$BUILDER/openwrt/package/network/services/hostapd/patches" 2>/dev/null > logs/hostapd-patches.list || true
-            grep -nE "patches/[0-9A-Za-z_-]+[.]patch|Hunk #|FAILED|Reversed|patch does not apply|No file to patch" "$BUILDER/openwrt/build2410.log" > logs/patch-apply.log || true
+          # hostapd 编译期缺 mld/punct_bitmap 成员。remove_list.txt 已在 setup 阶段
+          # rm -rf hostapd/patches 清掉 trunk 旧补丁，残留叠加已排除；当前疑点是 feed 补丁集
+          # 与源码基线 4b8ac10c 错配，或个别定义 hunk 在 prepare 阶段 FAILED。
+          # 导出 hostapd/patches 清单复核 + 全量补丁应用/FAILED 记录（不 tail，prepare 段在早期）。
+          ls "$BUILDER/openwrt/package/network/services/hostapd/patches" 2>/dev/null > logs/hostapd-patches.list || true
+          grep -nE "patches/[0-9A-Za-z_-]+[.]patch|Hunk #|FAILED|Reversed|patch does not apply|No file to patch" "$BUILDER/openwrt/build2410.log" > logs/patch-apply.log || true
+          fi
+          # 兜底：主编译日志为空（make 早期被信号终止/缓冲未 flush）时，仍把目录占用、
+          # 产物树、host 工具链与 .config 关键符号落盘，避免又一轮盲区。
+          if [ ! -s "$BUILDER/openwrt/build2410.log" ]; then
+            {
+              echo "=== build2410.log EMPTY, fallback diag $(date -u +%FT%TZ) ==="
+              echo "pwd=$BUILDER/openwrt"; df -h / /builder; free -h
+              echo "=== du ==="; du -sh "$BUILDER/openwrt"/staging_dir "$BUILDER/openwrt"/build_dir "$BUILDER/openwrt"/dl "$BUILDER/openwrt"/bin "$BUILDER/openwrt"/tools 2>/dev/null
+              echo "=== bin/targets ==="; find "$BUILDER/openwrt/bin/targets" -maxdepth 3 -type f 2>/dev/null | head -30
+              echo "=== staging_dir/host/bin ==="; ls "$BUILDER/openwrt/staging_dir/host/bin" 2>/dev/null | head -40
+              echo "=== .config key ==="; grep -E "CONFIG_TARGET_mediatek_filogic_DEVICE_jcg_pa317m|CONFIG_PACKAGE_kmod-mediatek_hnat|CONFIG_PACKAGE_kmod-phy-airoha-en8811h|CONFIG_PACKAGE_kmod-mt7915e|CONFIG_PACKAGE_kmod-mt7981-firmware|CONFIG_PACKAGE_wpad-openssl" "$BUILDER/openwrt/.config"
+            } > logs/build-empty-diag.txt 2>&1
           fi
           if [ -s setup2410.log ]; then
             tail -n 300 setup2410.log > logs/setup2410-fail.log
@@ -313,6 +388,9 @@ jobs:
           ls -l logs || true
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
+          # runner checkout 即最新 main、独占工作区，无需 pull --rebase（autostash 在脏
+          # 工作区可能冲突）。push 失败要显式暴露并退出非零，不再用 || true 吞掉，
+          # 否则失败日志永远留在 runner、仓库读不到。
           git add logs
           git commit -m "ci: 2410 failure log for run ${{ github.run_number }}" || { echo "no change to commit"; exit 0; }
           git push || { echo "::error title=LOG_PUSH_FAILED::git push failure-log"; git status --short; exit 1; }
