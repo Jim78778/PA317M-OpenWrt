@@ -103,11 +103,15 @@ jobs:
                 sudo vgcreate -y github /dev/loop6 /dev/loop7 >/dev/null 2>&1
                 sudo lvcreate -y -n runner -l 100%FREE github >/dev/null 2>&1
                 if [ -b /dev/github/runner ] && sudo mkfs.xfs -f /dev/github/runner >/dev/null 2>&1; then
-                  sudo mount /dev/github/runner "$BUILDER" && sudo chown -R runner:runner "$BUILDER" && use_lvm=1
+                  sudo mount /dev/github/runner "$BUILDER" && use_lvm=1
                 fi
               fi
             fi
           fi
+          # 无论是否挂上 LVM 卷，都把 $BUILDER 交给 runner：回退根盘普通目录时，
+          # sudo mkdir 建成 root 属主，runner 非 root 写不进去会导致 git clone 128
+          # （run 53250319698 Clone OpenWrt 步骤 Permission denied）。
+          sudo chown -R runner:runner "$BUILDER"
           [ "$use_lvm" = "1" ] || echo "::warning::LVM unavailable, fallback to root-disk $BUILDER"
           echo "=== df after LVM ==="; df -h / /mnt "$BUILDER"
 
@@ -122,7 +126,20 @@ jobs:
       - name: Clone OpenWrt v24.10.3
         run: |
           mkdir -p "$BUILDER"
-          git clone --depth 1 --branch v24.10.3 https://github.com/openwrt/openwrt.git "$BUILDER/openwrt"
+          rm -rf "$BUILDER/openwrt"
+          # openwrt 仓库较大，depth1 偶发 early EOF / index-pack 断开；清残留重试兜底。
+          for i in 1 2 3; do
+            echo "=== openwrt clone attempt $i ==="
+            if git clone --depth 1 --branch v24.10.3 https://github.com/openwrt/openwrt.git "$BUILDER/openwrt" > "$GITHUB_WORKSPACE/clone-openwrt.log" 2>&1; then
+              echo "openwrt clone ok (attempt $i)"; break
+            fi
+            rc=$?
+            echo "::warning::openwrt clone attempt $i exited $rc"
+            tail -n 20 "$GITHUB_WORKSPACE/clone-openwrt.log" | cut -c1-300 | while IFS= read -r l; do echo "::error title=CLONE_OPENWRT::${l//$'\r'/}"; done
+            rm -rf "$BUILDER/openwrt"
+            if [ "$i" = "3" ]; then exit "$rc"; fi
+            sleep $((i*5))
+          done
           ln -sfn "$BUILDER/openwrt" "$GITHUB_WORKSPACE/openwrt"
 
       - name: Clone mtk-openwrt-feeds (db891987)
@@ -281,6 +298,9 @@ jobs:
           fi
           if [ -s "$BUILDER/openwrt/conf.log" ]; then
             tail -n 120 "$BUILDER/openwrt/conf.log" > logs/conf2410-fail.log
+          fi
+          if [ -s "$GITHUB_WORKSPACE/clone-openwrt.log" ]; then
+            tail -n 120 "$GITHUB_WORKSPACE/clone-openwrt.log" > logs/clone-openwrt-fail.log
           fi
           if [ -s "$GITHUB_WORKSPACE/diag-disk.txt" ]; then
             cp "$GITHUB_WORKSPACE/diag-disk.txt" logs/diag-disk.txt
