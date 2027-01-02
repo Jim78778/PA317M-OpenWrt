@@ -162,7 +162,7 @@ jobs:
           mkdir -p staging_dir/host/bin
           [ -x /usr/bin/install ] && ln -sf /usr/bin/install staging_dir/host/bin/install
           touch staging_dir/host/.prereq-build
-          cp "$GITHUB_WORKSPACE/configs/pa317m-241.seed" .config
+          cp "$GITHUB_WORKSPACE/configs/pa317m-2410.seed" .config
           # 先把 install 相关证据写进日志（step log 抓不到，只能靠提交回仓库的日志看）
           {
             echo "=== install check debug ==="
