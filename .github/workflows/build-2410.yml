@@ -12,8 +12,17 @@ on:
       - 'configs/pa317m-2410.seed'
       - 'device/**'
 
+concurrency:
+  group: build-2410-${{ github.ref }}
+  cancel-in-progress: true
+
 permissions:
   contents: write
+
+env:
+  # 编译源码 / 产物的大盘目录：优先 LVM 合并根盘 + /mnt 空闲挂载到此；
+  # LVM 不可用时回退为根盘上的普通目录（见 "Expand to LVM builder" 步骤）。
+  BUILDER: /builder
 
 jobs:
   build2410:
@@ -21,6 +30,21 @@ jobs:
     timeout-minutes: 330
 
     steps:
+      - name: Checkout build scripts
+        uses: actions/checkout@v4
+
+      - name: Baseline disk diagnostics
+        if: always()
+        run: |
+          set +e
+          {
+            echo "=== baseline df ==="; df -h / /mnt /tmp 2>/dev/null
+            echo "=== inodes ==="; df -i / /mnt 2>/dev/null
+            echo "=== docker ==="; docker system df 2>/dev/null
+            echo "=== top-level dirs on / ==="; sudo du -xh --max-depth=1 / 2>/dev/null | sort -rh | head -15
+          } > "$GITHUB_WORKSPACE/diag-disk.txt" 2>&1
+          cat "$GITHUB_WORKSPACE/diag-disk.txt"
+
       - name: Free disk space
         uses: jlumbroso/free-disk-space@main
         with:
@@ -35,8 +59,57 @@ jobs:
           # No space left on device（run 53216790327 runner 写 diag 日志失败）。
           preinstalled-runtimes: true
 
-      - name: Checkout build scripts
-        uses: actions/checkout@v4
+      - name: Strong built-in cleanup
+        # 不依赖第三方 action 是否成功：直接清 docker 镜像/缓存、预装大目录、无关 apt 包。
+        run: |
+          set +e
+          echo "=== df before strong cleanup ==="; df -h / /mnt
+          # docker 镜像与构建缓存 / volumes
+          docker rmi -f $(docker images -q) 2>/dev/null
+          docker system prune -af --volumes 2>/dev/null
+          # 预装大目录（OpenWrt 编译不需要）
+          sudo rm -rf /opt/hostedtoolcache /usr/share/dotnet /usr/local/lib/android \
+                       /usr/local/.ghcup /opt/google /opt/microsoft /opt/az 2>/dev/null
+          [ -n "${AGENT_TOOLSDIRECTORY:-}" ] && sudo rm -rf "${AGENT_TOOLSDIRECTORY}" 2>/dev/null
+          sudo rm -rf /root/.cache /home/runner/.cache /home/runner/.rustup /home/runner/.cargo 2>/dev/null
+          # 无关大 apt 包；保留 llvm/clang、openjdk、docker engine（moby），不影响 OpenWrt 工具链
+          sudo apt-get purge -y azure-cli ghc* zulu* firefox google-chrome powershell mongodb* 2>/dev/null || true
+          sudo swapoff -a 2>/dev/null
+          sudo rm -f /swapfile /mnt/swapfile 2>/dev/null
+          sudo apt-get autoremove --purge -y 2>/dev/null || true
+          sudo apt-get clean
+          echo "=== df after strong cleanup ==="; df -h / /mnt
+
+      - name: Expand to LVM builder
+        # 把根盘与 /mnt（第二块临时盘）的空闲空间合并成 LVM 卷挂到 $BUILDER，
+        # 编译源码与 staging/build/dl/bin 全部放大盘，避免写满 runner 所在的根盘。
+        # 尽力而为：loop/pv/vg/lv/mkfs 任一环节不可用就回退到根盘普通目录，不阻断 job。
+        run: |
+          set +e
+          sudo mkdir -p "$BUILDER"
+          echo "=== df before LVM ==="; df -h / /mnt
+          use_lvm=0
+          if mountpoint -q /mnt; then
+            mnt_size=$(df -h /mnt | tail -1 | awk '{print $4}' | sed 's/[[:alpha:]]//g' | sed 's/\..*//')
+            root_size=$(df -h / | tail -1 | awk '{print $4}' | sed 's/[[:alpha:]]//g' | sed 's/\..*//')
+            mnt_size=${mnt_size:-1}; root_size=${root_size:-1}
+            echo "mnt_size=${mnt_size}G root_size=${root_size}G"
+            if [ "${mnt_size}" -ge 2 ]; then
+              sudo truncate -s "${mnt_size}G" /mnt/mnt.img 2>/dev/null
+              sudo truncate -s "$([ "${root_size}" -gt 4 ] && echo 4 || echo 1)G" /root.img 2>/dev/null
+              if sudo losetup /dev/loop6 /mnt/mnt.img 2>/dev/null && \
+                 sudo losetup /dev/loop7 /root.img 2>/dev/null; then
+                sudo pvcreate -y /dev/loop6 /dev/loop7 >/dev/null 2>&1
+                sudo vgcreate -y github /dev/loop6 /dev/loop7 >/dev/null 2>&1
+                sudo lvcreate -y -n runner -l 100%FREE github >/dev/null 2>&1
+                if [ -b /dev/github/runner ] && sudo mkfs.xfs -f /dev/github/runner >/dev/null 2>&1; then
+                  sudo mount /dev/github/runner "$BUILDER" && sudo chown -R runner:runner "$BUILDER" && use_lvm=1
+                fi
+              fi
+            fi
+          fi
+          [ "$use_lvm" = "1" ] || echo "::warning::LVM unavailable, fallback to root-disk $BUILDER"
+          echo "=== df after LVM ==="; df -h / /mnt "$BUILDER"
 
       - name: Install build dependencies
         run: |
@@ -46,39 +119,28 @@ jobs:
             python3 python3-setuptools rsync swig unzip zlib1g-dev coreutils \
             file wget patch time xsltproc libelf-dev ecj fastjar java-propose-classpath
 
-      - name: Extra disk cleanup
-        run: |
-          set +e
-          echo "=== df before extra cleanup ==="
-          df -h / /mnt 2>/dev/null || true
-          # 残留大目录：CodeQL 包、Haskell ghcup、预编译工具链缓存、用户/apt 缓存
-          sudo rm -rf /opt/hostedtoolcache/CodeQL /usr/local/.ghcup 2>/dev/null
-          sudo rm -rf /root/.cache /home/runner/.cache 2>/dev/null
-          sudo apt-get clean
-          sudo apt-get autoremove -y 2>/dev/null
-          echo "=== df after extra cleanup ==="
-          df -h / /mnt 2>/dev/null || true
-
       - name: Clone OpenWrt v24.10.3
         run: |
-          git clone --depth 1 --branch v24.10.3 https://github.com/openwrt/openwrt.git openwrt
+          mkdir -p "$BUILDER"
+          git clone --depth 1 --branch v24.10.3 https://github.com/openwrt/openwrt.git "$BUILDER/openwrt"
+          ln -sfn "$BUILDER/openwrt" "$GITHUB_WORKSPACE/openwrt"
 
       - name: Clone mtk-openwrt-feeds (db891987)
         run: |
-          mkdir mtkfeeds
-          cd mtkfeeds
+          mkdir -p "$BUILDER/mtkfeeds"
+          cd "$BUILDER/mtkfeeds"
           git init -q
           git remote add origin https://github.com/mediatek/mtk-openwrt-feeds.git
           git fetch --depth 1 origin db891987bb75c9b396d9d00730aa007230c92561
           git checkout -q FETCH_HEAD
-          cd ..
+          ln -sfn "$BUILDER/mtkfeeds" "$GITHUB_WORKSPACE/mtkfeeds"
 
       - name: Clean mtk feed (keep 24.10 only)
-        run: bash scripts/clean_mtk_feeds_2410.sh "$PWD/mtkfeeds"
+        run: bash scripts/clean_mtk_feeds_2410.sh "$BUILDER/mtkfeeds"
 
       - name: Apply mtk feed + PA317M device (24.10)
         run: |
-          cd openwrt
+          cd "$BUILDER/openwrt"
           set +e
           bash -x "$GITHUB_WORKSPACE/scripts/setup_tree_2410.sh" "$GITHUB_WORKSPACE/mtkfeeds" "$GITHUB_WORKSPACE" > "$GITHUB_WORKSPACE/setup2410.log" 2>&1
           rc=$?
@@ -92,7 +154,7 @@ jobs:
 
       - name: Configure
         run: |
-          cd openwrt
+          cd "$BUILDER/openwrt"
           set +e
           # 24.10.3 的 prereq 在 runner 上误报 Checking 'install'... failed（系统 GNU install 实际正常），
           # 而 FORCE=1 绕不过去（prereq 由 prepare-tmpinfo 触发，make[1] 仍会重跑）。
@@ -100,7 +162,7 @@ jobs:
           mkdir -p staging_dir/host/bin
           [ -x /usr/bin/install ] && ln -sf /usr/bin/install staging_dir/host/bin/install
           touch staging_dir/host/.prereq-build
-          cp "$GITHUB_WORKSPACE/configs/pa317m-2410.seed" .config
+          cp "$GITHUB_WORKSPACE/configs/pa317m-241.seed" .config
           # 先把 install 相关证据写进日志（step log 抓不到，只能靠提交回仓库的日志看）
           {
             echo "=== install check debug ==="
@@ -142,7 +204,7 @@ jobs:
 
       - name: Download sources
         run: |
-          cd openwrt
+          cd "$BUILDER/openwrt"
           make download -j8 V=s || make download -j1 V=s
 
       - name: Resolve kernel config (normalize NEW symbols, kmod mode)
@@ -150,7 +212,7 @@ jobs:
         # 因此这一步失败不阻断编译：先把 ::error 注解打出来留证据，再让 Build 继续跑。
         continue-on-error: true
         run: |
-          cd openwrt
+          cd "$BUILDER/openwrt"
           set +o pipefail
           HNAT_MODE=kmod bash "$GITHUB_WORKSPACE/scripts/normalize_kernel_config.sh" "$PWD" 2>&1 | tee "$GITHUB_WORKSPACE/normalize2410.log"
           rc=${PIPESTATUS[0]}
@@ -165,7 +227,7 @@ jobs:
 
       - name: Build firmware
         run: |
-          cd openwrt
+          cd "$BUILDER/openwrt"
           set +o pipefail
           make -j"$(nproc)" V=s > build2410.log 2>&1
           rc=$?
@@ -175,10 +237,10 @@ jobs:
           fi
           echo "build rc=$rc"
           if [ "$rc" -eq 0 ]; then exit 0; fi
-          grep -nE '\*\*\* \[[^]]*\] Error' build2410.log | tail -n 8 | cut -c1-300 | while IFS= read -r line; do
+          grep -nE '[*]{2,} \[[^]]*\] Error' build2410.log | tail -n 8 | cut -c1-300 | while IFS= read -r line; do
             echo "::error title=FAIL_TARGET::${line}"
           done
-          grep -nE "error:|fatal error:|undefined reference|collect2:|relocation truncated|No rule to make target" build2410.log | tail -n 12 | cut -c1-400 | while IFS= read -r line; do
+          grep -nE "error:|fatal error:|undefined reference|collect2:|relocation truncated|No rule to make target|No space left" build2410.log | tail -n 12 | cut -c1-400 | while IFS= read -r line; do
             echo "::error title=COMPILE_ERROR::${line}"
           done
           tail -n 10 build2410.log | cut -c1-300 | while IFS= read -r line; do
@@ -190,17 +252,17 @@ jobs:
         if: failure() || cancelled()
         run: |
           mkdir -p logs
-          if [ -s openwrt/build2410.log ]; then
-            tail -n 2000 openwrt/build2410.log > logs/build-fail-2410.log
+          if [ -s "$BUILDER/openwrt/build2410.log" ]; then
+            tail -n 2000 "$BUILDER/openwrt/build2410.log" > logs/build-fail-2410.log
             # host 包（如 openssl 测试程序静态链接）会刷大量 warning，把真正的 target
             # 包编译/链接错误挤出 tail。单独提取错误指纹前后上下文，避免根因丢失。
-            grep -nE -B3 -A6 'error:|fatal error:|undefined reference|collect2:|\*\*\* \[[^]]*\] Error|failed to build|No such file|cannot find|relocation truncated|implicit declaration|Hunk FAILED|No file to patch|unknown type name|conflicting|multiple definition|No rule to make target|No space left' openwrt/build2410.log > logs/build-fail-2410-errors.log || true
+            grep -nE -B3 -A6 'error:|fatal error:|undefined reference|collect2:|[*]{2,} \[[^]]*\] Error|failed to build|No such file|cannot find|relocation truncated|implicit declaration|Hunk FAILED|No file to patch|unknown type name|conflicting|multiple definition|No rule to make target|No space left' "$BUILDER/openwrt/build2410.log" > logs/build-fail-2410-errors.log || true
           # hostapd 编译期缺 mld/punct_bitmap 成员。remove_list.txt 已在 setup 阶段
           # rm -rf hostapd/patches 清掉 trunk 旧补丁，残留叠加已排除；当前疑点是 feed 补丁集
           # 与源码基线 4b8ac10c 错配，或个别定义 hunk 在 prepare 阶段 FAILED。
           # 导出 hostapd/patches 清单复核 + 全量补丁应用/FAILED 记录（不 tail，prepare 段在早期）。
-          ls openwrt/package/network/services/hostapd/patches 2>/dev/null > logs/hostapd-patches.list || true
-          grep -nE "patches/[0-9A-Za-z_-]+\.patch|Hunk #|FAILED|Reversed|patch does not apply|No file to patch" openwrt/build2410.log > logs/patch-apply.log || true
+          ls "$BUILDER/openwrt/package/network/services/hostapd/patches" 2>/dev/null > logs/hostapd-patches.list || true
+          grep -nE "patches/[0-9A-Za-z_-]+\.patch|Hunk #|FAILED|Reversed|patch does not apply|No file to patch" "$BUILDER/openwrt/build2410.log" > logs/patch-apply.log || true
           fi
           if [ -s setup2410.log ]; then
             tail -n 300 setup2410.log > logs/setup2410-fail.log
@@ -214,11 +276,14 @@ jobs:
           if [ -s normalize2410.log ]; then
             tail -n 200 normalize2410.log > logs/normalize2410-fail.log
           fi
-          if [ -s openwrt/prep.log ]; then
-            tail -n 120 openwrt/prep.log > logs/prep2410-fail.log
+          if [ -s "$BUILDER/openwrt/prep.log" ]; then
+            tail -n 120 "$BUILDER/openwrt/prep.log" > logs/prep2410-fail.log
           fi
-          if [ -s openwrt/conf.log ]; then
-            tail -n 120 openwrt/conf.log > logs/conf2410-fail.log
+          if [ -s "$BUILDER/openwrt/conf.log" ]; then
+            tail -n 120 "$BUILDER/openwrt/conf.log" > logs/conf2410-fail.log
+          fi
+          if [ -s "$GITHUB_WORKSPACE/diag-disk.txt" ]; then
+            cp "$GITHUB_WORKSPACE/diag-disk.txt" logs/diag-disk.txt
           fi
           ls -l logs || true
           git config user.name "github-actions[bot]"
@@ -232,12 +297,12 @@ jobs:
 
       - name: Post-process & collect artifacts
         run: |
-          cd openwrt
-          mkdir -p "$GITHUB_WORKSPACE/out2410"
+          cd "$BUILDER/openwrt"
+          mkdir -p "$GITHUB_WORKSPACE/out2410" "$BUILDER/pp"
           RAW=$(ls bin/targets/mediatek/filogic/*jcg_pa317m-squashfs-sysupgrade.bin | head -n1)
           echo "RAW=$RAW"
           OUT="$GITHUB_WORKSPACE/out2410/pa317m-openwrt-24.10.3-sysupgrade.bin"
-          if python3 "$GITHUB_WORKSPACE/scripts/postprocess.py" "$RAW" /tmp/pp \
+          if python3 "$GITHUB_WORKSPACE/scripts/postprocess.py" "$RAW" "$BUILDER/pp" \
                "$PWD/staging_dir/host/bin/fwtool" "$OUT"; then
             echo "postprocess OK"
           else
@@ -257,12 +322,13 @@ jobs:
         with:
           name: build-log-2410-${{ github.run_number }}
           path: |
-            openwrt/build2410.log
-            openwrt/conf.log
-            openwrt/prep.log
+            ${{ env.BUILDER }}/openwrt/build2410.log
+            ${{ env.BUILDER }}/openwrt/conf.log
+            ${{ env.BUILDER }}/openwrt/prep.log
             normalize2410.log
             setup2410.log
             defconfig2410.log
+            diag-disk.txt
           retention-days: 14
 
       - name: Upload artifact
