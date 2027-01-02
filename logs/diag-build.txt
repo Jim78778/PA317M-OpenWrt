@@ -1,10 +1,15 @@
---- 2027-01-02T09:09:01Z df ---
+--- 2027-01-02T09:58:40Z df ---
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       145G   22G  123G  15% /
-/dev/root       145G   22G  123G  15% /
+/dev/root       145G   24G  121G  17% /
+/dev/root       145G   24G  121G  17% /
+--- free ---
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       1.0Gi       9.3Gi        48Mi       5.8Gi        14Gi
+Swap:          2.0Gi          0B       2.0Gi
 --- du ---
 344K	staging_dir
 56K	build_dir
 858M	dl
 16K	bin
 2.6M	tools
+4.0K	build2410.log
