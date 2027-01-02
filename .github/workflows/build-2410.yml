@@ -63,16 +63,22 @@ jobs:
           echo "=== df before strong cleanup ==="; df -h / /mnt
           docker rmi -f $(docker images -q) 2>/dev/null
           docker system prune -af --volumes 2>/dev/null
+          sudo rm -rf /var/lib/docker /var/lib/containerd 2>/dev/null
           sudo rm -rf /opt/hostedtoolcache /usr/share/dotnet /usr/local/lib/android \
                        /usr/local/.ghcup /opt/google /opt/microsoft /opt/az 2>/dev/null
           [ -n "${AGENT_TOOLSDIRECTORY:-}" ] && sudo rm -rf "${AGENT_TOOLSDIRECTORY}" 2>/dev/null
+          sudo rm -rf /usr/lib/jvm /usr/local/lib/node_modules /usr/share/node* \
+                       /opt/pipx /home/runner/.local /home/runner/.dotnet \
+                       /home/runner/.config/composer /home/runner/.nvm /home/runner/.gradle \
+                       /home/runner/.npm 2>/dev/null
           sudo rm -rf /root/.cache /home/runner/.cache /home/runner/.rustup /home/runner/.cargo 2>/dev/null
           sudo apt-get purge -y azure-cli ghc* zulu* firefox google-chrome powershell mongodb* 2>/dev/null || true
           sudo swapoff -a 2>/dev/null
           sudo rm -f /swapfile /mnt/swapfile 2>/dev/null
           sudo apt-get autoremove --purge -y 2>/dev/null || true
           sudo apt-get clean
-          echo "=== df after strong cleanup ==="; df -h / /mnt
+          sudo rm -rf /var/cache/apt /var/log/journal/* /var/log/*.log 2>/dev/null
+          echo "=== df after strong cleanup ==="; df -h / /mnt; df -i / /mnt
 
       - name: Expand to LVM builder
         run: |
@@ -96,12 +102,13 @@ jobs:
               fi
             fi
           done
-          if [ "$use_disk" = "0" ] && mountpoint -q /mnt; then
+          if [ "$use_disk" = "0" ] && { mountpoint -q /mnt || [ -d /mnt ]; }; then
             mnt_size=$(df -h /mnt | tail -1 | awk '{print $4}' | sed 's/[[:alpha:]]//g' | sed 's/[.].*//')
             root_size=$(df -h / | tail -1 | awk '{print $4}' | sed 's/[[:alpha:]]//g' | sed 's/[.].*//')
             mnt_size=${mnt_size:-1}; root_size=${root_size:-1}
             echo "mnt_size=${mnt_size}G root_size=${root_size}G"
             if [ "${mnt_size}" -ge 2 ]; then
+              sudo losetup -d /dev/loop6 2>/dev/null; sudo losetup -d /dev/loop7 2>/dev/null
               sudo truncate -s "${mnt_size}G" /mnt/mnt.img 2>/dev/null
               sudo truncate -s "$([ "${root_size}" -gt 4 ] && echo 4 || echo 1)G" /root.img 2>/dev/null
               if sudo losetup /dev/loop6 /mnt/mnt.img 2>/dev/null && \
@@ -116,7 +123,7 @@ jobs:
             fi
           fi
           sudo chown -R runner:runner "$BUILDER"
-          if [ ! -e /swapfile ]; then
+          if [ "$mount_type" != "rootdir" ] && [ ! -e /swapfile ]; then
             sudo fallocate -l 2G /swapfile 2>/dev/null || sudo truncate -s 2G /swapfile
             sudo chmod 600 /swapfile
             sudo mkswap /swapfile >/dev/null 2>&1
@@ -126,6 +133,13 @@ jobs:
           echo "mount_type=$mount_type"
           echo "=== df after expand ==="; df -h / /mnt "$BUILDER" 2>/dev/null
           echo "=== lsblk after expand ==="; lsblk -o NAME,SIZE,TYPE,FSTYPE,MOUNTPOINT 2>/dev/null
+          {
+            echo "=== expand diag mount_type=$mount_type ==="
+            echo "pwd=$PWD builder=$BUILDER"
+            df -h / /mnt "$BUILDER" 2>/dev/null; df -i / /mnt "$BUILDER" 2>/dev/null
+            lsblk -o NAME,SIZE,TYPE,FSTYPE,MOUNTPOINT 2>/dev/null
+            echo "=== top-level dirs on / ==="; sudo du -xh --max-depth=1 / 2>/dev/null | sort -rh | head -15
+          } > "$GITHUB_WORKSPACE/host-diag-disk.txt" 2>&1
 
       - name: Install build dependencies
         run: |
@@ -281,11 +295,26 @@ jobs:
             ls -la "$BUILDER" 2>&1 | head -30
             exit 1
           }
+          export HOME="$BUILDER/home" TMPDIR="$BUILDER/tmp"
+          mkdir -p "$HOME" "$TMPDIR"
           SNAP="$GITHUB_WORKSPACE/diag-build.txt"
           snap() {
             { echo "--- $(date -u +%Y-%m-%dT%H:%M:%SZ) df ---"; df -h / /builder 2>/dev/null
+              echo "--- inodes ---"; df -i / /builder 2>/dev/null
               echo "--- free ---"; free -h
-              echo "--- du ---"; du -sh staging_dir build_dir dl bin tools build2410.log 2>/dev/null; } >> "$SNAP" 2>&1
+              echo "--- du ---"; du -sh staging_dir build_dir dl bin tools build2410.log 2>/dev/null
+              echo "--- top-level dirs on / ---"; sudo du -xh --max-depth=1 / 2>/dev/null | sort -rh | head -10; } >> "$SNAP" 2>&1
+          }
+          disk_avail_gb() { df -P / | awk 'NR==2{print int($4/1024/1024)}'; }
+          disk_ok() {
+            local avail; avail=$(disk_avail_gb)
+            echo "disk_avail=${avail}G" >> build2410.log
+            if [ "${avail:-0}" -lt 5 ]; then
+              kill $wdpid 2>/dev/null; snap
+              echo "::error title=DISK_LOW::root disk only ${avail}G free before $1"
+              return 1
+            fi
+            return 0
           }
           {
             echo "=== build env head $(date -u +%Y-%m-%dT%H:%M:%SZ) ==="
@@ -341,6 +370,7 @@ jobs:
             done
             exit 1
           fi
+          disk_ok "tools/compile" || exit 1
           echo "=== stage tools/compile $(date -u +%FT%TZ) ===" >> build2410.log
           make -j2 tools/compile V=s >> tools2410.log 2>&1
           tools_rc=$?
@@ -353,6 +383,7 @@ jobs:
             done
             exit 1
           fi
+          disk_ok "world" || exit 1
           echo "=== stage world $(date -u +%FT%TZ) ===" >> build2410.log
           make -j2 V=s >> build2410.log 2>&1
           rc=$?
@@ -434,6 +465,9 @@ jobs:
           fi
           if [ -s "$GITHUB_WORKSPACE/host-diag.txt" ]; then
             cp "$GITHUB_WORKSPACE/host-diag.txt" logs/host-diag.txt
+          fi
+          if [ -s "$GITHUB_WORKSPACE/host-diag-disk.txt" ]; then
+            cp "$GITHUB_WORKSPACE/host-diag-disk.txt" logs/host-diag-disk.txt
           fi
           if [ -s "$GITHUB_WORKSPACE/apt-update.log" ]; then
             cp "$GITHUB_WORKSPACE/apt-update.log" logs/apt-update.log
