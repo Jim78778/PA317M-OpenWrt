@@ -341,13 +341,13 @@ jobs:
             done
             exit 1
           fi
-          echo "=== stage tools/stamp-compile $(date -u +%FT%TZ) ===" >> build2410.log
-          make -j2 tools/stamp-compile V=s >> tools2410.log 2>&1
+          echo "=== stage tools/compile $(date -u +%FT%TZ) ===" >> build2410.log
+          make -j2 tools/compile V=s >> tools2410.log 2>&1
           tools_rc=$?
           echo "tools_rc=$tools_rc" >> build2410.log
           if [ "$tools_rc" -ne 0 ]; then
             kill $wdpid 2>/dev/null; snap
-            echo "::error title=TOOLS_FAIL::make tools/stamp-compile exited $tools_rc"
+            echo "::error title=TOOLS_FAIL::make tools/compile exited $tools_rc"
             tail -n 40 tools2410.log | cut -c1-400 | while IFS= read -r line; do
               echo "::error title=TOOLS_TAIL::${line}"
             done
