@@ -151,14 +151,26 @@ jobs:
 
       - name: Install build dependencies
         run: |
-          sudo apt-get update
+          set +e
+          # apt 源抖动 / 包定位失败在需 JS 渲染的 step log 里看不到，先把 update/install
+          # 输出落盘，随失败日志归档；host 工具链取证无论 apt 成败都生成。
+          sudo apt-get update > "$GITHUB_WORKSPACE/apt-update.log" 2>&1
+          upd_rc=$?
+          echo "apt-update rc=$upd_rc"
+          # OpenWrt 24.10 不产出 Java 包；ecj/fastjar/java-propose-classpath 为冗余，
+          # 个别新镜像被移除会整批 locate 失败，故移除。
           sudo apt-get install -y build-essential clang flex bison g++ gawk \
             gcc-multilib g++-multilib gettext git libncurses-dev libssl-dev \
             python3 python3-setuptools rsync swig unzip zlib1g-dev coreutils \
-            file wget patch time xsltproc libelf-dev ecj fastjar java-propose-classpath
+            file wget patch time xsltproc libelf-dev \
+            > "$GITHUB_WORKSPACE/apt-install.log" 2>&1
+          inst_rc=$?
+          echo "apt-install rc=$inst_rc"
           # 记录 host 工具链取证：runner 镜像可能用 cargo(uutils) coreutils 抢占 PATH，
           # OpenWrt prereq 要求 GNU install；step log 需 JS 抓不到，落盘后随失败日志归档。
           {
+            echo "=== apt-update rc=$upd_rc ==="; tail -n 30 "$GITHUB_WORKSPACE/apt-update.log" 2>&1
+            echo "=== apt-install rc=$inst_rc ==="; tail -n 80 "$GITHUB_WORKSPACE/apt-install.log" 2>&1
             echo "=== PATH ==="; echo "$PATH"
             echo "=== which -a (install/cp/awk/grep/sed/patch/diff/tar/find/stat) ==="
             for t in install cp awk grep sed patch diff tar find stat gzip bzip2 unzip wget which xargs realpath getopt seq; do
@@ -170,6 +182,7 @@ jobs:
             echo "=== compiler/interpretor ==="; echo -n "gcc: "; gcc -dumpversion 2>&1; echo -n "g++: "; g++ -dumpversion 2>&1; echo -n "python3: "; python3 -V 2>&1
           } > "$GITHUB_WORKSPACE/host-diag.txt" 2>&1
           cat "$GITHUB_WORKSPACE/host-diag.txt"
+          [ "$upd_rc" -eq 0 ] && [ "$inst_rc" -eq 0 ] || exit 1
 
       - name: Clone OpenWrt v24.10.3
         run: |
@@ -373,6 +386,7 @@ jobs:
       - name: Commit failure log
         if: failure() || cancelled()
         run: |
+          set +e
           mkdir -p logs
           if [ -s "$BUILDER/openwrt/build2410.log" ]; then
             tail -n 2000 "$BUILDER/openwrt/build2410.log" > logs/build-fail-2410.log
@@ -431,6 +445,12 @@ jobs:
           fi
           if [ -s "$GITHUB_WORKSPACE/host-diag.txt" ]; then
             cp "$GITHUB_WORKSPACE/host-diag.txt" logs/host-diag.txt
+          fi
+          if [ -s "$GITHUB_WORKSPACE/apt-update.log" ]; then
+            cp "$GITHUB_WORKSPACE/apt-update.log" logs/apt-update.log
+          fi
+          if [ -s "$GITHUB_WORKSPACE/apt-install.log" ]; then
+            cp "$GITHUB_WORKSPACE/apt-install.log" logs/apt-install.log
           fi
           ls -l logs || true
           git config user.name "github-actions[bot]"
