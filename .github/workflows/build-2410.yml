@@ -175,7 +175,7 @@ jobs:
           fi
           echo "build rc=$rc"
           if [ "$rc" -eq 0 ]; then exit 0; fi
-          grep -nE '\*\* \[[^]]*\] Error' build2410.log | tail -n 8 | cut -c1-300 | while IFS= read -r line; do
+          grep -nE '\*\*\* \[[^]]*\] Error' build2410.log | tail -n 8 | cut -c1-300 | while IFS= read -r line; do
             echo "::error title=FAIL_TARGET::${line}"
           done
           grep -nE "error:|fatal error:|undefined reference|collect2:|relocation truncated|No rule to make target" build2410.log | tail -n 12 | cut -c1-400 | while IFS= read -r line; do
@@ -194,7 +194,7 @@ jobs:
             tail -n 2000 openwrt/build2410.log > logs/build-fail-2410.log
             # host 包（如 openssl 测试程序静态链接）会刷大量 warning，把真正的 target
             # 包编译/链接错误挤出 tail。单独提取错误指纹前后上下文，避免根因丢失。
-            grep -nE -B3 -A6 'error:|fatal error:|undefined reference|collect2:|\*\* \[[^]]*\] Error|failed to build|No such file|cannot find|relocation truncated|implicit declaration|Hunk FAILED|No file to patch|unknown type name|conflicting|multiple definition|No rule to make target|No space left' openwrt/build2410.log > logs/build-fail-2410-errors.log || true
+            grep -nE -B3 -A6 'error:|fatal error:|undefined reference|collect2:|\*\*\* \[[^]]*\] Error|failed to build|No such file|cannot find|relocation truncated|implicit declaration|Hunk FAILED|No file to patch|unknown type name|conflicting|multiple definition|No rule to make target|No space left' openwrt/build2410.log > logs/build-fail-2410-errors.log || true
           # hostapd 编译期缺 mld/punct_bitmap 成员。remove_list.txt 已在 setup 阶段
           # rm -rf hostapd/patches 清掉 trunk 旧补丁，残留叠加已排除；当前疑点是 feed 补丁集
           # 与源码基线 4b8ac10c 错配，或个别定义 hunk 在 prepare 阶段 FAILED。
