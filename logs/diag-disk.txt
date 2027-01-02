@@ -5,8 +5,60 @@ Filesystem            Size  Used Avail Use% Mounted on
 /dev/mapper/cow-root  145G   56G   90G  39% /
 === inodes ===
 Filesystem             Inodes   IUsed    IFree IUse% Mounted on
-/dev/mapper/cow-root 18690560 1073083 17617477    6% /
-/dev/mapper/cow-root 18690560 1073083 17617477    6% /
+/dev/mapper/cow-root 18690560 1073084 17617476    6% /
+/dev/mapper/cow-root 18690560 1073084 17617476    6% /
+=== block devices (lsblk) ===
+NAME           SIZE TYPE FSTYPE          MOUNTPOINT
+loop0           74M loop squashfs        /snap/core22/3177
+loop1         32.5M loop squashfs        /snap/snapd/28332
+zram0            3G disk swap            [SWAP]
+nvme0n1        150G disk                 
+├─nvme0n1p1  148.9G part ext4            
+│ └─cow-root 148.9G dm   ext4            /
+├─nvme0n1p13  1023M part ext4            /boot
+├─nvme0n1p14     4M part                 
+└─nvme0n1p15   106M part vfat            /boot/efi
+nvme1n1      220.7G disk DM_snapshot_cow 
+└─cow-root   148.9G dm   ext4            /
+=== blkid ===
+device     fs_type label    mount point    UUID
+
+/dev/loop1                  /snap/snapd/28332 
+/dev/nvme0n1p1
+                            (not mounted)  
+/dev/nvme0n1p14
+                            (not mounted)  
+/dev/nvme0n1p15
+                            /boot/efi      
+/dev/nvme0n1p13
+                            /boot          
+/dev/loop0                  /snap/core22/3177 
+/dev/mapper/cow-root
+                            /              
+/dev/nvme1n1
+                            (not mounted)  
+/dev/zram0                  [SWAP]         
+=== mounts ===
+/dev/mapper/cow-root on / type ext4 (rw,relatime,discard,journal_async_commit,nobarrier,errors=remount-ro,commit=30,data=writeback)
+securityfs on /sys/kernel/security type securityfs (rw,nosuid,nodev,noexec,relatime)
+none on /sys/fs/pstore type pstore (rw,nosuid,nodev,noexec,relatime)
+efivarfs on /sys/firmware/efi/efivars type efivarfs (rw,nosuid,nodev,noexec,relatime)
+bpf on /sys/fs/bpf type bpf (rw,nosuid,nodev,noexec,relatime,mode=700)
+configfs on /sys/kernel/config type configfs (rw,nosuid,nodev,noexec,relatime)
+none on /run/credentials/systemd-journald.service type tmpfs (ro,nosuid,nodev,noexec,relatime,nosymfollow,size=1024k,nr_inodes=1024,mode=700,inode64,noswap)
+hugetlbfs on /dev/hugepages type hugetlbfs (rw,nosuid,nodev,relatime,pagesize=2M)
+debugfs on /sys/kernel/debug type debugfs (rw,nosuid,nodev,noexec,relatime)
+fusectl on /sys/fs/fuse/connections type fusectl (rw,nosuid,nodev,noexec,relatime)
+tracefs on /sys/kernel/tracing type tracefs (rw,nosuid,nodev,noexec,relatime)
+none on /run/credentials/systemd-resolved.service type tmpfs (ro,nosuid,nodev,noexec,relatime,nosymfollow,size=1024k,nr_inodes=1024,mode=700,inode64,noswap)
+/var/lib/snapd/snaps/snapd_28332.snap on /snap/snapd/28332 type squashfs (ro,nodev,relatime,errors=continue,threads=single,x-gdu.hide,x-gvfs-hide)
+/var/lib/snapd/snaps/core22_3177.snap on /snap/core22/3177 type squashfs (ro,nodev,relatime,errors=continue,threads=single,x-gdu.hide,x-gvfs-hide)
+/dev/nvme0n1p13 on /boot type ext4 (rw,relatime)
+/dev/nvme0n1p15 on /boot/efi type vfat (rw,relatime,fmask=0077,dmask=0077,codepage=437,iocharset=iso8859-1,shortname=mixed,errors=remount-ro)
+binfmt_misc on /proc/sys/fs/binfmt_misc type binfmt_misc (rw,nosuid,nodev,noexec,relatime)
+none on /run/credentials/systemd-networkd.service type tmpfs (ro,nosuid,nodev,noexec,relatime,nosymfollow,size=1024k,nr_inodes=1024,mode=700,inode64,noswap)
+none on /run/credentials/getty@tty1.service type tmpfs (ro,nosuid,nodev,noexec,relatime,nosymfollow,size=1024k,nr_inodes=1024,mode=700,inode64,noswap)
+none on /run/credentials/serial-getty@ttyS0.service type tmpfs (ro,nosuid,nodev,noexec,relatime,nosymfollow,size=1024k,nr_inodes=1024,mode=700,inode64,noswap)
 === docker ===
 TYPE            TOTAL     ACTIVE    SIZE      RECLAIMABLE
 Images          6         0         3.768GB   3.768GB (99%)

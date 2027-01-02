@@ -1,0 +1,19 @@
+Cloning into '/builder/openwrt'...
+warning: refs/tags/v24.10.3 66c462de62c2c49ef228a4fb0ea243340be0a2a7 is not a commit!
+Note: switching to 'dbd975a3b674c917d2f3b6663864084421944909'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+

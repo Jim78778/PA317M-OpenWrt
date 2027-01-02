@@ -1,41 +1,41 @@
 
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-pcie-01-pcie-mediatek-gen3-Add-PCIe-max-link-width-adjustment.patch using plaintext: 
+Applying /builder/openwrt/target/linux/mediatek/patches-6.6/999-pcie-01-pcie-mediatek-gen3-Add-PCIe-max-link-width-adjustment.patch using plaintext: 
 patching file drivers/pci/controller/pcie-mediatek-gen3.c
 
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-pcie-02-pcie-mediatek-gen3-Add-PCIe-IRQ-affinity-support.patch using plaintext: 
+Applying /builder/openwrt/target/linux/mediatek/patches-6.6/999-pcie-02-pcie-mediatek-gen3-Add-PCIe-IRQ-affinity-support.patch using plaintext: 
 patching file drivers/pci/controller/pcie-mediatek-gen3.c
 
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-pcie-03-pcie-mediatek-gen3-Add-WIFI-HW-reset-flow.patch using plaintext: 
+Applying /builder/openwrt/target/linux/mediatek/patches-6.6/999-pcie-03-pcie-mediatek-gen3-Add-WIFI-HW-reset-flow.patch using plaintext: 
 patching file drivers/pci/controller/pcie-mediatek-gen3.c
 
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-pcie-04-pcie-mediatek-gen3-adjust-WIFI-HW-reset-flow.patch using plaintext: 
+Applying /builder/openwrt/target/linux/mediatek/patches-6.6/999-pcie-04-pcie-mediatek-gen3-adjust-WIFI-HW-reset-flow.patch using plaintext: 
 patching file drivers/pci/controller/pcie-mediatek-gen3.c
 
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-pcie-05-pcie-mediatek-gen3-Add-deassert-delay-for-WIFI-HW-re.patch using plaintext: 
+Applying /builder/openwrt/target/linux/mediatek/patches-6.6/999-pcie-05-pcie-mediatek-gen3-Add-deassert-delay-for-WIFI-HW-re.patch using plaintext: 
 patching file drivers/pci/controller/pcie-mediatek-gen3.c
 
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-pcie-06-pcie-mediatek-gen3-Add-soft-off-and-soft-on-API.patch using plaintext: 
+Applying /builder/openwrt/target/linux/mediatek/patches-6.6/999-pcie-06-pcie-mediatek-gen3-Add-soft-off-and-soft-on-API.patch using plaintext: 
 patching file drivers/pci/controller/pcie-mediatek-gen3.c
 
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-pinctrl-01-pinctrl-mediatek-add-mt7987-pinctrl-support.patch using plaintext: 
+Applying /builder/openwrt/target/linux/mediatek/patches-6.6/999-pinctrl-01-pinctrl-mediatek-add-mt7987-pinctrl-support.patch using plaintext: 
 patching file drivers/pinctrl/mediatek/Kconfig
 patching file drivers/pinctrl/mediatek/Makefile
 
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-spi-01-fix-calibration-message.patch using plaintext: 
+Applying /builder/openwrt/target/linux/mediatek/patches-6.6/999-spi-01-fix-calibration-message.patch using plaintext: 
 patching file drivers/mtd/nand/spi/core.c
 Hunk #1 succeeded at 1289 (offset 4 lines).
 patching file drivers/spi/spi.c
 
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-spi-mt65xx-01-fix-dual-quad-mode-of-transfer-one-op.patch using plaintext: 
+Applying /builder/openwrt/target/linux/mediatek/patches-6.6/999-spi-mt65xx-01-fix-dual-quad-mode-of-transfer-one-op.patch using plaintext: 
 patching file drivers/spi/spi-mt65xx.c
 
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-spi-nand-01-integrate-ONFI-and-CASN-manipulation.patch using plaintext: 
+Applying /builder/openwrt/target/linux/mediatek/patches-6.6/999-spi-nand-01-integrate-ONFI-and-CASN-manipulation.patch using plaintext: 
 patching file drivers/mtd/nand/raw/nand_onfi.c
 patching file drivers/mtd/nand/param.c
 patching file include/linux/mtd/param.h
 patching file drivers/mtd/nand/Makefile
 
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-spi-nand-02-Add-CASN-support.patch using plaintext: 
+Applying /builder/openwrt/target/linux/mediatek/patches-6.6/999-spi-nand-02-Add-CASN-support.patch using plaintext: 
 patching file drivers/mtd/nand/spi/core.c
 Hunk #5 succeeded at 1101 (offset 4 lines).
 Hunk #6 succeeded at 1368 (offset 4 lines).
@@ -48,20 +48,20 @@ Hunk #4 succeeded at 534 (offset 1 line).
 Hunk #5 succeeded at 621 (offset 1 line).
 patching file include/linux/mtd/casn.h
 
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-spi-nand-03-Fix-CASN-page-field-spanning-issues.patch using plaintext: 
+Applying /builder/openwrt/target/linux/mediatek/patches-6.6/999-spi-nand-03-Fix-CASN-page-field-spanning-issues.patch using plaintext: 
 patching file drivers/mtd/nand/spi/core.c
 Hunk #1 succeeded at 1711 (offset -218 lines).
 
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-spi-nor-01-fix-3B-4B-calibration.patch using plaintext: 
+Applying /builder/openwrt/target/linux/mediatek/patches-6.6/999-spi-nor-01-fix-3B-4B-calibration.patch using plaintext: 
 patching file drivers/mtd/spi-nor/core.c
 
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-spi-nor-02-fix-en25qh256-attribute.patch using plaintext: 
+Applying /builder/openwrt/target/linux/mediatek/patches-6.6/999-spi-nor-02-fix-en25qh256-attribute.patch using plaintext: 
 patching file drivers/mtd/spi-nor/eon.c
 
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-spi-nor-03-add-new-devices.patch using plaintext: 
+Applying /builder/openwrt/target/linux/mediatek/patches-6.6/999-spi-nor-03-add-new-devices.patch using plaintext: 
 patching file drivers/mtd/spi-nor/macronix.c
 
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-tphy-01-phy-mtk-tphy-Add-PCIe-2-lane-efuse-support.patch using plaintext: 
+Applying /builder/openwrt/target/linux/mediatek/patches-6.6/999-tphy-01-phy-mtk-tphy-Add-PCIe-2-lane-efuse-support.patch using plaintext: 
 patching file drivers/phy/mediatek/phy-mtk-tphy.c
 Hunk #1 succeeded at 46 (offset 2 lines).
 Hunk #2 succeeded at 285 (offset 5 lines).
@@ -74,7 +74,7 @@ Hunk #8 succeeded at 1609 (offset 10 lines).
 Hunk #9 succeeded at 1664 (offset 10 lines).
 Hunk #10 succeeded at 1678 (offset 10 lines).
 
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-tphy-02-phy-mtk-tphy-add-auto-load-valid-check-mechanism.patch using plaintext: 
+Applying /builder/openwrt/target/linux/mediatek/patches-6.6/999-tphy-02-phy-mtk-tphy-add-auto-load-valid-check-mechanism.patch using plaintext: 
 patching file drivers/phy/mediatek/phy-mtk-tphy.c
 Hunk #1 succeeded at 332 (offset 5 lines).
 Hunk #2 succeeded at 1302 (offset 10 lines).
@@ -87,34 +87,34 @@ Hunk #8 succeeded at 1488 (offset 10 lines).
 Hunk #9 succeeded at 1508 (offset 10 lines).
 Hunk #10 succeeded at 1531 (offset 10 lines).
 
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-tphy-03-phy-mtk-tphy-one-setting-of-TTSSC-Freq-Dev-for-all-IC-cases.patch using plaintext: 
+Applying /builder/openwrt/target/linux/mediatek/patches-6.6/999-tphy-03-phy-mtk-tphy-one-setting-of-TTSSC-Freq-Dev-for-all-IC-cases.patch using plaintext: 
 patching file drivers/phy/mediatek/phy-mtk-tphy.c
 Hunk #1 succeeded at 202 (offset 2 lines).
 Hunk #2 succeeded at 355 (offset 5 lines).
 Hunk #3 succeeded at 821 (offset 6 lines).
 Hunk #4 succeeded at 1191 (offset 10 lines).
 
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-wdt-01-add-clamp-to-set-timeout.patch using plaintext: 
+Applying /builder/openwrt/target/linux/mediatek/patches-6.6/999-wdt-01-add-clamp-to-set-timeout.patch using plaintext: 
 patching file drivers/watchdog/mtk_wdt.c
 
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-xHCI-01-change-compliance-mode-de-emphasis-default-as-g.patch using plaintext: 
+Applying /builder/openwrt/target/linux/mediatek/patches-6.6/999-xHCI-01-change-compliance-mode-de-emphasis-default-as-g.patch using plaintext: 
 patching file drivers/usb/host/xhci-mtk.c
 patching file drivers/usb/host/xhci-mtk.h
 
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-xHCI-02-xhci-mtk-mt79xx-USB-2.0-USBIF-compliance-toolkit.patch using plaintext: 
+Applying /builder/openwrt/target/linux/mediatek/patches-6.6/999-xHCI-02-xhci-mtk-mt79xx-USB-2.0-USBIF-compliance-toolkit.patch using plaintext: 
 patching file drivers/usb/host/Kconfig
 patching file drivers/usb/host/Makefile
 patching file drivers/usb/host/xhci-mtk.c
 patching file drivers/usb/host/xhci-mtk.h
 
-Applying /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek/patches-6.6/999-xHCI-03-usb-add-embedded-Host-feature-support.patch using plaintext: 
+Applying /builder/openwrt/target/linux/mediatek/patches-6.6/999-xHCI-03-usb-add-embedded-Host-feature-support.patch using plaintext: 
 patching file drivers/usb/core/hub.c
 Hunk #1 succeeded at 2519 (offset 39 lines).
 Hunk #2 succeeded at 5027 (offset 40 lines).
 patching file drivers/usb/core/otg_productlist.h
 patching file drivers/usb/host/xhci-mtk.c
-touch /home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.6.104/.prepared_1453769e0934576c5c532c9c624f57cf
-make[3]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux/mediatek'
-make[2]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt/target/linux'
-time: target/linux/prepare#9.38#5.59#6.62
-make[1]: Leaving directory '/home/runner/work/PA317M-OpenWrt/PA317M-OpenWrt/openwrt'
+touch /builder/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-6.6.104/.prepared_4ce4d8aef8e00ce8599b5ad432bee7ac
+make[3]: Leaving directory '/builder/openwrt/target/linux/mediatek'
+make[2]: Leaving directory '/builder/openwrt/target/linux'
+time: target/linux/prepare#7.75#3.86#5.08
+make[1]: Leaving directory '/builder/openwrt'
