@@ -30,6 +30,10 @@ jobs:
           large-packages: true
           docker-images: true
           swap-storage: true
+          # OpenWrt 编译只用系统 apt 工具链（gcc/python3/make），不依赖预编译
+          # Node/Go/Python/Ruby/CodeQL 工具链；删掉它们再腾空间，避免编译后期
+          # No space left on device（run 53216790327 runner 写 diag 日志失败）。
+          preinstalled-runtimes: true
 
       - name: Checkout build scripts
         uses: actions/checkout@v4
@@ -41,6 +45,19 @@ jobs:
             gcc-multilib g++-multilib gettext git libncurses-dev libssl-dev \
             python3 python3-setuptools rsync swig unzip zlib1g-dev coreutils \
             file wget patch time xsltproc libelf-dev ecj fastjar java-propose-classpath
+
+      - name: Extra disk cleanup
+        run: |
+          set +e
+          echo "=== df before extra cleanup ==="
+          df -h / /mnt 2>/dev/null || true
+          # 残留大目录：CodeQL 包、Haskell ghcup、预编译工具链缓存、用户/apt 缓存
+          sudo rm -rf /opt/hostedtoolcache/CodeQL /usr/local/.ghcup 2>/dev/null
+          sudo rm -rf /root/.cache /home/runner/.cache 2>/dev/null
+          sudo apt-get clean
+          sudo apt-get autoremove -y 2>/dev/null
+          echo "=== df after extra cleanup ==="
+          df -h / /mnt 2>/dev/null || true
 
       - name: Clone OpenWrt v24.10.3
         run: |
@@ -170,14 +187,14 @@ jobs:
           exit 1
 
       - name: Commit failure log
-        if: failure()
+        if: failure() || cancelled()
         run: |
           mkdir -p logs
           if [ -s openwrt/build2410.log ]; then
             tail -n 2000 openwrt/build2410.log > logs/build-fail-2410.log
             # host 包（如 openssl 测试程序静态链接）会刷大量 warning，把真正的 target
             # 包编译/链接错误挤出 tail。单独提取错误指纹前后上下文，避免根因丢失。
-            grep -nE -B3 -A6 'error:|fatal error:|undefined reference|collect2:|\*\* \[[^]]*\] Error|failed to build|No such file|cannot find|relocation truncated|implicit declaration|Hunk FAILED|No file to patch|unknown type name|conflicting|multiple definition|No rule to make target' openwrt/build2410.log > logs/build-fail-2410-errors.log || true
+            grep -nE -B3 -A6 'error:|fatal error:|undefined reference|collect2:|\*\* \[[^]]*\] Error|failed to build|No such file|cannot find|relocation truncated|implicit declaration|Hunk FAILED|No file to patch|unknown type name|conflicting|multiple definition|No rule to make target|No space left' openwrt/build2410.log > logs/build-fail-2410-errors.log || true
           # hostapd 编译期缺 mld/punct_bitmap 成员。remove_list.txt 已在 setup 阶段
           # rm -rf hostapd/patches 清掉 trunk 旧补丁，残留叠加已排除；当前疑点是 feed 补丁集
           # 与源码基线 4b8ac10c 错配，或个别定义 hunk 在 prepare 阶段 FAILED。
@@ -206,10 +223,12 @@ jobs:
           ls -l logs || true
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git pull --rebase --autostash || true
+          # runner checkout 即最新 main、独占工作区，无需 pull --rebase（autostash 在脏
+          # 工作区可能冲突）。push 失败要显式暴露并退出非零，不再用 || true 吞掉，
+          # 否则失败日志永远留在 runner、仓库读不到。
           git add logs
-          git commit -m "ci: 2410 failure log for run ${{ github.run_number }}" || echo "no change"
-          git push || true
+          git commit -m "ci: 2410 failure log for run ${{ github.run_number }}" || { echo "no change to commit"; exit 0; }
+          git push || { echo "::error title=LOG_PUSH_FAILED::git push failure-log"; git status --short; exit 1; }
 
       - name: Post-process & collect artifacts
         run: |
