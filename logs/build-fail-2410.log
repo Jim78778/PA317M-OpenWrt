@@ -1,4 +1,4 @@
-=== build env head 2027-01-02T12:47:23Z ===
+=== build env head 2027-01-02T13:42:55Z ===
 pwd=/builder/openwrt builder=/builder
 GNU Make 4.4.1
 cc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
@@ -10,37 +10,37 @@ Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       145G   24G  121G  17% /
 /dev/root       145G   24G  121G  17% /
 --- openwrt top ---
-total 452
-drwxr-xr-x 21 runner runner   4096 Jan  2 12:47 .
-drwxr-xr-x  4 runner runner   4096 Jan  2 12:29 ..
--rw-r--r--  1 runner runner 276747 Jan  2 12:31 .config
--rw-r--r--  1 runner runner    718 Jan  2 12:31 .config.old
-drwxr-xr-x  3 runner runner   4096 Jan  2 12:29 .devcontainer
-drwxr-xr-x  7 runner runner   4096 Jan  2 12:29 .git
--rw-r--r--  1 runner runner      8 Jan  2 12:29 .gitattributes
-drwxr-xr-x  4 runner runner   4096 Jan  2 12:29 .github
--rw-r--r--  1 runner runner    362 Jan  2 12:29 .gitignore
-drwxr-xr-x  2 runner runner   4096 Jan  2 12:29 .vscode
--rw-r--r--  1 runner runner    106 Jan  2 12:29 BSDmakefile
--rw-r--r--  1 runner runner    284 Jan  2 12:29 COPYING
--rw-r--r--  1 runner runner    668 Jan  2 12:29 Config.in
-drwxr-xr-x  2 runner runner   4096 Jan  2 12:29 LICENSES
--rw-r--r--  1 runner runner   4233 Jan  2 12:29 Makefile
--rw-r--r--  1 runner runner   4296 Jan  2 12:29 README.md
-drwxr-xr-x  3 runner runner   4096 Jan  2 12:32 bin
--rw-r--r--  1 runner runner    497 Jan  2 12:47 build2410.log
-drwxr-xr-x  4 runner runner   4096 Jan  2 12:32 build_dir
-drwxr-xr-x  2 runner runner   4096 Jan  2 12:29 config
-drwxr-xr-x  2 runner runner  12288 Jan  2 12:47 dl
-drwxr-xr-x 10 runner runner   4096 Jan  2 12:30 feeds
--rw-r--r--  1 runner runner    395 Jan  2 12:29 feeds.conf.default
-drwxr-xr-x  3 runner runner   4096 Jan  2 12:29 files
-drwxr-xr-x  3 runner runner   4096 Jan  2 12:29 include
-drwxr-xr-x 12 runner runner   4096 Jan  2 12:30 package
--rw-r--r--  1 runner runner  16947 Jan  2 12:29 rules.mk
-drwxr-xr-x  4 runner runner   4096 Jan  2 12:29 scripts
-drwxr-xr-x  5 runner runner   4096 Jan  2 12:31 staging_dir
-=== prereq pre-check 2027-01-02T12:47:23Z ===
+total 444
+drwxr-xr-x 21 runner runner   4096 Jan  2 13:42 .
+drwxr-xr-x  4 runner runner   4096 Jan  2 13:23 ..
+-rw-r--r--  1 runner runner 276747 Jan  2 13:26 .config
+-rw-r--r--  1 runner runner    718 Jan  2 13:26 .config.old
+drwxr-xr-x  3 runner runner   4096 Jan  2 13:23 .devcontainer
+drwxr-xr-x  7 runner runner   4096 Jan  2 13:23 .git
+-rw-r--r--  1 runner runner      8 Jan  2 13:23 .gitattributes
+drwxr-xr-x  4 runner runner   4096 Jan  2 13:23 .github
+-rw-r--r--  1 runner runner    362 Jan  2 13:23 .gitignore
+drwxr-xr-x  2 runner runner   4096 Jan  2 13:23 .vscode
+-rw-r--r--  1 runner runner    106 Jan  2 13:23 BSDmakefile
+-rw-r--r--  1 runner runner    284 Jan  2 13:23 COPYING
+-rw-r--r--  1 runner runner    668 Jan  2 13:23 Config.in
+drwxr-xr-x  2 runner runner   4096 Jan  2 13:23 LICENSES
+-rw-r--r--  1 runner runner   4233 Jan  2 13:23 Makefile
+-rw-r--r--  1 runner runner   4296 Jan  2 13:23 README.md
+drwxr-xr-x  3 runner runner   4096 Jan  2 13:26 bin
+-rw-r--r--  1 runner runner    497 Jan  2 13:42 build2410.log
+drwxr-xr-x  4 runner runner   4096 Jan  2 13:26 build_dir
+drwxr-xr-x  2 runner runner   4096 Jan  2 13:23 config
+drwxr-xr-x  2 runner runner   4096 Jan  2 13:42 dl
+drwxr-xr-x 10 runner runner   4096 Jan  2 13:25 feeds
+-rw-r--r--  1 runner runner    395 Jan  2 13:23 feeds.conf.default
+drwxr-xr-x  3 runner runner   4096 Jan  2 13:23 files
+drwxr-xr-x  3 runner runner   4096 Jan  2 13:23 include
+drwxr-xr-x 12 runner runner   4096 Jan  2 13:25 package
+-rw-r--r--  1 runner runner  16947 Jan  2 13:23 rules.mk
+drwxr-xr-x  4 runner runner   4096 Jan  2 13:23 scripts
+drwxr-xr-x  5 runner runner   4096 Jan  2 13:26 staging_dir
+=== prereq pre-check 2027-01-02T13:42:56Z ===
 ORIG_PATH=/snap/bin:/home/runner/.local/bin:/opt/pipx_bin:/home/runner/.cargo/bin:/home/runner/.config/composer/vendor/bin:/usr/local/.ghcup/bin:/home/runner/.dotnet/tools:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
 -- tool resolution --
 -- make: /usr/bin/make
@@ -60,44 +60,44 @@ ORIG_PATH=/snap/bin:/home/runner/.local/bin:/opt/pipx_bin:/home/runner/.cargo/bi
 -- seq: /usr/bin/seq
 -- realpath: /usr/bin/realpath
 -- scripts/config/conf:
--rwxr-xr-x 1 runner runner 141152 Jan  2 12:30 scripts/config/conf
+-rwxr-xr-x 1 runner runner 141152 Jan  2 13:25 scripts/config/conf
 -- staging_dir/host/bin:
 total 56
-drwxr-xr-x 2 runner runner  4096 Jan  2 12:47 .
-drwxr-xr-x 7 runner runner  4096 Jan  2 12:32 ..
-lrwxrwxrwx 1 runner runner    12 Jan  2 12:47 awk -> /usr/bin/awk
-lrwxrwxrwx 1 runner runner    13 Jan  2 12:30 bash -> /usr/bin/bash
-lrwxrwxrwx 1 runner runner    14 Jan  2 12:47 bzip2 -> /usr/bin/bzip2
-lrwxrwxrwx 1 runner runner    11 Jan  2 12:47 cp -> /usr/bin/cp
-lrwxrwxrwx 1 runner runner    13 Jan  2 12:47 diff -> /usr/bin/diff
-lrwxrwxrwx 1 runner runner    14 Jan  2 12:47 egrep -> /usr/bin/egrep
-lrwxrwxrwx 1 runner runner    13 Jan  2 12:47 file -> /usr/bin/file
-lrwxrwxrwx 1 runner runner    13 Jan  2 12:47 find -> /usr/bin/find
--rwxr-xr-x 1 runner runner 17360 Jan  2 12:32 flock
-lrwxrwxrwx 1 runner runner    12 Jan  2 12:47 g++ -> /usr/bin/g++
-lrwxrwxrwx 1 runner runner    12 Jan  2 12:47 gcc -> /usr/bin/gcc
-lrwxrwxrwx 1 runner runner    15 Jan  2 12:47 getopt -> /usr/bin/getopt
-lrwxrwxrwx 1 runner runner    12 Jan  2 12:30 git -> /usr/bin/git
-lrwxrwxrwx 1 runner runner    13 Jan  2 12:47 grep -> /usr/bin/grep
-lrwxrwxrwx 1 runner runner    13 Jan  2 12:47 gzip -> /usr/bin/gzip
-lrwxrwxrwx 1 runner runner    16 Jan  2 12:47 install -> /usr/bin/install
-lrwxrwxrwx 1 runner runner    32 Jan  2 12:47 ldconfig -> /builder/openwrt/scripts/noop.sh
--rwxr-xr-x 1 runner runner 25392 Jan  2 12:30 mkhash
-lrwxrwxrwx 1 runner runner    14 Jan  2 12:47 patch -> /usr/bin/patch
-lrwxrwxrwx 1 runner runner    13 Jan  2 12:47 perl -> /usr/bin/perl
-lrwxrwxrwx 1 runner runner    16 Jan  2 12:47 python -> /usr/bin/python3
-lrwxrwxrwx 1 runner runner    16 Jan  2 12:47 python3 -> /usr/bin/python3
-lrwxrwxrwx 1 runner runner    17 Jan  2 12:47 realpath -> /usr/bin/realpath
-lrwxrwxrwx 1 runner runner    14 Jan  2 12:47 rsync -> /usr/bin/rsync
-lrwxrwxrwx 1 runner runner    12 Jan  2 12:47 seq -> /usr/bin/seq
-lrwxrwxrwx 1 runner runner    13 Jan  2 12:47 stat -> /usr/bin/stat
-lrwxrwxrwx 1 runner runner    12 Jan  2 12:47 tar -> /usr/bin/tar
-lrwxrwxrwx 1 runner runner    14 Jan  2 12:47 unzip -> /usr/bin/unzip
-lrwxrwxrwx 1 runner runner    13 Jan  2 12:47 wget -> /usr/bin/wget
-lrwxrwxrwx 1 runner runner    14 Jan  2 12:47 which -> /usr/bin/which
-lrwxrwxrwx 1 runner runner    14 Jan  2 12:47 xargs -> /usr/bin/xargs
-lrwxrwxrwx 1 runner runner    32 Jan  2 12:30 xxd -> /builder/openwrt/scripts/xxdi.pl
-=== prereq check 2027-01-02T12:47:23Z ===
+drwxr-xr-x 2 runner runner  4096 Jan  2 13:42 .
+drwxr-xr-x 7 runner runner  4096 Jan  2 13:26 ..
+lrwxrwxrwx 1 runner runner    12 Jan  2 13:42 awk -> /usr/bin/awk
+lrwxrwxrwx 1 runner runner    13 Jan  2 13:24 bash -> /usr/bin/bash
+lrwxrwxrwx 1 runner runner    14 Jan  2 13:42 bzip2 -> /usr/bin/bzip2
+lrwxrwxrwx 1 runner runner    11 Jan  2 13:42 cp -> /usr/bin/cp
+lrwxrwxrwx 1 runner runner    13 Jan  2 13:42 diff -> /usr/bin/diff
+lrwxrwxrwx 1 runner runner    14 Jan  2 13:42 egrep -> /usr/bin/egrep
+lrwxrwxrwx 1 runner runner    13 Jan  2 13:42 file -> /usr/bin/file
+lrwxrwxrwx 1 runner runner    13 Jan  2 13:42 find -> /usr/bin/find
+-rwxr-xr-x 1 runner runner 17360 Jan  2 13:26 flock
+lrwxrwxrwx 1 runner runner    12 Jan  2 13:42 g++ -> /usr/bin/g++
+lrwxrwxrwx 1 runner runner    12 Jan  2 13:42 gcc -> /usr/bin/gcc
+lrwxrwxrwx 1 runner runner    15 Jan  2 13:42 getopt -> /usr/bin/getopt
+lrwxrwxrwx 1 runner runner    12 Jan  2 13:24 git -> /usr/bin/git
+lrwxrwxrwx 1 runner runner    13 Jan  2 13:42 grep -> /usr/bin/grep
+lrwxrwxrwx 1 runner runner    13 Jan  2 13:42 gzip -> /usr/bin/gzip
+lrwxrwxrwx 1 runner runner    16 Jan  2 13:42 install -> /usr/bin/install
+lrwxrwxrwx 1 runner runner    32 Jan  2 13:42 ldconfig -> /builder/openwrt/scripts/noop.sh
+-rwxr-xr-x 1 runner runner 25392 Jan  2 13:24 mkhash
+lrwxrwxrwx 1 runner runner    14 Jan  2 13:42 patch -> /usr/bin/patch
+lrwxrwxrwx 1 runner runner    13 Jan  2 13:42 perl -> /usr/bin/perl
+lrwxrwxrwx 1 runner runner    16 Jan  2 13:42 python -> /usr/bin/python3
+lrwxrwxrwx 1 runner runner    16 Jan  2 13:42 python3 -> /usr/bin/python3
+lrwxrwxrwx 1 runner runner    17 Jan  2 13:42 realpath -> /usr/bin/realpath
+lrwxrwxrwx 1 runner runner    14 Jan  2 13:42 rsync -> /usr/bin/rsync
+lrwxrwxrwx 1 runner runner    12 Jan  2 13:42 seq -> /usr/bin/seq
+lrwxrwxrwx 1 runner runner    13 Jan  2 13:42 stat -> /usr/bin/stat
+lrwxrwxrwx 1 runner runner    12 Jan  2 13:42 tar -> /usr/bin/tar
+lrwxrwxrwx 1 runner runner    14 Jan  2 13:42 unzip -> /usr/bin/unzip
+lrwxrwxrwx 1 runner runner    13 Jan  2 13:42 wget -> /usr/bin/wget
+lrwxrwxrwx 1 runner runner    14 Jan  2 13:42 which -> /usr/bin/which
+lrwxrwxrwx 1 runner runner    14 Jan  2 13:42 xargs -> /usr/bin/xargs
+lrwxrwxrwx 1 runner runner    32 Jan  2 13:24 xxd -> /builder/openwrt/scripts/xxdi.pl
+=== prereq check 2027-01-02T13:42:56Z ===
 make[1]: Entering directory '/builder/openwrt/scripts/config'
 make[1]: 'conf' is up to date.
 make[1]: Leaving directory '/builder/openwrt/scripts/config'

@@ -1,4 +1,4 @@
-=== build diag 2027-01-02T12:47:35Z ===
+=== build diag 2027-01-02T13:43:08Z ===
 pwd=/builder/openwrt
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       145G   24G  121G  17% /
@@ -18,40 +18,40 @@ Swap:          2.0Gi          0B       2.0Gi
 === bin/targets ===
 === staging_dir/host/bin (links) ===
 total 56
-drwxr-xr-x 2 runner runner  4096 Jan  2 12:47 .
-drwxr-xr-x 7 runner runner  4096 Jan  2 12:32 ..
-lrwxrwxrwx 1 runner runner    12 Jan  2 12:47 awk -> /usr/bin/awk
-lrwxrwxrwx 1 runner runner    13 Jan  2 12:30 bash -> /usr/bin/bash
-lrwxrwxrwx 1 runner runner    14 Jan  2 12:47 bzip2 -> /usr/bin/bzip2
-lrwxrwxrwx 1 runner runner    11 Jan  2 12:47 cp -> /usr/bin/cp
-lrwxrwxrwx 1 runner runner    13 Jan  2 12:47 diff -> /usr/bin/diff
-lrwxrwxrwx 1 runner runner    14 Jan  2 12:47 egrep -> /usr/bin/egrep
-lrwxrwxrwx 1 runner runner    13 Jan  2 12:47 file -> /usr/bin/file
-lrwxrwxrwx 1 runner runner    13 Jan  2 12:47 find -> /usr/bin/find
--rwxr-xr-x 1 runner runner 17360 Jan  2 12:32 flock
-lrwxrwxrwx 1 runner runner    12 Jan  2 12:47 g++ -> /usr/bin/g++
-lrwxrwxrwx 1 runner runner    12 Jan  2 12:47 gcc -> /usr/bin/gcc
-lrwxrwxrwx 1 runner runner    15 Jan  2 12:47 getopt -> /usr/bin/getopt
-lrwxrwxrwx 1 runner runner    12 Jan  2 12:30 git -> /usr/bin/git
-lrwxrwxrwx 1 runner runner    13 Jan  2 12:47 grep -> /usr/bin/grep
-lrwxrwxrwx 1 runner runner    13 Jan  2 12:47 gzip -> /usr/bin/gzip
-lrwxrwxrwx 1 runner runner    16 Jan  2 12:47 install -> /usr/bin/install
-lrwxrwxrwx 1 runner runner    32 Jan  2 12:47 ldconfig -> /builder/openwrt/scripts/noop.sh
--rwxr-xr-x 1 runner runner 25392 Jan  2 12:30 mkhash
-lrwxrwxrwx 1 runner runner    14 Jan  2 12:47 patch -> /usr/bin/patch
-lrwxrwxrwx 1 runner runner    13 Jan  2 12:47 perl -> /usr/bin/perl
-lrwxrwxrwx 1 runner runner    16 Jan  2 12:47 python -> /usr/bin/python3
-lrwxrwxrwx 1 runner runner    16 Jan  2 12:47 python3 -> /usr/bin/python3
-lrwxrwxrwx 1 runner runner    17 Jan  2 12:47 realpath -> /usr/bin/realpath
-lrwxrwxrwx 1 runner runner    14 Jan  2 12:47 rsync -> /usr/bin/rsync
-lrwxrwxrwx 1 runner runner    12 Jan  2 12:47 seq -> /usr/bin/seq
-lrwxrwxrwx 1 runner runner    13 Jan  2 12:47 stat -> /usr/bin/stat
-lrwxrwxrwx 1 runner runner    12 Jan  2 12:47 tar -> /usr/bin/tar
-lrwxrwxrwx 1 runner runner    14 Jan  2 12:47 unzip -> /usr/bin/unzip
-lrwxrwxrwx 1 runner runner    13 Jan  2 12:47 wget -> /usr/bin/wget
-lrwxrwxrwx 1 runner runner    14 Jan  2 12:47 which -> /usr/bin/which
-lrwxrwxrwx 1 runner runner    14 Jan  2 12:47 xargs -> /usr/bin/xargs
-lrwxrwxrwx 1 runner runner    32 Jan  2 12:30 xxd -> /builder/openwrt/scripts/xxdi.pl
+drwxr-xr-x 2 runner runner  4096 Jan  2 13:42 .
+drwxr-xr-x 7 runner runner  4096 Jan  2 13:26 ..
+lrwxrwxrwx 1 runner runner    12 Jan  2 13:42 awk -> /usr/bin/awk
+lrwxrwxrwx 1 runner runner    13 Jan  2 13:24 bash -> /usr/bin/bash
+lrwxrwxrwx 1 runner runner    14 Jan  2 13:42 bzip2 -> /usr/bin/bzip2
+lrwxrwxrwx 1 runner runner    11 Jan  2 13:42 cp -> /usr/bin/cp
+lrwxrwxrwx 1 runner runner    13 Jan  2 13:42 diff -> /usr/bin/diff
+lrwxrwxrwx 1 runner runner    14 Jan  2 13:42 egrep -> /usr/bin/egrep
+lrwxrwxrwx 1 runner runner    13 Jan  2 13:42 file -> /usr/bin/file
+lrwxrwxrwx 1 runner runner    13 Jan  2 13:42 find -> /usr/bin/find
+-rwxr-xr-x 1 runner runner 17360 Jan  2 13:26 flock
+lrwxrwxrwx 1 runner runner    12 Jan  2 13:42 g++ -> /usr/bin/g++
+lrwxrwxrwx 1 runner runner    12 Jan  2 13:42 gcc -> /usr/bin/gcc
+lrwxrwxrwx 1 runner runner    15 Jan  2 13:42 getopt -> /usr/bin/getopt
+lrwxrwxrwx 1 runner runner    12 Jan  2 13:24 git -> /usr/bin/git
+lrwxrwxrwx 1 runner runner    13 Jan  2 13:42 grep -> /usr/bin/grep
+lrwxrwxrwx 1 runner runner    13 Jan  2 13:42 gzip -> /usr/bin/gzip
+lrwxrwxrwx 1 runner runner    16 Jan  2 13:42 install -> /usr/bin/install
+lrwxrwxrwx 1 runner runner    32 Jan  2 13:42 ldconfig -> /builder/openwrt/scripts/noop.sh
+-rwxr-xr-x 1 runner runner 25392 Jan  2 13:24 mkhash
+lrwxrwxrwx 1 runner runner    14 Jan  2 13:42 patch -> /usr/bin/patch
+lrwxrwxrwx 1 runner runner    13 Jan  2 13:42 perl -> /usr/bin/perl
+lrwxrwxrwx 1 runner runner    16 Jan  2 13:42 python -> /usr/bin/python3
+lrwxrwxrwx 1 runner runner    16 Jan  2 13:42 python3 -> /usr/bin/python3
+lrwxrwxrwx 1 runner runner    17 Jan  2 13:42 realpath -> /usr/bin/realpath
+lrwxrwxrwx 1 runner runner    14 Jan  2 13:42 rsync -> /usr/bin/rsync
+lrwxrwxrwx 1 runner runner    12 Jan  2 13:42 seq -> /usr/bin/seq
+lrwxrwxrwx 1 runner runner    13 Jan  2 13:42 stat -> /usr/bin/stat
+lrwxrwxrwx 1 runner runner    12 Jan  2 13:42 tar -> /usr/bin/tar
+lrwxrwxrwx 1 runner runner    14 Jan  2 13:42 unzip -> /usr/bin/unzip
+lrwxrwxrwx 1 runner runner    13 Jan  2 13:42 wget -> /usr/bin/wget
+lrwxrwxrwx 1 runner runner    14 Jan  2 13:42 which -> /usr/bin/which
+lrwxrwxrwx 1 runner runner    14 Jan  2 13:42 xargs -> /usr/bin/xargs
+lrwxrwxrwx 1 runner runner    32 Jan  2 13:24 xxd -> /builder/openwrt/scripts/xxdi.pl
 === host install/cp flavor ===
 /usr/bin/install
 /bin/install
@@ -101,28 +101,28 @@ total 1326640
 -rwxr-xr-x 116 root root 11811200 Dec 11 15:25 hostid
 -rwxr-xr-x 116 root root 11811200 Dec 11 15:25 id
 === prereq stamps / tmp info ===
--rw-r--r-- 1 runner runner 0 Jan  2 12:31 /builder/openwrt/staging_dir/host/.prereq-build
+-rw-r--r-- 1 runner runner 0 Jan  2 13:26 /builder/openwrt/staging_dir/host/.prereq-build
 total 62576
-drwxr-xr-x  3 runner runner    16384 Jan  2 12:43 .
-drwxr-xr-x 21 runner runner     4096 Jan  2 12:47 ..
--rw-r--r--  1 runner runner        0 Jan  2 12:32 .ELFkickers-3.2.tar.gz.flock
--rw-r--r--  1 runner runner        0 Jan  2 12:37 .arm-trusted-firmware-mediatek-2024.01.17~bacca82a.tar.zst.flock
--rw-r--r--  1 runner runner        0 Jan  2 12:32 .autoconf-2.71.tar.gz.flock
--rw-r--r--  1 runner runner        0 Jan  2 12:32 .autoconf-archive-2023.02.20.tar.xz.flock
--rw-r--r--  1 runner runner        0 Jan  2 12:32 .automake-1.16.5.tar.gz.flock
--rw-r--r--  1 runner runner        0 Jan  2 12:43 .backports-6.12.44.tar.xz.flock
--rw-r--r--  1 runner runner        0 Jan  2 12:32 .bc-1.07.1.tar.gz.flock
--rw-r--r--  1 runner runner        0 Jan  2 12:37 .binutils-2.42.tar.xz.flock
--rw-r--r--  1 runner runner        0 Jan  2 12:32 .bison-3.8.2.tar.gz.flock
--rw-r--r--  1 runner runner        0 Jan  2 12:37 .broadcom-wl-4.150.10.5.tar.bz2.flock
--rw-r--r--  1 runner runner        0 Jan  2 12:39 .broadcom-wl-5.100.138.tar.bz2.flock
--rw-r--r--  1 runner runner        0 Jan  2 12:47 .build
--rw-r--r--  1 runner runner        0 Jan  2 12:38 .busybox-1.36.1.tar.bz2.flock
--rw-r--r--  1 runner runner        0 Jan  2 12:37 .ca-certificates_20250419.tar.xz.flock
--rw-r--r--  1 runner runner        0 Jan  2 12:37 .cgi-io-2022.08.10~901b0f04.tar.zst.flock
--rw-r--r--  1 runner runner        0 Jan  2 12:32 .cmake-3.30.5.tar.gz.flock
--rw-r--r--  1 runner runner   276747 Jan  2 12:31 .config
--rwxr-xr-x 1 runner runner 141152 Jan  2 12:30 /builder/openwrt/scripts/config/conf
+drwxr-xr-x  3 runner runner    16384 Jan  2 13:42 .
+drwxr-xr-x 21 runner runner     4096 Jan  2 13:42 ..
+-rw-r--r--  1 runner runner        0 Jan  2 13:26 .ELFkickers-3.2.tar.gz.flock
+-rw-r--r--  1 runner runner        0 Jan  2 13:32 .arm-trusted-firmware-mediatek-2024.01.17~bacca82a.tar.zst.flock
+-rw-r--r--  1 runner runner        0 Jan  2 13:26 .autoconf-2.71.tar.gz.flock
+-rw-r--r--  1 runner runner        0 Jan  2 13:26 .autoconf-archive-2023.02.20.tar.xz.flock
+-rw-r--r--  1 runner runner        0 Jan  2 13:26 .automake-1.16.5.tar.gz.flock
+-rw-r--r--  1 runner runner        0 Jan  2 13:42 .backports-6.12.44.tar.xz.flock
+-rw-r--r--  1 runner runner        0 Jan  2 13:26 .bc-1.07.1.tar.gz.flock
+-rw-r--r--  1 runner runner        0 Jan  2 13:32 .binutils-2.42.tar.xz.flock
+-rw-r--r--  1 runner runner        0 Jan  2 13:26 .bison-3.8.2.tar.gz.flock
+-rw-r--r--  1 runner runner        0 Jan  2 13:32 .broadcom-wl-4.150.10.5.tar.bz2.flock
+-rw-r--r--  1 runner runner        0 Jan  2 13:34 .broadcom-wl-5.100.138.tar.bz2.flock
+-rw-r--r--  1 runner runner        0 Jan  2 13:43 .build
+-rw-r--r--  1 runner runner        0 Jan  2 13:32 .busybox-1.36.1.tar.bz2.flock
+-rw-r--r--  1 runner runner        0 Jan  2 13:32 .ca-certificates_20250419.tar.xz.flock
+-rw-r--r--  1 runner runner        0 Jan  2 13:32 .cgi-io-2022.08.10~901b0f04.tar.zst.flock
+-rw-r--r--  1 runner runner        0 Jan  2 13:26 .cmake-3.30.5.tar.gz.flock
+-rw-r--r--  1 runner runner   276747 Jan  2 13:26 .config
+-rwxr-xr-x 1 runner runner 141152 Jan  2 13:25 /builder/openwrt/scripts/config/conf
 === .prereq-error ===
 cat: /builder/openwrt/tmp/.prereq-error: No such file or directory
 === .config key ===
