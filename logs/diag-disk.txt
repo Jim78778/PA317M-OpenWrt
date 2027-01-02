@@ -5,41 +5,45 @@ Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       145G   59G   86G  41% /
 === inodes ===
 Filesystem       Inodes   IUsed    IFree IUse% Mounted on
-/dev/root      18690560 1088262 17602298    6% /
-/dev/root      18690560 1088262 17602298    6% /
+/dev/root      18690560 1088277 17602283    6% /
+/dev/root      18690560 1088277 17602283    6% /
 === block devices (lsblk) ===
-NAME      SIZE TYPE FSTYPE MOUNTPOINT
-sda       150G disk        
-├─sda1  148.9G part ext4   /
-├─sda13  1023M part ext4   /boot
-├─sda14     4M part        
-└─sda15   106M part vfat   /boot/efi
+NAME           SIZE TYPE FSTYPE MOUNTPOINT
+nvme0n1        150G disk        
+├─nvme0n1p1  148.9G part ext4   /
+├─nvme0n1p13  1023M part ext4   /boot
+├─nvme0n1p14     4M part        
+└─nvme0n1p15   106M part vfat   /boot/efi
 === blkid ===
 device     fs_type label    mount point    UUID
 
-/dev/sda15 vfat    UEFI     /boot/efi      6EA9-DCA6
-/dev/sda1  ext4    cloudimg-rootfs /       b6302398-9a36-4946-bad8-b7c20472a367
-/dev/sda13 ext4    BOOT     /boot          1322da51-7e2e-4866-8933-666bc393a247
-/dev/sda14                  (not mounted)  
+/dev/nvme0n1p1
+           ext4    cloudimg-rootfs /       b6302398-9a36-4946-bad8-b7c20472a367
+/dev/nvme0n1p15
+           vfat    UEFI     /boot/efi      6EA9-DCA6
+/dev/nvme0n1p13
+           ext4    BOOT     /boot          1322da51-7e2e-4866-8933-666bc393a247
+/dev/nvme0n1p14
+                            (not mounted)  
 === mounts ===
-/dev/sda1 on / type ext4 (rw,relatime,discard,journal_async_commit,nobarrier,errors=remount-ro,commit=30,data=writeback)
+/dev/nvme0n1p1 on / type ext4 (rw,relatime,discard,journal_async_commit,nobarrier,errors=remount-ro,commit=30,data=writeback)
 securityfs on /sys/kernel/security type securityfs (rw,nosuid,nodev,noexec,relatime)
 none on /sys/fs/pstore type pstore (rw,nosuid,nodev,noexec,relatime)
 efivarfs on /sys/firmware/efi/efivars type efivarfs (rw,nosuid,nodev,noexec,relatime)
 bpf on /sys/fs/bpf type bpf (rw,nosuid,nodev,noexec,relatime,mode=700)
 debugfs on /sys/kernel/debug type debugfs (rw,nosuid,nodev,noexec,relatime)
-tracefs on /sys/kernel/tracing type tracefs (rw,nosuid,nodev,noexec,relatime)
 hugetlbfs on /dev/hugepages type hugetlbfs (rw,nosuid,nodev,relatime,pagesize=2M)
+tracefs on /sys/kernel/tracing type tracefs (rw,nosuid,nodev,noexec,relatime)
 none on /run/credentials/systemd-journald.service type tmpfs (ro,nosuid,nodev,noexec,relatime,nosymfollow,size=1024k,nr_inodes=1024,mode=700,inode64,noswap)
 configfs on /sys/kernel/config type configfs (rw,nosuid,nodev,noexec,relatime)
 fusectl on /sys/fs/fuse/connections type fusectl (rw,nosuid,nodev,noexec,relatime)
 none on /run/credentials/systemd-resolved.service type tmpfs (ro,nosuid,nodev,noexec,relatime,nosymfollow,size=1024k,nr_inodes=1024,mode=700,inode64,noswap)
-/dev/sda13 on /boot type ext4 (rw,relatime,discard)
-/dev/sda15 on /boot/efi type vfat (rw,relatime,fmask=0077,dmask=0077,codepage=437,iocharset=iso8859-1,shortname=mixed,errors=remount-ro)
+/dev/nvme0n1p13 on /boot type ext4 (rw,relatime,discard)
+/dev/nvme0n1p15 on /boot/efi type vfat (rw,relatime,fmask=0077,dmask=0077,codepage=437,iocharset=iso8859-1,shortname=mixed,errors=remount-ro)
 binfmt_misc on /proc/sys/fs/binfmt_misc type binfmt_misc (rw,nosuid,nodev,noexec,relatime)
 none on /run/credentials/systemd-networkd.service type tmpfs (ro,nosuid,nodev,noexec,relatime,nosymfollow,size=1024k,nr_inodes=1024,mode=700,inode64,noswap)
-none on /run/credentials/getty@tty1.service type tmpfs (ro,nosuid,nodev,noexec,relatime,nosymfollow,size=1024k,nr_inodes=1024,mode=700,inode64,noswap)
 none on /run/credentials/serial-getty@ttyS0.service type tmpfs (ro,nosuid,nodev,noexec,relatime,nosymfollow,size=1024k,nr_inodes=1024,mode=700,inode64,noswap)
+none on /run/credentials/getty@tty1.service type tmpfs (ro,nosuid,nodev,noexec,relatime,nosymfollow,size=1024k,nr_inodes=1024,mode=700,inode64,noswap)
 === docker ===
 TYPE            TOTAL     ACTIVE    SIZE      RECLAIMABLE
 Images          6         0         3.779GB   3.779GB (99%)
