@@ -113,6 +113,17 @@ MAC="$MTK"/autobuild/unified/filogic/mac80211/$BR
 # （kmod-mt7915e + kmod-mt7981-firmware）不依赖 feed hostapd 私有扩展。
 rm -f "$MAC/patches-base/0003-hostapd-package-makefile-ucode-files.patch"
 
+# 剥离 0004 mac80211 Makefile 补丁：它按 feed 自己的 backports 6.16 基线编写，hunk1
+# （PKG_VERSION 6.12.61->6.16、PKG_HASH、SOURCE_PATH:=./src）与 v24.10.3 主干 6.12.44
+# 版本号上下文不符而 FAILED，但 hunk4 却成功注入孤立的 `$(CP) $(SOURCE_PATH)/*` 拷贝行。
+# SOURCE_PATH 未定义后 `$(CP) /*` 展开成 `cp -fpR /* <build_dir>`，把根目录整树递归复制
+# 进 build_dir，几分钟内把 /builder(132G) 与根盘吃光（build_dir 130G、inode 100%），
+# 后续打 mac80211 补丁时 patch 写临时文件 No space left on device。feed 拷入的 118 个
+# subsys 补丁（0001 为 65078 行 backports 整体 bump）同样配套 6.16 基线，与主干 6.12.44
+# 错配；包目录下也无补丁假设的 src/ 源码目录。无线栈回退主干官方标准 mt76 栈，不依赖
+# feed MTK 私有 backports/src，与 hostapd 回退同思路。
+rm -f "$MAC/patches-base/0004-mac80211-package-makefile.patch"
+
 for p in "$MAC"/patches-base/*.patch; do
 	if patch -p1 -N --batch --no-backup-if-mismatch < "$p" >/dev/null 2>&1; then
 		echo "ok   $(basename "$p")"
@@ -151,6 +162,23 @@ if git -C "$OWRT" checkout HEAD -- package/network/services/hostapd 2>/dev/null;
 	echo "restored trunk hostapd package from git HEAD"
 else
 	echo "WARN: git checkout hostapd failed, feed patches removed"
+fi
+
+# 回退主干官方无线包：上面 cp files 带入的 feed MTK 私有改造（mac80211 118 个 subsys
+# 补丁 + mt76 150 个补丁与 src/firmware/mt7996）配套 feed backports 6.16/MTK src，与
+# 主干 6.12.44 错配；0004 可能残留的 Makefile 改造一并清掉。从 clone 的 git HEAD 恢复
+# 主干 Makefile/patches（mt76 上游源码来自 dl tarball，树内无 src/），无线栈走标准 mt76。
+rm -rf package/kernel/mac80211
+if git -C "$OWRT" checkout HEAD -- package/kernel/mac80211 2>/dev/null; then
+	echo "restored trunk mac80211 package from git HEAD"
+else
+	echo "WARN: git checkout mac80211 failed, feed subsys patches kept"
+fi
+rm -rf package/kernel/mt76
+if git -C "$OWRT" checkout HEAD -- package/kernel/mt76 2>/dev/null; then
+	echo "restored trunk mt76 package from git HEAD"
+else
+	echo "WARN: git checkout mt76 failed, feed mt76 patches/src kept"
 fi
 
 # 若存在改动 mt7988d-rfb.dts 的补丁（6.6 树没有该 DTS 时会 No file to patch），移除
