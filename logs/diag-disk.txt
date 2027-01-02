@@ -1,0 +1,30 @@
+=== baseline df ===
+Filesystem            Size  Used Avail Use% Mounted on
+/dev/mapper/cow-root  145G   56G   90G  39% /
+/dev/mapper/cow-root  145G   56G   90G  39% /
+/dev/mapper/cow-root  145G   56G   90G  39% /
+=== inodes ===
+Filesystem             Inodes   IUsed    IFree IUse% Mounted on
+/dev/mapper/cow-root 18690560 1073083 17617477    6% /
+/dev/mapper/cow-root 18690560 1073083 17617477    6% /
+=== docker ===
+TYPE            TOTAL     ACTIVE    SIZE      RECLAIMABLE
+Images          6         0         3.768GB   3.768GB (99%)
+Containers      0         0         0B        0B
+Local Volumes   0         0         0B        0B
+Build Cache     0         0         0B        0B
+=== top-level dirs on / ===
+56G	/
+39G	/usr
+9.1G	/opt
+4.5G	/var
+2.2G	/home
+830M	/etc
+13M	/root
+808K	/imagegeneration
+64K	/tmp
+20K	/snap
+16K	/lost+found
+4.0K	/srv
+4.0K	/mnt
+4.0K	/media
