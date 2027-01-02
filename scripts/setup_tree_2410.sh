@@ -181,6 +181,14 @@ else
 	echo "WARN: git checkout mt76 failed, feed mt76 patches/src kept"
 fi
 
+# 上游 mt76 6467af3b 的 mt7915/mmio.c 按标量写 wed->wlan.wpdma_tx；feed 内核补丁
+# 999-3060（mt7987 hwpath）把内核头 include/linux/soc/mediatek/mtk_wed.h 的该字段
+# 升级为 u32 wpdma_tx[MTK_WED_TX_QUEUES] 数组，标量赋值在编译期报
+# "assignment to expression with array type"（mt7915/mmio.c:661,687）。MT7981 单 TX
+# 队列，取下标 0 适配数组，写法与 feed 私有 mt76 0060 补丁的 wpdma_tx[0] 一致。
+mkdir -p package/kernel/mt76/patches
+cp -f "$REPO"/device/patches/200-mt76-mt7915-wed-wpdma-tx-index0.patch package/kernel/mt76/patches/
+
 # 若存在改动 mt7988d-rfb.dts 的补丁（6.6 树没有该 DTS 时会 No file to patch），移除
 rm -f target/linux/mediatek/patches-6.6/999-wed-06-dts-88d-option-type-2-support.patch
 
